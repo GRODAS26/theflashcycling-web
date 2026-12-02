@@ -1,0 +1,45 @@
+name: Publicar web
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar noticias, sitemap y robots
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          CHECK_IMAGES: "1"
+        run: python fuente/build.py .
+      - name: Preparar carpeta pública
+        run: |
+          mkdir -p _site
+          tar --exclude=./.git --exclude=./.github --exclude=./_site --exclude=./scripts \
+              --exclude=./fuente --exclude='*.md' -cf - . | tar -xf - -C _site
+          touch _site/.nojekyll
+          if [ -n "${{ vars.DOMINIO }}" ]; then echo "${{ vars.DOMINIO }}" > _site/CNAME; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
