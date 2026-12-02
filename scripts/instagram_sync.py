@@ -83,9 +83,12 @@ def url_imagen(item):
 
 
 def main():
-    token = os.environ.get('IG_TOKEN')
+    token = ''.join((os.environ.get('IG_TOKEN') or '').split()).strip('"\'')
     if not token:
         sys.exit('Falta el secreto IG_TOKEN')
+    # Diagnóstico sin revelar el token: tipo según su prefijo y longitud.
+    tipo = 'Instagram (correcto)' if token.startswith('IG') else ('Facebook/Meta (no vale para esta API)' if token.startswith('EA') else 'desconocido')
+    print(f'Token recibido: {len(token)} caracteres, tipo {tipo}.')
     backfill = os.environ.get('BACKFILL') == '1'
     for d in (PEND, DONE, SLIDES, IMGS):
         os.makedirs(d, exist_ok=True)
