@@ -87,7 +87,7 @@ def main():
     if not token:
         sys.exit('Falta el secreto IG_TOKEN')
     # Diagnóstico sin revelar el token: tipo según su prefijo y longitud.
-    tipo = 'Instagram (correcto)' if token.startswith('IG') else ('Facebook/Meta (no vale para esta API)' if token.startswith('EA') else 'desconocido')
+    tipo = 'Instagram (correcto)' if token.startswith('IG') else ('Facebook/Meta' if token.startswith('EA') else 'desconocido')
     print(f'Token recibido: {len(token)} caracteres, tipo {tipo}.')
     backfill = os.environ.get('BACKFILL') == '1'
     for d in (PEND, DONE, SLIDES, IMGS):
@@ -95,7 +95,22 @@ def main():
     vistos = conocidos()
     limite_diapos = datetime.now(timezone.utc) - timedelta(days=DIAS_CON_DIAPOSITIVAS)
 
-    url = f'{API}/me/media?' + urllib.parse.urlencode({'fields': FIELDS, 'limit': 50, 'access_token': token})
+    if token.startswith('IG'):
+        url = f'{API}/me/media?' + urllib.parse.urlencode({'fields': FIELDS, 'limit': 50, 'access_token': token})
+    else:
+        # Token de Facebook: la cuenta de Instagram se lee a través de la página de Facebook vinculada.
+        fb = 'https://graph.facebook.com/v21.0'
+        cuentas = get_json(f'{fb}/me/accounts?' + urllib.parse.urlencode({'fields': 'name,instagram_business_account{id,username}', 'access_token': token}))
+        ig = None
+        for pag in cuentas.get('data', []):
+            iba = pag.get('instagram_business_account')
+            if iba:
+                print(f"Página de Facebook «{pag.get('name')}» vinculada a @{iba.get('username')}.")
+                if (iba.get('username') or '').lower() == 'theflashcycling' or ig is None:
+                    ig = iba['id']
+        if not ig:
+            sys.exit('El token de Facebook no da acceso a ninguna cuenta de Instagram: hay que vincular @theflashcycling a una página de Facebook o usar un token de Instagram (empieza por IG).')
+        url = f'{fb}/{ig}/media?' + urllib.parse.urlencode({'fields': FIELDS, 'limit': 50, 'access_token': token})
     nuevos, seguidos_conocidos, paginas = 0, 0, 0
     while url:
         pagina = get_json(url); paginas += 1
