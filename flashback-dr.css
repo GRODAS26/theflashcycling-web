@@ -155,3 +155,6 @@ img.client-mark { object-fit: cover; background: #000; border: 1px solid var(--l
 .client-link { color: var(--accent); font-size: .85rem; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
 .client-link::after { content: ""; position: absolute; inset: 0; }
 .client-list li:hover { border-color: var(--accent); }
+
+/* Aire entre títulos de sección y su descripción */
+.studio-section h2 + p { margin-top: clamp(.9rem, 1.6vw, 1.3rem); }
