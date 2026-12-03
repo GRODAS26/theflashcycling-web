@@ -18,7 +18,7 @@ from datetime import date
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..'))
 DATA = os.path.join(ROOT, 'fuente', 'noticias.json')
 CSS = 'site.e8357aee82c804c2.css'
-SITE_URL = os.environ.get('SITE_URL', '').rstrip('/')  # p. ej. https://theflashcycling.com
+SITE_URL = (os.environ.get('SITE_URL') or 'https://theflashcycling.com').rstrip('/')  # p. ej. https://theflashcycling.com
 MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sept', 'oct', 'nov', 'dic']
 e = lambda s: html.escape(s or '', quote=True)
 

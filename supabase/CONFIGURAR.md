@@ -5,8 +5,8 @@
 1. Crea una cuenta en supabase.com y un proyecto nuevo (región **West EU (Ireland)** o **Central EU (Frankfurt)**). Guarda la contraseña de la base de datos en un sitio seguro.
 2. **SQL Editor → New query**: pega todo `supabase/esquema.sql` y pulsa **Run**.
 3. **Authentication → URL Configuration**
-   - *Site URL*: la dirección de la web (de momento `https://grodas26.github.io/theflashcycling-web`).
-   - *Redirect URLs*: añade `https://grodas26.github.io/theflashcycling-web/**` (y la del dominio propio cuando lo tengáis).
+   - *Site URL*: la dirección de la web (de momento `https://theflashcycling.com`).
+   - *Redirect URLs*: añade `https://theflashcycling.com/**` (y la del dominio propio cuando lo tengáis).
 4. **Authentication → Sign In / Providers → Email**: deja activados *Enable Email provider* y *Confirm email*.
 5. **Authentication → Emails → SMTP Settings**: activa *Custom SMTP* con los datos SMTP de Brevo (paso 2). Sin esto, Supabase solo envía unos pocos correos por hora.
 6. **Authentication → Emails → Templates**: cambia los textos a español (ver abajo).
@@ -25,7 +25,7 @@
 |---|---|---|
 | Variable | `SUPABASE_URL` | Project URL de Supabase |
 | Variable | `SUPABASE_ANON_KEY` | clave anon / publishable (es pública) |
-| Variable | `SITE_URL` | `https://grodas26.github.io/theflashcycling-web` (o el dominio) |
+| Variable | `SITE_URL` | `https://theflashcycling.com` (o el dominio) |
 | Variable | `REMITENTE_EMAIL` | correo remitente verificado en Brevo |
 | Variable | `CONTACTO_EMAIL` | correo de contacto para las páginas legales |
 | Secreto | `SUPABASE_SERVICE_KEY` | clave service_role / secret (¡nunca en la web!) |
