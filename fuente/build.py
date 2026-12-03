@@ -155,6 +155,10 @@ def update_hero(items):
     noticia = next((a for a in items if a['slug'] == cfg.get('noticia')), None)
     if noticia:
         semana = f'<a class="hero-week" href="noticias/{noticia["slug"]}/index.html"><span>La noticia de la semana</span>{e(noticia["title"])}</a>'
+    # Toda la foto lleva a la noticia de la semana (enlace extra solo para ratón; el accesible es hero-week).
+    foto = f'<!--foto--><a class="hero-foto" href="noticias/{noticia["slug"]}/index.html" tabindex="-1" aria-hidden="true"></a><!--/foto-->' if noticia else ''
+    s = re.sub(r'<!--foto-->.*?<!--/foto-->', '', s, flags=re.S)
+    s = s.replace('<div class="hero-content">', foto + '<div class="hero-content">', 1)
     s = re.sub(r'<!--semana-->.*?<!--/semana-->', '', s, flags=re.S)
     s = s.replace('Ver calendario</a></div></article>', f'Ver calendario</a><!--semana-->{semana}<!--/semana--></div></article>', 1)
     open(p, 'w', encoding='utf-8').write(s)
