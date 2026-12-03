@@ -98,18 +98,37 @@ def main():
     if token.startswith('IG'):
         url = f'{API}/me/media?' + urllib.parse.urlencode({'fields': FIELDS, 'limit': 50, 'access_token': token})
     else:
-        # Token de Facebook: la cuenta de Instagram se lee a través de la página de Facebook vinculada.
+        # Token de Meta (inicio de sesión unificado o de Facebook). Probamos, por orden:
+        # 1) la propia cuenta de Instagram (IG_USER_ID), 2) /me, 3) páginas de Facebook vinculadas.
         fb = 'https://graph.facebook.com/v21.0'
-        cuentas = get_json(f'{fb}/me/accounts?' + urllib.parse.urlencode({'fields': 'name,instagram_business_account{id,username}', 'access_token': token}))
         ig = None
-        for pag in cuentas.get('data', []):
-            iba = pag.get('instagram_business_account')
-            if iba:
-                print(f"Página de Facebook «{pag.get('name')}» vinculada a @{iba.get('username')}.")
-                if (iba.get('username') or '').lower() == 'theflashcycling' or ig is None:
+        def probar(u):
+            try:
+                with urllib.request.urlopen(u, timeout=60) as r:
+                    return json.load(r)
+            except urllib.error.HTTPError as e:
+                print('  ·', json.loads(e.read().decode('utf-8', 'replace')).get('error', {}).get('message', e.code))
+                return None
+        cand = os.environ.get('IG_USER_ID', '17841476244557615')
+        for base in ('https://graph.instagram.com', fb):
+            print(f'Probando la cuenta {cand} en {base}…')
+            d = probar(f'{base}/{cand}?' + urllib.parse.urlencode({'fields': 'id,username', 'access_token': token}))
+            if d and d.get('id'):
+                print(f"Acceso correcto a @{d.get('username')}."); ig = d['id']; fb = base; break
+        if not ig:
+            print('Probando /me…')
+            d = probar(f'{fb}/me?' + urllib.parse.urlencode({'fields': 'id,username,name', 'access_token': token}))
+            if d and d.get('username'):
+                print(f"Acceso correcto a @{d.get('username')}."); ig = d['id']
+        if not ig:
+            cuentas = probar(f'{fb}/me/accounts?' + urllib.parse.urlencode({'fields': 'name,instagram_business_account{id,username}', 'access_token': token})) or {}
+            for pag in cuentas.get('data', []):
+                iba = pag.get('instagram_business_account')
+                if iba:
+                    print(f"Página de Facebook «{pag.get('name')}» vinculada a @{iba.get('username')}.")
                     ig = iba['id']
         if not ig:
-            sys.exit('El token de Facebook no da acceso a ninguna cuenta de Instagram: hay que vincular @theflashcycling a una página de Facebook o usar un token de Instagram (empieza por IG).')
+            sys.exit('El token no da acceso a la cuenta de Instagram (ver mensajes de arriba).')
         url = f'{fb}/{ig}/media?' + urllib.parse.urlencode({'fields': FIELDS, 'limit': 50, 'access_token': token})
     nuevos, seguidos_conocidos, paginas = 0, 0, 0
     while url:
