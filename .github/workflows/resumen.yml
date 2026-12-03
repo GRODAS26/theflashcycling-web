@@ -1,0 +1,23 @@
+name: Resumen diario por correo
+
+on:
+  schedule:
+    - cron: "7 7 * * *"   # 08:07 en España (invierno)
+  workflow_dispatch:
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Enviar resumen
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          REMITENTE_EMAIL: ${{ vars.REMITENTE_EMAIL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python scripts/resumen_diario.py

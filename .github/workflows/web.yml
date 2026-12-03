@@ -28,13 +28,18 @@ jobs:
       - name: Generar noticias, sitemap y robots
         env:
           SITE_URL: ${{ vars.SITE_URL }}
+          CONTACTO_EMAIL: ${{ vars.CONTACTO_EMAIL }}
           CHECK_IMAGES: "1"
         run: python fuente/build.py .
+      - name: Conectar la comunidad (Supabase)
+        if: ${{ vars.SUPABASE_URL != '' }}
+        run: |
+          printf "window.TFC_CONFIG = { supabaseUrl: '%s', supabaseKey: '%s' };\n" "${{ vars.SUPABASE_URL }}" "${{ vars.SUPABASE_ANON_KEY }}" > js/config.js
       - name: Preparar carpeta pública
         run: |
           mkdir -p _site
           tar --exclude=./.git --exclude=./.github --exclude=./_site --exclude=./scripts \
-              --exclude=./fuente --exclude='*.md' -cf - . | tar -xf - -C _site
+              --exclude=./fuente --exclude=./supabase --exclude='*.md' -cf - . | tar -xf - -C _site
           touch _site/.nojekyll
           if [ -n "${{ vars.DOMINIO }}" ]; then echo "${{ vars.DOMINIO }}" > _site/CNAME; fi
       - uses: actions/configure-pages@v5
