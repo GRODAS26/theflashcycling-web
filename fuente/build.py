@@ -118,6 +118,27 @@ def update_home(items):
     open(p, 'w', encoding='utf-8').write(s2)
 
 
+def update_hero(items):
+    """Pone en la portada la foto elegida en fuente/portada.json y, si hay, la noticia de la semana."""
+    cfg_path = os.path.join(ROOT, 'fuente', 'portada.json')
+    if not os.path.exists(cfg_path):
+        return
+    cfg = json.load(open(cfg_path, encoding='utf-8'))
+    p = os.path.join(ROOT, 'index.html')
+    s = open(p, encoding='utf-8').read()
+    img = f'<img src="{e(cfg["archivo"])}" width="1500" height="1000" alt="{e(cfg.get("alt", ""))}" fetchpriority="high">'
+    s, n = re.subn(r'(<article class="hero[^"]*">\s*)<img [^>]*>', lambda m: m.group(1) + img, s, count=1)
+    if n != 1:
+        sys.exit('No encuentro la foto de portada en index.html')
+    semana = ''
+    noticia = next((a for a in items if a['slug'] == cfg.get('noticia')), None)
+    if noticia:
+        semana = f'<a class="hero-week" href="noticias/{noticia["slug"]}/index.html"><span>La noticia de la semana</span>{e(noticia["title"])}</a>'
+    s = re.sub(r'<!--semana-->.*?<!--/semana-->', '', s, flags=re.S)
+    s = s.replace('Ver calendario</a></div></article>', f'Ver calendario</a><!--semana-->{semana}<!--/semana--></div></article>', 1)
+    open(p, 'w', encoding='utf-8').write(s)
+
+
 def sitemap(items):
     if not SITE_URL:
         return
@@ -150,6 +171,7 @@ def main():
         open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(article_page(a))
     open(os.path.join(ROOT, 'noticias', 'index.html'), 'w', encoding='utf-8').write(list_page(items))
     update_home(items)
+    update_hero(items)
     sitemap(items)
     print(f'{len(items)} noticias generadas. Portada: ' + ' | '.join(a['title'] for a in items[:3]))
 

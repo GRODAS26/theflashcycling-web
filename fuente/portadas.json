@@ -1,0 +1,122 @@
+[
+ {
+  "archivo": "contenido/imagenes/3434be70-d222-445c-92c0-6d1084d2e4c1.jpg",
+  "carrera": "Campeonato de Europa",
+  "tipo": "victoria",
+  "alt": "Victoria de Héctor Álvarez en el Campeonato de Europa 2026"
+ },
+ {
+  "archivo": "media/portadas/mundial-carrera.jpg",
+  "carrera": "Mundial",
+  "tipo": "carrera",
+  "alt": "Corredores en plena carrera en el Mundial"
+ },
+ {
+  "archivo": "media/portadas/seleccion-paco-fernandez.jpg",
+  "carrera": "Selección española",
+  "tipo": "retrato",
+  "alt": "Paco Fernández y un compañero con el maillot de la selección española"
+ },
+ {
+  "archivo": "media/portadas/rutas-xacobeas-podio.jpg",
+  "carrera": "Rutas Xacobeas",
+  "tipo": "podio",
+  "alt": "Podio de las Rutas Xacobeas, carrera de la Copa de España"
+ },
+ {
+  "archivo": "media/portadas/valenciaga-llegada.jpg",
+  "carrera": "Memorial Valenciaga",
+  "tipo": "llegada",
+  "alt": "Llegada de un grupo en el Memorial Valenciaga"
+ },
+ {
+  "archivo": "media/portadas/vuelta-cyl-carrera.jpg",
+  "carrera": "Vuelta a Castilla y León",
+  "tipo": "carrera",
+  "alt": "Grupo de corredores en la Vuelta a Castilla y León"
+ },
+ {
+  "archivo": "media/portadas/vuelta-cyl-podio.jpg",
+  "carrera": "Vuelta a Castilla y León",
+  "tipo": "podio",
+  "alt": "Podio de la Vuelta a Castilla y León con el líder de rojo"
+ },
+ {
+  "archivo": "media/portadas/vuelta-madrid-podio.jpg",
+  "carrera": "Vuelta a Madrid",
+  "tipo": "podio",
+  "alt": "Podio de la Vuelta a la Comunidad de Madrid sub-23"
+ },
+ {
+  "archivo": "media/portadas/vuelta-salamanca-victoria.jpg",
+  "carrera": "Vuelta a Salamanca",
+  "tipo": "victoria",
+  "alt": "Un corredor celebra la victoria con los brazos en alto en la Vuelta a Salamanca"
+ },
+ {
+  "archivo": "media/portadas/zamora-carrera.jpg",
+  "carrera": "Vuelta a Zamora",
+  "tipo": "carrera",
+  "alt": "Grupo en una curva de la Vuelta a Zamora"
+ },
+ {
+  "archivo": "media/portadas/zamora-podio.jpg",
+  "carrera": "Vuelta a Zamora",
+  "tipo": "podio",
+  "alt": "Podio de la Vuelta a Zamora con el líder de amarillo"
+ },
+ {
+  "archivo": "media/portadas/aiztondo-lluvia.jpg",
+  "carrera": "Aiztondo Klasika",
+  "tipo": "llegada",
+  "alt": "Llegada bajo la lluvia en la Aiztondo Klasika"
+ },
+ {
+  "archivo": "media/portadas/don-benito-podio.jpg",
+  "carrera": "Copa de España · Don Benito",
+  "tipo": "podio",
+  "alt": "Podio de la Copa de España en Don Benito"
+ },
+ {
+  "archivo": "media/portadas/don-benito-sprint.jpg",
+  "carrera": "Copa de España · Don Benito",
+  "tipo": "victoria",
+  "alt": "Sprint de un corredor del Cortizo en Don Benito"
+ },
+ {
+  "archivo": "media/portadas/valladolid-podio.jpg",
+  "carrera": "Copa de España · Valladolid",
+  "tipo": "podio",
+  "alt": "Podio de la Clásica de Valladolid, Copa de España"
+ },
+ {
+  "archivo": "media/portadas/europeo-salida.jpg",
+  "carrera": "Campeonato de Europa",
+  "tipo": "carrera",
+  "alt": "Salida del Campeonato de Europa de ruta"
+ },
+ {
+  "archivo": "media/portadas/europeo-emocion.jpg",
+  "carrera": "Campeonato de Europa",
+  "tipo": "emocion",
+  "alt": "Un corredor se tapa la cara, emocionado, tras la carrera del Europeo"
+ },
+ {
+  "archivo": "media/portadas/torredonjimeno-llegada.jpg",
+  "carrera": "Torredonjimeno",
+  "tipo": "llegada",
+  "alt": "Llegada de una carrera en Torredonjimeno"
+ },
+ {
+  "archivo": "media/portadas/trofeo-guerrita-grupo.jpg",
+  "carrera": "Trofeo Guerrita",
+  "tipo": "carrera",
+  "alt": "Grupo de cabeza en el Trofeo Guerrita"
+ },
+ {
+  "archivo": "media/portadas/trofeo-guerrita-carretera.jpg",
+  "carrera": "Trofeo Guerrita",
+  "tipo": "carrera",
+  "alt": "Pelotón por una carretera recta en el Trofeo Guerrita"
+ }
+]
