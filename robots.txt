@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /fuente/
+Sitemap: https://theflashcycling.com/sitemap.xml

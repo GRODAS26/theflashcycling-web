@@ -30,6 +30,9 @@ def fecha(iso):
 
 MENU = [('Inicio', 'index.html'), ('Noticias', 'noticias/index.html'), ('Foro', 'foro/index.html'),
         ('Calendario', 'calendario/index.html'), ('FlashBack.DR', 'flashback-dr/index.html')]
+ADSENSE_ID = 'ca-pub-7139753089942921'
+ADSENSE_TAG = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_ID}" crossorigin="anonymous"></script>'
+SIN_ANUNCIOS = ('admin', 'baja', 'cuenta')
 SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'
 # Datos para las páginas legales. Rellenar el correo antes de lanzar.
 LEGAL = {'responsable': 'TheFlashCycling', 'email': os.environ.get('CONTACTO_EMAIL') or 'flashbackdiegorodas@gmail.com'}
@@ -198,13 +201,15 @@ PRIVACIDAD = """<article class="article legal"><h1>Política de privacidad</h1>
 <li><strong>Anuncios y comentarios</strong>: se muestran a los usuarios registrados junto a tu nombre y tu perfil.</li>
 <li><strong>Resumen diario por correo</strong>: solo si lo activas. Base legal: tu consentimiento, que guardamos con su fecha y que puedes retirar en cualquier momento desde «Mi cuenta» o con el enlace de baja de cada correo.</li></ul>
 <h2>Quién más los trata</h2>
-<p>Para funcionar usamos proveedores que tratan los datos por nuestra cuenta: Supabase (cuentas y base de datos), Brevo (envío de correos) y GitHub (alojamiento de la web). No vendemos ni cedemos tus datos a nadie.</p>
+<p>Para funcionar usamos proveedores que tratan los datos por nuestra cuenta: Supabase (cuentas y base de datos), Brevo (envío de correos), GitHub (alojamiento de la web) y Google (publicidad). No vendemos ni cedemos tus datos a nadie.</p>
 <h2>Cuánto tiempo los guardamos</h2>
 <p>Mientras mantengas la cuenta. Los anuncios caducan a los 90 días. Si borras tu cuenta desde «Mi cuenta», se eliminan tu perfil, tus anuncios y tus comentarios.</p>
 <h2>Tus derechos</h2>
 <p>Puedes acceder a tus datos, corregirlos, borrarlos, oponerte a su uso, pedir su portabilidad o limitar su tratamiento escribiéndonos a {contacto}. Si crees que no los tratamos bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
 <h2>Cookies</h2>
-<p>La web no usa cookies de publicidad ni de analítica. Al iniciar sesión, tu navegador guarda la sesión de tu cuenta, necesaria para usar el foro y los comentarios.</p>
+<p>Al iniciar sesión, tu navegador guarda la sesión de tu cuenta, necesaria para usar el foro y los comentarios.</p>
+<h2>Publicidad</h2>
+<p>La web muestra anuncios de Google AdSense. Google y sus socios pueden usar cookies para mostrar anuncios y medir su rendimiento; los anuncios personalizados solo se muestran si das tu consentimiento en el aviso de cookies, que puedes cambiar en cualquier momento. Más información en <a href="https://policies.google.com/technologies/ads?hl=es" rel="noopener">policies.google.com/technologies/ads</a>.</p>
 </div></article>"""
 
 
@@ -264,6 +269,24 @@ def sitemap(items):
         f'User-agent: *\nDisallow: /fuente/\nSitemap: {SITE_URL}/sitemap.xml\n')
 
 
+def adsense():
+    """Mete el código de AdSense en todas las páginas públicas y crea ads.txt."""
+    for dirpath, dirs, files in os.walk(ROOT):
+        rel = os.path.relpath(dirpath, ROOT)
+        if rel.split(os.sep)[0] in ('.git', '.github', 'fuente', 'scripts', 'supabase', 'node_modules') + SIN_ANUNCIOS:
+            continue
+        for f in files:
+            if not f.endswith('.html'):
+                continue
+            path = os.path.join(dirpath, f)
+            html = open(path, encoding='utf-8').read()
+            if 'adsbygoogle.js' in html or '</head>' not in html:
+                continue
+            open(path, 'w', encoding='utf-8').write(html.replace('</head>', ADSENSE_TAG + '</head>', 1))
+    open(os.path.join(ROOT, 'ads.txt'), 'w', encoding='utf-8').write(
+        f'google.com, {ADSENSE_ID.replace("ca-", "")}, DIRECT, f08c47fec0942fa0\n')
+
+
 def main():
     data = json.load(open(DATA, encoding='utf-8'))
     slugs = [a['slug'] for a in data]
@@ -286,6 +309,7 @@ def main():
     update_hero(items)
     update_nav()
     paginas_comunidad()
+    adsense()
     sitemap(items)
     print(f'{len(items)} noticias generadas. Portada: ' + ' | '.join(a['title'] for a in items[:3]))
 
