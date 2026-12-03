@@ -124,7 +124,9 @@ section[id] { scroll-margin-top: 1.4rem; }
 .price-grid .price small { font-size: .95rem; font-weight: 700; color: var(--muted); }
 .price-grid p:last-child { margin-top: .75rem; color: var(--muted); }
 .price-note { margin-top: 1.1rem; color: var(--muted); }
-@media (max-width: 53rem) { .price-grid { grid-template-columns: 1fr; } }
+.price-grid { grid-template-columns: repeat(4, minmax(0,1fr)); }
+@media (max-width: 70rem) { .price-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 36rem) { .price-grid { grid-template-columns: 1fr; } }
 
 /* Nosotros / método (dic 2026) */
 .about-sub { margin-top: 1.6rem; font-size: 1.15rem; color: var(--accent); }
