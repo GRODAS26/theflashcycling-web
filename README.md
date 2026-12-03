@@ -21,7 +21,8 @@ Web estática de TheFlashCycling y FlashBack.DR, publicada con GitHub Pages.
 
 | Dónde | Nombre | Valor |
 |---|---|---|
-| Secrets → Actions | `IG_TOKEN` | Token de larga duración de la API de Instagram |
+| Secrets → Actions | `IG_TOKEN` | Token de la API de Instagram (inicio de sesión unificado de Meta) |
+| Secrets → Actions | `META_APP_ID` / `META_APP_SECRET` | Identificador y clave secreta de la app de Meta (para renovar el token) |
 | Secrets → Actions | `GH_PAT` | Token de GitHub de grano fino, solo este repo, permiso *Secrets: Read and write* |
 | Variables → Actions | `SITE_URL` | `https://tudominio.com` |
 | Variables → Actions | `DOMINIO` | `tudominio.com` |
