@@ -32,7 +32,7 @@ MENU = [('Inicio', 'index.html'), ('Noticias', 'noticias/index.html'), ('Foro', 
         ('Calendario', 'calendario/index.html'), ('FlashBack.DR', 'flashback-dr/index.html')]
 SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'
 # Datos para las páginas legales. Rellenar el correo antes de lanzar.
-LEGAL = {'responsable': 'TheFlashCycling', 'email': os.environ.get('CONTACTO_EMAIL', '')}
+LEGAL = {'responsable': 'TheFlashCycling', 'email': os.environ.get('CONTACTO_EMAIL') or 'flashbackdiegorodas@gmail.com'}
 
 
 def nav(up, actual):
