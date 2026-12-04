@@ -426,3 +426,7 @@ h1, h2, h3, .story-copy :is(h2,h3), .event h3 {
 .event:hover { background: color-mix(in srgb, var(--surface) 86%, var(--red)); }
 .event:has(.event-sources a:first-child:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .hero img { transition: none; } }
+
+/* Títulos del listado: espacio para el subrayado al pasar el ratón (dic 2026) */
+.news-list h2 { line-height: 1.12; }
+.news-list h2 a:hover { text-underline-offset: .12em; text-decoration-thickness: 2px; }
