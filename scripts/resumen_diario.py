@@ -16,6 +16,8 @@ import html, json, os, sys, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+sys.path.insert(0, os.path.join(ROOT, 'fuente'))
+from noticias import cargar as cargar_noticias  # noqa: E402
 SUPA = os.environ.get('SUPABASE_URL', '').rstrip('/')
 KEY = os.environ.get('SUPABASE_SERVICE_KEY', '')
 BREVO = os.environ.get('BREVO_API_KEY', '')
@@ -65,8 +67,7 @@ def destinatarios():
 def novedades():
     hoy = datetime.now(MADRID).date()
     desde = (hoy - timedelta(days=1)).isoformat()
-    noticias = [a for a in json.load(open(os.path.join(ROOT, 'fuente', 'noticias.json'), encoding='utf-8')) if a['date'] >= desde]
-    noticias.sort(key=lambda a: a['date'], reverse=True)
+    noticias = [a for a in cargar_noticias(ROOT, comprobar_imagenes=False) if a['date'] >= desde]
     hace24 = (datetime.now(timezone.utc) - timedelta(hours=24)).strftime('%Y-%m-%dT%H:%M:%SZ')
     anuncios = supa('/rest/v1/anuncios?' + urllib.parse.urlencode({
         'select': 'id,categoria,titulo,zona', 'oculto': 'eq.false', 'creado': f'gte.{hace24}', 'order': 'creado.desc'})) or []

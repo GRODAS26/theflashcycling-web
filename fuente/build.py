@@ -15,8 +15,10 @@ JSON (y su imagen en contenido/imagenes/) y volver a ejecutar este script.
 import html, json, os, re, sys
 from datetime import date
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import noticias  # noqa: E402  (fuente/noticias.py: carga y valida las noticias)
+
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..'))
-DATA = os.path.join(ROOT, 'fuente', 'noticias.json')
 CSS = 'site.e8357aee82c804c2.css'
 SITE_URL = (os.environ.get('SITE_URL') or 'https://theflashcycling.com').rstrip('/')  # p. ej. https://theflashcycling.com
 MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sept', 'oct', 'nov', 'dic']
@@ -288,18 +290,10 @@ def adsense():
 
 
 def main():
-    data = json.load(open(DATA, encoding='utf-8'))
-    slugs = [a['slug'] for a in data]
-    if len(slugs) != len(set(slugs)):
-        sys.exit('Hay slugs repetidos en noticias.json')
-    for a in data:
-        for k in ('slug', 'title', 'dek', 'date', 'category', 'paragraphs'):
-            if not a.get(k):
-                sys.exit(f'Falta «{k}» en la noticia {a.get("slug")}')
-        if a.get('cover') and os.environ.get('CHECK_IMAGES', '1') == '1' and not os.path.exists(os.path.join(ROOT, a['cover']['src'])):
-            sys.exit(f'No existe la imagen {a["cover"]["src"]} ({a["slug"]}). Usa CHECK_IMAGES=0 si las imágenes ya están publicadas.')
-    # Más reciente primero; a igual fecha se respeta el orden del JSON.
-    items = sorted(data, key=lambda a: a['date'], reverse=True)
+    try:
+        items = noticias.cargar(ROOT, os.environ.get('CHECK_IMAGES', '1') == '1')
+    except noticias.NoticiaInvalida as err:
+        sys.exit(str(err))
     for a in items:
         d = os.path.join(ROOT, 'noticias', a['slug'])
         os.makedirs(d, exist_ok=True)

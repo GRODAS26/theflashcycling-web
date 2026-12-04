@@ -9,8 +9,9 @@ Web estática de TheFlashCycling y FlashBack.DR, publicada con GitHub Pages.
    y deja cada post nuevo en `fuente/instagram/pendientes/<CODIGO>.json`, con la portada en
    `contenido/imagenes/ig-<CODIGO>.jpg` y las diapositivas en `fuente/instagram/diapositivas/<CODIGO>/`.
 2. **Claude redacta** (tarea programada diaria). Lee los pendientes, mira las diapositivas, busca
-   contexto con fuentes, añade la noticia al principio de `fuente/noticias.json`, mueve el pendiente
-   a `fuente/instagram/procesados/` y hace push.
+   contexto con fuentes y redacta. Lo mecánico lo hace `fuente/noticias.py` (con tests en `tests/`):
+   `pendientes` da el orden de trabajo, `publicar CODIGO texto.json` añade la noticia al principio de
+   `fuente/noticias.json` y retira el pendiente, y `descartar CODIGO "motivo"` lo retira sin publicar.
 3. **GitHub → web** (`.github/workflows/web.yml`, en cada push a `main`). Ejecuta
    `python fuente/build.py .`, que genera las páginas de noticias, el listado, el bloque
    «Últimas noticias» de la portada, `sitemap.xml` y `robots.txt`, y publica en GitHub Pages.
