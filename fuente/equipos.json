@@ -63,7 +63,32 @@
           "nombre": "Marc Zafra",
           "movimiento": "ficha",
           "desde": "Soudal Quick-Step Devo Team",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "nacimiento": "2006-09-22",
+            "nacionalidad": "España",
+            "fuente": "https://www.procyclingstats.com/rider/marc-zafra-coronellas/2024",
+            "completo": "Marc Zafra Coronellas"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Soudal Quick-Step Devo Team",
+              "fuente": "https://soudal-quickstepteam.com/en/team/marc-zafra"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2024,
+              "texto": "Campeón de España júnior en ruta (Avilés), con la selección catalana",
+              "fuente": "https://elpeloton.net/2024/07/marc-zafra-le-da-a-cataluna-el-campeonato-de-espana-junior-de-aviles"
+            },
+            {
+              "temporada": 2024,
+              "texto": "2.º en la general de la Vuelta a la Subbética júnior y Mundial júnior en ruta con la selección española",
+              "fuente": "https://www.procyclingstats.com/rider/marc-zafra-coronellas/2024"
+            }
+          ]
         },
         {
           "nombre": "Marcos Freire",
@@ -106,13 +131,43 @@
           "nombre": "William Quintero",
           "movimiento": "ficha",
           "desde": "GW Erco",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "William Esteban Quintero Poveda",
+            "nacimiento": "2007-07-01",
+            "nacionalidad": "Colombia",
+            "fuente": "https://www.procyclingstats.com/rider/william-esteban-quintero"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "GW Erco SportFitness",
+              "fuente": "https://www.procyclingstats.com/rider/william-esteban-quintero"
+            }
+          ]
         },
         {
           "nombre": "Lucas Olvera",
           "movimiento": "ficha",
           "desde": "Team MP Group",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "nacimiento": "2006-12-22",
+            "nacionalidad": "España",
+            "fuente": "https://www.procyclingstats.com/rider/lucas-olvera/2024"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025",
+              "equipo": "Team MP Group",
+              "fuente": "https://www.procyclingstats.com/rider/lucas-olvera"
+            },
+            {
+              "temporadas": "2023-2024",
+              "equipo": "Team Torrent-Tadesan-Purito",
+              "fuente": "https://www.procyclingstats.com/rider/lucas-olvera"
+            }
+          ]
         },
         {
           "nombre": "Igor Iriarte",
@@ -136,19 +191,66 @@
           "nombre": "Ferran Torrà",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Ferran Torra Maldonado",
+            "nacimiento": "2008-11-26",
+            "fuente": "https://www.procyclingstats.com/rider/ferran-torra"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "KH-7 Cycling Team",
+              "fuente": "https://www.procyclingstats.com/rider/ferran-torra"
+            }
+          ]
         },
         {
           "nombre": "Lucas Strahodinsky",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Lucas Strahodinsky Pouderoux",
+            "lugar": "Roses (Girona)",
+            "fuente": "https://elpeloton.net/2026/11/pepe-vega-y-lucas-strahodinsky-vestiran-el-maillot-de-caja-rural-alea/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Purito Cycling Team",
+              "fuente": "https://elpeloton.net/2026/11/pepe-vega-y-lucas-strahodinsky-vestiran-el-maillot-de-caja-rural-alea/"
+            }
+          ]
         },
         {
           "nombre": "José Vega",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "José Vega Serrato",
+            "fuente": "https://elpeloton.net/2026/11/pepe-vega-y-lucas-strahodinsky-vestiran-el-maillot-de-caja-rural-alea/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "ElectroMercantil",
+              "fuente": "https://elpeloton.net/2026/11/pepe-vega-y-lucas-strahodinsky-vestiran-el-maillot-de-caja-rural-alea/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2025,
+              "texto": "Ganador de la Vuelta a Gran Canaria júnior en su primer año en la categoría",
+              "fuente": "https://elpeloton.net/2026/11/pepe-vega-y-lucas-strahodinsky-vestiran-el-maillot-de-caja-rural-alea/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Etapa y general de la Vuelta a Gran Canaria, última etapa de la Vuelta a Cantabria y 4.º en el Campeonato de España júnior (Sabiñánigo); convocado con la selección",
+              "fuente": "https://elpeloton.net/2026/11/pepe-vega-y-lucas-strahodinsky-vestiran-el-maillot-de-caja-rural-alea/"
+            }
+          ]
         },
         {
           "nombre": "Samuel Rodríguez",
