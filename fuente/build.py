@@ -273,6 +273,26 @@ def sitemap(items, extra=()):
         f'User-agent: *\nDisallow: /fuente/\nSitemap: {SITE_URL}/sitemap.xml\n')
 
 
+def version_css():
+    """Añade ?v=<huella> a las hojas de estilo propias: si cambian, navegadores y Cloudflare descargan la nueva."""
+    import hashlib
+    huellas = {}
+    for f in os.listdir(ROOT):
+        if f.endswith('.css'):
+            huellas[f] = hashlib.sha256(open(os.path.join(ROOT, f), 'rb').read()).hexdigest()[:10]
+    patron = re.compile(r'(href="(?:\.\./)*)(' + '|'.join(map(re.escape, huellas)) + r')(?:\?v=[0-9a-f]+)?"')
+    for dirpath, dirs, files in os.walk(ROOT):
+        if os.path.relpath(dirpath, ROOT).split(os.sep)[0] in ('.git', '.github', 'fuente', 'scripts', 'supabase', 'node_modules'):
+            continue
+        for f in files:
+            if f.endswith('.html'):
+                path = os.path.join(dirpath, f)
+                html = open(path, encoding='utf-8').read()
+                nuevo = patron.sub(lambda m: f'{m.group(1)}{m.group(2)}?v={huellas[m.group(2)]}"', html)
+                if nuevo != html:
+                    open(path, 'w', encoding='utf-8').write(nuevo)
+
+
 def adsense():
     """Mete el código de AdSense en todas las páginas públicas y crea ads.txt."""
     for dirpath, dirs, files in os.walk(ROOT):
@@ -461,6 +481,7 @@ def main():
     paginas_comunidad()
     rutas_equipos = paginas_equipos(items)
     adsense()
+    version_css()
     sitemap(items, rutas_equipos)
     print(f'{len(items)} noticias generadas. Portada: ' + ' | '.join(a['title'] for a in items[:3]))
 
