@@ -402,19 +402,38 @@ def paginas_equipos(items):
             dest = ''
             if c.get('destacados'):
                 lis = ''.join(f'<li><strong>{d["temporada"]}</strong> · {e(d["texto"])}</li>' for d in sorted(c['destacados'], key=lambda d: -d['temporada']))
-                dest = f'<section class="eq-bloque"><h2>Lo más destacado</h2><ul class="eq-destacados">{lis}</ul></section>'
+                dest = f'<section class="eq-bloque"><h2>Palmarés</h2><ul class="eq-destacados">{lis}</ul></section>'
+            pf = c.get('perfil', {})
+            nac = pf.get('nacimiento') or c.get('nacimiento')
             ficha = [('Equipo', f'<a href="{up}equipos/{eq["slug"]}/index.html">{e(eq["nombre"])}</a>'), ('Situación', e(MOV[c["movimiento"]] + (" (no oficial)" if c.get("oficial") is False else "")))]
             if c.get('desde'):
                 ficha.append(('Procede de', e(c['desde'])))
-            if c.get('nacimiento'):
-                ficha.append(('Nacimiento', e(fecha(c['nacimiento']) if len(c['nacimiento']) == 10 else c['nacimiento'])))
+            if nac:
+                edad = date.today().year - int(nac[:4]) - (1 if len(nac) == 10 and date.today().strftime('%m-%d') < nac[5:] else 0)
+                ficha.append(('Nacimiento', e((fecha(nac) if len(nac) == 10 else nac) + (f' ({edad} años)' if len(nac) == 10 else ''))))
+                ficha.append(('Categoría ' + str(temp), 'Sub-23' if temp - int(nac[:4]) <= 22 else 'Élite'))
+            for k, etiqueta in (('lugar', 'Lugar de nacimiento'), ('nacionalidad', 'Nacionalidad')):
+                if pf.get(k):
+                    ficha.append((etiqueta, e(pf[k])))
+            if pf.get('altura'):
+                ficha.append(('Altura', f'{pf["altura"]:.2f} m'.replace('.', ',')))
+            if pf.get('peso'):
+                ficha.append(('Peso', f'{pf["peso"]:g} kg'))
+            tray = ''
+            if c.get('trayectoria'):
+                lis = ''.join(f'<li><strong>{e(t["temporadas"])}</strong> {e(t["equipo"])}</li>' for t in c['trayectoria'])
+                tray = f'<section class="eq-bloque"><h2>Trayectoria</h2><ul class="eq-trayectoria">{lis}</ul></section>'
+            foto = ''
+            if c.get('foto'):
+                foto = f'<figure class="eq-foto"><img src="{up}{e(c["foto"]["src"])}" alt="{e(c["nombre"])}" width="320" height="400"><figcaption>Foto: {e(c["foto"]["credito"])}</figcaption></figure>'
             dl = ''.join(f'<div><dt>{k}</dt><dd>{val}</dd></div>' for k, val in ficha)
+            sub_c = f'<p>{e(pf["completo"])}</p>' if pf.get('completo') and pf['completo'] != c['nombre'] else ''
             rel_c = _lista_noticias(_relacionadas(textos, items, [c['nombre']]), up)
-            urls_c = [c['fuente']] + [r['fuente'] for r in c['resultados']] + [d['fuente'] for d in c.get('destacados', [])]
+            urls_c = [c['fuente'], pf.get('fuente')] + [r['fuente'] for r in c['resultados']] + [d['fuente'] for d in c.get('destacados', [])] + [t['fuente'] for t in c.get('trayectoria', [])]
             cuerpo = (f'<div class="article-actions"><a class="back" href="{up}equipos/{eq["slug"]}/index.html">{e(eq["nombre"])}</a></div>'
-                      f'<header class="page-head eq-head"><div><p class="tag">Corredor · {temp}</p><h1>{e(c["nombre"])}</h1></div>'
+                      f'<header class="page-head eq-head"><div><p class="tag">Corredor · {temp}</p><h1>{e(c["nombre"])}</h1>{sub_c}</div>'
                       f'<dl class="eq-cifras"><div><dt>Victorias {temp}</dt><dd>{v}</dd></div><div><dt>Podios {temp}</dt><dd>{p}</dd></div></dl></header>'
-                      f'<dl class="eq-ficha">{dl}</dl>{res_c}{dest}{rel_c}{_fuentes(urls_c)}')
+                      f'<div class="eq-perfil">{foto}<dl class="eq-ficha">{dl}</dl></div>{res_c}{dest}{tray}{rel_c}{_fuentes(urls_c)}')
             _pagina(f'corredores/{c["slug"]}/', f'{c["nombre"]} ({eq["nombre"]})', f'{c["nombre"]}, corredor del {eq["nombre"]} en {temp}: ficha, victorias, podios y noticias.', cuerpo, up)
             rutas.append(f'corredores/{c["slug"]}/')
     r = datos['ranking']

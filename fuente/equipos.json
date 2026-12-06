@@ -27,6 +27,26 @@
               "texto": "Ganó la Vigo Copa de España, última prueba de la Copa de España élite y sub-23",
               "fuente": "https://www.ciclo21.com/copa-espana-elite-sub-23-2026-vigo-cepa/"
             }
+          ],
+          "perfil": {
+            "completo": "Iker Pérez Lucas",
+            "nacimiento": "2004-10-20",
+            "nacionalidad": "España",
+            "altura": 1.8,
+            "peso": 64.0,
+            "fuente": "https://procyclingstats.com/rider/iker-perez-lucas"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025",
+              "equipo": "Caja Rural-Seguros RGA (stagiaire desde agosto)",
+              "fuente": "https://procyclingstats.com/rider/iker-perez-lucas"
+            },
+            {
+              "temporadas": "2023-2026",
+              "equipo": "Caja Rural-Alea",
+              "fuente": "https://procyclingstats.com/rider/iker-perez-lucas"
+            }
           ]
         },
         {
@@ -45,7 +65,38 @@
           "nombre": "Marcos Freire",
           "movimiento": "ficha",
           "desde": "UAE Team Emirates Gen Z (cedido)",
-          "fuente": "https://www.cyclingnews.com/pro-cycling/teams-riders/uae-team-emirates-xrg-development-rider-and-son-of-oscar-freire-sent-on-rare-loan-transfer-move-to-spanish-amateur-team/"
+          "fuente": "https://www.cyclingnews.com/pro-cycling/teams-riders/uae-team-emirates-xrg-development-rider-and-son-of-oscar-freire-sent-on-rare-loan-transfer-move-to-spanish-amateur-team/",
+          "perfil": {
+            "completo": "Marcos Freire Cobo",
+            "nacimiento": "2006-07-16",
+            "lugar": "Sorengo (Suiza)",
+            "nacionalidad": "España",
+            "fuente": "https://en.wikipedia.org/wiki/Marcos_Freire"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "UAE Team Emirates Gen Z",
+              "fuente": "https://en.wikipedia.org/wiki/Marcos_Freire"
+            },
+            {
+              "temporadas": "2023-2024",
+              "equipo": "Bathco Cycling Team",
+              "fuente": "https://en.wikipedia.org/wiki/Marcos_Freire"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "2.º en la 3.ª etapa de la Volta a Portugal do Futuro y 9.º en el GP della Liberazione sub-23",
+              "fuente": "https://www.cyclingnews.com/pro-cycling/teams-riders/uae-team-emirates-xrg-development-rider-and-son-of-oscar-freire-sent-on-rare-loan-transfer-move-to-spanish-amateur-team/"
+            },
+            {
+              "temporada": 2025,
+              "texto": "Debut con el UAE Team Emirates XRG en la Vuelta a Mallorca",
+              "fuente": "https://en.wikipedia.org/wiki/Marcos_Freire"
+            }
+          ]
         },
         {
           "nombre": "William Quintero",
@@ -269,6 +320,26 @@
               "texto": "Campeón de España sub-23 de carretera en Sabiñánigo",
               "fuente": "https://www.sportlife.es/ciclismoafondo/competicion/noticias-resultados-ciclismo/manuel-sanroma-rompe-sabinanigo-se-viste-campeon-espana-sub-23_328961_102.html"
             }
+          ],
+          "perfil": {
+            "completo": "Manuel Sanroma Arroyo",
+            "nacimiento": "2005-05-07",
+            "nacionalidad": "España",
+            "altura": 1.82,
+            "peso": 68.0,
+            "fuente": "https://www.procyclingstats.com/rider/manuel-sanroma1"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "Hasta 2025",
+              "equipo": "Valverde Team",
+              "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+            },
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Cortizo",
+              "fuente": "https://www.procyclingstats.com/rider/manuel-sanroma1"
+            }
           ]
         },
         {
@@ -281,7 +352,12 @@
               "texto": "Ganador de la Vuelta a Zamora, 2.º en la Vuelta a Castilla y León y 3.º en la Vuelta a Salamanca",
               "fuente": "https://equipocortizo.com/samuel-fajardo-continuara-una-temporada-mas-en-el-equipo-cortizo/"
             }
-          ]
+          ],
+          "perfil": {
+            "nacimiento": "2004-05-18",
+            "nacionalidad": "España",
+            "fuente": "https://the-sports.org/samuel-fajardo-cycling-spf738132.html"
+          }
         },
         {
           "nombre": "Marc Rubirola",
@@ -406,7 +482,22 @@
           "nombre": "Alejandro Abril",
           "movimiento": "ficha",
           "desde": "Equipo Finisher",
-          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/",
+          "perfil": {
+            "nacimiento": "2005-05-23",
+            "lugar": "Murcia",
+            "nacionalidad": "España",
+            "altura": 1.82,
+            "peso": 64.0,
+            "fuente": "https://www.procyclingstats.com/rider/alejandro-abril"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Equipo Finisher",
+              "fuente": "https://www.procyclingstats.com/rider/alejandro-abril"
+            }
+          ]
         },
         {
           "nombre": "Bernardo Cambareri",
@@ -745,7 +836,34 @@
           "movimiento": "ficha",
           "desde": "Equipo Kern Pharma (profesional)",
           "nacimiento": "2004-02-22",
-          "fuente": "https://theflashcycling.com/noticias/ibai-azanza-vuelve-al-campo-amateur-con-el-bbk-euskadi-tras-dos-anos-e/"
+          "fuente": "https://theflashcycling.com/noticias/ibai-azanza-vuelve-al-campo-amateur-con-el-bbk-euskadi-tras-dos-anos-e/",
+          "perfil": {
+            "completo": "Ibai Azanza Burusco",
+            "nacimiento": "2004-02-22",
+            "lugar": "Pamplona",
+            "nacionalidad": "España",
+            "altura": 1.93,
+            "fuente": "https://www.domestiquecycling.com/en/riders/ibai-azanza/highlights/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Equipo Kern Pharma (profesional)",
+              "fuente": "https://www.cyclingnews.com/riders/ibai-azanza/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2022,
+              "texto": "Campeón de España de contrarreloj júnior",
+              "fuente": "https://www.the-sports.org/ibai-azanza-burusco-cycling-spf687960.html"
+            },
+            {
+              "temporada": 2025,
+              "texto": "20.º en la general del Tour of Magnificent Qinghai",
+              "fuente": "https://www.procyclingstats.com/rider/ibai-azanza/statistics/overview"
+            }
+          ]
         },
         {
           "nombre": "Aimar Alarcia",

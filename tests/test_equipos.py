@@ -84,6 +84,28 @@ class Resultado(Base):
             E.poner_resultado(self.root, 'Nadie', '2027-03-01', 'Guadiana', 1, URL)
 
 
+class Perfil(Base):
+    def test_perfil_y_trayectoria(self):
+        E.poner_perfil(self.root, 'Iker Pérez', URL, completo='Iker Pérez Lucas', nacimiento='2005-05-07', altura='1.82', peso='68')
+        E.poner_trayectoria(self.root, 'Iker Pérez', '2024', 'Equipo Júnior', URL)
+        E.poner_trayectoria(self.root, 'Iker Pérez', '2025-2026', 'Equipo Uno', URL)
+        c = E.cargar(self.root)['equipos'][0]['corredores'][0]
+        self.assertEqual((c['perfil']['altura'], c['perfil']['peso']), (1.82, 68.0))
+        self.assertEqual(c['trayectoria'][0]['temporadas'], '2025-2026')
+
+    def test_datos_imposibles(self):
+        for malo in ({'altura': '182'}, {'peso': '6.8'}, {'nacimiento': '1977-05-09'}):
+            with self.assertRaises(E.DatoInvalido):
+                E.poner_perfil(self.root, 'Iker Pérez', URL, **malo)
+
+    def test_foto_sin_permiso_falla(self):
+        d = self.datos()
+        d['equipos'][0]['corredores'][0]['foto'] = {'src': 'media/corredores/x.jpg', 'credito': 'Equipo'}
+        self.escribir(d)
+        with self.assertRaises(E.DatoInvalido):
+            E.cargar(self.root)
+
+
 class Baja(Base):
     def test_quita_de_la_plantilla(self):
         E.poner_baja(self.root, 'uno', 'Iker Pérez', URL, destino='Profesional')

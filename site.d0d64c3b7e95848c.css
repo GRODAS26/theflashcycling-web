@@ -552,3 +552,11 @@ h2 { font-family: var(--headline); font-weight: 400; letter-spacing: 0; }
 .hero h1 { font-size: clamp(3rem, 6.4vw, 5.4rem); max-width: 9ch; }
 .hero p { max-width: 34ch; }
 @media (max-width: 50rem) { .header { position: static; } }
+/* Perfil de corredor */
+.eq-perfil { display: flex; gap: 1.4rem; align-items: start; max-width: 54rem; margin-bottom: 2rem; }
+.eq-perfil .eq-ficha { flex: 1; margin: 0; }
+.eq-foto { flex: 0 0 9.5rem; margin: 0; }
+.eq-foto img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; border-radius: 4px; }
+.eq-foto figcaption { color: var(--muted); font-size: .72rem; margin-top: .35rem; }
+.eq-trayectoria strong { display: inline-block; min-width: 6.5rem; font-variant-numeric: tabular-nums; }
+@media (max-width: 40rem) { .eq-perfil { flex-direction: column; } .eq-foto { flex-basis: auto; width: 9.5rem; } }

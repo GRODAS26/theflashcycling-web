@@ -6,11 +6,19 @@ Es el único sitio que conoce la forma de fuente/equipos.json. Lo usan build.py 
 
 Uso por línea de órdenes (desde la raíz del repo):
   python3 fuente/equipos.py estado
+  python3 fuente/equipos.py sin-perfil [N]    corredores sin perfil, en orden de ranking (los siguientes a completar)
       equipos en orden de ranking, con corredores, bajas y resultados (para saber cuál completar)
   python3 fuente/equipos.py corredor EQUIPO "Nombre" renueva|ficha|continua URL [--desde "Equipo"] [--no-oficial] [--nacimiento AAAA]
   python3 fuente/equipos.py baja EQUIPO "Nombre" URL [--destino "Equipo"]
   python3 fuente/equipos.py resultado "Nombre" AAAA-MM-DD "Carrera" PUESTO URL
-  python3 fuente/equipos.py destacado "Nombre" TEMPORADA "Texto" URL
+  python3 fuente/equipos.py destacado "Nombre" TEMPORADA "Texto" URL      (palmarés: victorias y títulos de temporadas pasadas)
+  python3 fuente/equipos.py perfil "Nombre" URL [--completo "Nombre Apellido Apellido"] [--nacimiento AAAA-MM-DD]
+                                   [--lugar "Ciudad"] [--nacionalidad "España"] [--altura 1.82] [--peso 68]
+  python3 fuente/equipos.py trayectoria "Nombre" "2024-2025" "Equipo" URL   (equipos anteriores)
+
+Antes de añadir datos de una ficha externa (ProCyclingStats, FirstCycling…), comprueba que es el mismo corredor:
+el año de nacimiento debe cuadrar con élite/sub-23 y la ficha debe mostrar su equipo actual o el de procedencia.
+Fotos: solo las que envíe el equipo o el corredor con permiso (campo «foto» con src en media/corredores/, crédito y permiso).
 
 EQUIPO es el slug del equipo (lo muestra «estado»). Toda línea nueva necesita la URL de su fuente.
 """
@@ -43,6 +51,27 @@ def _url(u, donde):
         raise DatoInvalido(f'Falta la fuente (URL) en {donde}')
 
 
+def validar_perfil(c, donde):
+    """Campos opcionales del perfil: si están, tienen que tener sentido y fuente."""
+    p = c.get('perfil')
+    if p:
+        _url(p.get('fuente'), f'perfil de {donde}')
+        if p.get('altura') is not None and not 1.4 <= float(p['altura']) <= 2.2:
+            raise DatoInvalido(f'Altura imposible en {donde}: {p["altura"]} (en metros, p. ej. 1.82)')
+        if p.get('peso') is not None and not 40 <= float(p['peso']) <= 110:
+            raise DatoInvalido(f'Peso imposible en {donde}: {p["peso"]} (en kg)')
+    nac = (p or {}).get('nacimiento') or c.get('nacimiento')
+    if nac and not re.fullmatch(r'(19[89]\d|20[01]\d)(-\d{2}-\d{2})?', nac):
+        raise DatoInvalido(f'Nacimiento no válido en {donde}: {nac} (AAAA o AAAA-MM-DD, entre 1980 y 2019)')
+    for t in c.get('trayectoria', []):
+        if not t.get('temporadas') or not t.get('equipo'):
+            raise DatoInvalido(f'Trayectoria incompleta en {donde}: {t}')
+        _url(t.get('fuente'), f'trayectoria de {donde}')
+    f = c.get('foto')
+    if f and not (f.get('src', '').startswith('media/corredores/') and f.get('credito') and f.get('permiso')):
+        raise DatoInvalido(f'Foto de {donde}: necesita src en media/corredores/, crédito y permiso')
+
+
 def validar(datos):
     slugs_eq, slugs_co = set(), {}
     for eq in datos['equipos']:
@@ -69,6 +98,7 @@ def validar(datos):
                 _url(r.get('fuente'), f'resultado de {donde}')
             for d in c.get('destacados', []):
                 _url(d.get('fuente'), f'destacado de {donde}')
+            validar_perfil(c, donde)
         for b in eq.get('bajas', []):
             _url(b.get('fuente'), f'baja {b.get("nombre")} ({eq["nombre"]})')
 
@@ -84,6 +114,7 @@ def cargar(root):
             c['slug'] = slug(c['nombre'])
             c.setdefault('resultados', [])
             c['resultados'].sort(key=lambda r: r['fecha'], reverse=True)
+            c.get('trayectoria', []).sort(key=_ultimo_anio, reverse=True)
     return datos
 
 
@@ -175,6 +206,38 @@ def poner_destacado(root, nombre, temporada, texto, fuente):
     _guardar(root, datos)
 
 
+def _ultimo_anio(t):
+    anios = re.findall(r'\d{4}', t['temporadas'])
+    return max(map(int, anios)) if anios else 0
+
+
+def sin_perfil(root):
+    """Corredores sin perfil, en orden de ranking de su equipo: los primeros son los que hay que completar antes."""
+    return [(eq['slug'], c['nombre']) for eq in cargar(root)['equipos'] for c in eq.get('corredores', []) if not c.get('perfil')]
+
+
+def poner_perfil(root, nombre, fuente, **campos):
+    """Datos personales (nombre completo, nacimiento, lugar, nacionalidad, altura, peso) con su fuente."""
+    datos = _leer(root)
+    c = _corredor(datos, nombre)
+    perfil = c.setdefault('perfil', {})
+    for k, v in campos.items():
+        if v not in (None, ''):
+            perfil[k] = float(v) if k in ('altura', 'peso') else v.strip()
+    perfil['fuente'] = fuente
+    _guardar(root, datos)
+
+
+def poner_trayectoria(root, nombre, temporadas, equipo, fuente):
+    datos = _leer(root)
+    t = _corredor(datos, nombre).setdefault('trayectoria', [])
+    if any(x['temporadas'] == temporadas and normaliza(x['equipo']) == normaliza(equipo) for x in t):
+        raise DatoInvalido('Esa etapa ya está anotada')
+    t.append({'temporadas': temporadas.strip(), 'equipo': equipo.strip(), 'fuente': fuente})
+    t.sort(key=_ultimo_anio, reverse=True)
+    _guardar(root, datos)
+
+
 def resumen(c, temporada):
     """Victorias y podios de la temporada en curso."""
     res = [r for r in c.get('resultados', []) if r['fecha'].startswith(str(temporada))]
@@ -219,6 +282,20 @@ def _main(argv):
             nombre, fecha, carrera, puesto, url = args
             poner_resultado(root, nombre, fecha, carrera, puesto, url)
             print('Resultado anotado:', nombre, carrera, puesto)
+        elif orden == 'sin-perfil':
+            lista = sin_perfil(root)
+            for eq, nombre in lista[:int(args[0]) if args else len(lista)]:
+                print(f'{eq:<36} {nombre}')
+            print(f'Sin perfil: {len(lista)}')
+        elif orden == 'perfil':
+            campos = {k: _opcion(args, '--' + k) for k in ('completo', 'nacimiento', 'lugar', 'nacionalidad', 'altura', 'peso')}
+            nombre, url = args
+            poner_perfil(root, nombre, url, **campos)
+            print('Perfil actualizado:', nombre)
+        elif orden == 'trayectoria':
+            nombre, temporadas, equipo, url = args
+            poner_trayectoria(root, nombre, temporadas, equipo, url)
+            print('Trayectoria anotada:', nombre, temporadas, equipo)
         elif orden == 'destacado':
             nombre, temporada, texto, url = args
             poner_destacado(root, nombre, temporada, texto, url)
