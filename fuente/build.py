@@ -12,11 +12,12 @@ Rehace:
 Para publicar una noticia nueva basta con añadirla AL PRINCIPIO de la lista del
 JSON (y su imagen en contenido/imagenes/) y volver a ejecutar este script.
 """
-import html, json, os, re, sys
+import html, json, os, re, shutil, sys
 from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import noticias  # noqa: E402  (fuente/noticias.py: carga y valida las noticias)
+import equipos  # noqa: E402  (fuente/equipos.py: plantillas y resultados)
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..'))
 CSS = 'site.e8357aee82c804c2.css'
@@ -30,7 +31,7 @@ def fecha(iso):
     return f'{d} {MESES[m-1]} {y}'
 
 
-MENU = [('Inicio', 'index.html'), ('Noticias', 'noticias/index.html'), ('Foro', 'foro/index.html'),
+MENU = [('Inicio', 'index.html'), ('Noticias', 'noticias/index.html'), ('Equipos', 'equipos/index.html'), ('Foro', 'foro/index.html'),
         ('Calendario', 'calendario/index.html'), ('FlashBack.DR', 'flashback-dr/index.html')]
 ADSENSE_ID = 'ca-pub-7139753089942921'
 ADSENSE_TAG = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_ID}" crossorigin="anonymous"></script>'
@@ -258,12 +259,13 @@ def update_nav():
         open(p, 'w', encoding='utf-8').write(s)
 
 
-def sitemap(items):
+def sitemap(items, extra=()):
     if not SITE_URL:
         return
     today = date.today().isoformat()
     urls = [('', today), ('noticias/', items[0]['date'] if items else today), ('calendario/', today), ('flashback-dr/', today), ('creditos/', today), ('foro/', today), ('normas/', today), ('privacidad/', today)]
     urls += [(f'noticias/{a["slug"]}/', a['date']) for a in items]
+    urls += [(u, today) for u in extra]
     xml = ''.join(f'<url><loc>{e(SITE_URL + "/" + u)}</loc><lastmod>{d}</lastmod></url>' for u, d in urls)
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{xml}</urlset>\n')
@@ -289,6 +291,141 @@ def adsense():
         f'google.com, {ADSENSE_ID.replace("ca-", "")}, DIRECT, f08c47fec0942fa0\n')
 
 
+# ---- Equipos élite y sub-23 (datos en fuente/equipos.json, módulo fuente/equipos.py) ----
+
+MOV = {'renueva': 'Renueva', 'ficha': 'Fichaje', 'continua': 'Continúa'}
+
+
+def _texto_noticia(a):
+    return ' ' + equipos.normaliza(' '.join([a['title'], a['dek']] + [re.sub('<[^>]+>', ' ', p) for p in a['paragraphs']])) + ' '
+
+
+def _relacionadas(textos, items, nombres, maximo=6):
+    claves = [' ' + equipos.normaliza(n) + ' ' for n in nombres if n]
+    return [a for a, t in zip(items, textos) if any(k in t for k in claves)][:maximo]
+
+
+def _lista_noticias(rel, up):
+    if not rel:
+        return ''
+    lis = ''.join(f'<li><a href="{up}noticias/{a["slug"]}/index.html">{e(a["title"])}</a> <time datetime="{a["date"]}">{fecha(a["date"])}</time></li>' for a in rel)
+    return f'<section class="eq-bloque"><h2>Noticias</h2><ul class="eq-noticias">{lis}</ul></section>'
+
+
+TITULOS = {}  # URL de noticia propia -> título, para mostrar fuentes legibles
+
+
+def _dominio(u):
+    m = re.search(r'theflashcycling\.com/noticias/([^/]+)', u)
+    if m and m.group(1) in TITULOS:
+        return 'TheFlashCycling · ' + TITULOS[m.group(1)]
+    return re.sub(r'^https?://(www\.)?', '', u).split('/')[0]
+
+
+def _fuentes(urls):
+    urls = list(dict.fromkeys(u for u in urls if u))
+    if not urls:
+        return ''
+    lis = ''.join(f'<li><a href="{e(u)}" rel="noopener">{e(_dominio(u))}</a></li>' for u in urls)
+    return f'<section class="article-sources eq-fuentes" aria-label="Fuentes"><h2>Fuentes</h2><ul>{lis}</ul></section>'
+
+
+def _pagina(ruta, titulo, desc, cuerpo, up):
+    html = head(titulo, desc, up, None, 'website', ruta, 'Equipos') + f'  <main class="wrap main" id="contenido">{cuerpo}</main>\n' + foot(up)
+    d = os.path.join(ROOT, *ruta.strip('/').split('/'))
+    os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(html)
+
+
+def paginas_equipos(items):
+    """Genera /equipos/, una página por equipo y una por corredor. Devuelve las rutas para el sitemap."""
+    try:
+        datos = equipos.cargar(ROOT)
+    except equipos.DatoInvalido as err:
+        sys.exit(str(err))
+    temp = datos['temporada']
+    TITULOS.update({a['slug']: a['title'] for a in items})
+    textos = [_texto_noticia(a) for a in items]
+    shutil.rmtree(os.path.join(ROOT, 'equipos'), ignore_errors=True)
+    shutil.rmtree(os.path.join(ROOT, 'corredores'), ignore_errors=True)
+    rutas = ['equipos/']
+    tarjetas = []
+    for eq in datos['equipos']:
+        cs = eq.get('corredores', [])
+        vic = sum(equipos.resumen(c, temp)[0] for c in cs)
+        pod = sum(equipos.resumen(c, temp)[1] for c in cs)
+        estado = 'Plantilla en construcción' if len(cs) < 10 else f'{len(cs)} corredores'
+        tarjetas.append(
+            f'<li class="eq-tarjeta"><span class="eq-pos">{eq["posicion"]:02d}</span><div><h2><a href="{eq["slug"]}/index.html">{e(eq["nombre"])}</a></h2>'
+            f'<p>{e(eq.get("region") or "")}{" · " if eq.get("region") else ""}{estado}{f" · {vic} victorias" if vic else ""}</p></div></li>')
+        # Página del equipo
+        up = '../../'
+        filas = []
+        for c in cs:
+            v, p = equipos.resumen(c, temp)
+            mov = MOV[c['movimiento']] + (' · no oficial' if c.get('oficial') is False else '')
+            filas.append(f'<tr><th scope="row"><a href="{up}corredores/{c["slug"]}/index.html">{e(c["nombre"])}</a></th>'
+                         f'<td><span class="eq-mov eq-mov-{c["movimiento"]}">{e(mov)}</span></td><td>{e(c.get("desde", ""))}</td>'
+                         f'<td class="num">{v or ""}</td><td class="num">{p or ""}</td></tr>')
+        tabla = (f'<div class="eq-tabla-wrap"><table class="eq-tabla"><caption>Plantilla {temp}</caption><thead><tr><th scope="col">Corredor</th><th scope="col">Situación</th>'
+                 f'<th scope="col">Procede de</th><th scope="col" class="num">Victorias</th><th scope="col" class="num">Podios</th></tr></thead><tbody>{"".join(filas)}</tbody></table></div>'
+                 if filas else '')
+        aviso = ('<p class="eq-aviso">Plantilla en construcción: vamos añadiendo corredores según los equipos los anuncian.</p>' if len(cs) < 10 else '')
+        bajas = ''
+        if eq.get('bajas'):
+            lis = ''.join(f'<li>{e(b["nombre"])}{" → " + e(b["destino"]) if b.get("destino") else ""}</li>' for b in eq['bajas'])
+            bajas = f'<section class="eq-bloque"><h2>Salidas</h2><ul class="eq-bajas">{lis}</ul></section>'
+        resultados = sorted(((r, c) for c in cs for r in c['resultados'] if r['fecha'].startswith(str(temp)) and r['puesto'] <= 3), key=lambda x: x[0]['fecha'], reverse=True)
+        res = ''
+        if resultados:
+            lis = ''.join(f'<li><span class="eq-puesto p{r["puesto"]}">{r["puesto"]}.º</span> <a href="{up}corredores/{c["slug"]}/index.html">{e(c["nombre"])}</a> · {e(r["carrera"])} <time datetime="{r["fecha"]}">{fecha(r["fecha"])}</time></li>' for r, c in resultados)
+            res = f'<section class="eq-bloque"><h2>Victorias y podios {temp}</h2><ul class="eq-resultados">{lis}</ul></section>'
+        nombres = [eq['nombre']] + eq.get('alias', [])
+        desc_eq = f'<p>{e(eq["descripcion"])}</p>' if eq.get('descripcion') else ''
+        rel = _lista_noticias(_relacionadas(textos, items, nombres), up)
+        urls = eq.get('fuentes', []) + [c['fuente'] for c in cs] + [b['fuente'] for b in eq.get('bajas', [])]
+        cuerpo = (f'<div class="article-actions"><a class="back" href="../index.html">Equipos</a></div>'
+                  f'<header class="page-head eq-head"><div><p class="tag">N.º {eq["posicion"]} · Élite y sub-23 · {temp}</p><h1>{e(eq["nombre"])}</h1>'
+                  f'{desc_eq}</div>'
+                  f'<dl class="eq-cifras"><div><dt>Corredores</dt><dd>{len(cs)}</dd></div><div><dt>Fichajes</dt><dd>{sum(c["movimiento"] == "ficha" for c in cs)}</dd></div>'
+                  f'<div><dt>Victorias {temp}</dt><dd>{vic}</dd></div><div><dt>Podios {temp}</dt><dd>{pod}</dd></div></dl></header>'
+                  f'{aviso}{tabla}{res}{bajas}{rel}{_fuentes(urls)}')
+        _pagina(f'equipos/{eq["slug"]}/', f'{eq["nombre"]}: plantilla {temp}', f'Plantilla {temp} del {eq["nombre"]}: renovaciones, fichajes, salidas, victorias y podios del equipo élite y sub-23.', cuerpo, up)
+        rutas.append(f'equipos/{eq["slug"]}/')
+        # Página de cada corredor
+        for c in cs:
+            v, p = equipos.resumen(c, temp)
+            res_c = ''
+            if c['resultados']:
+                lis = ''.join(f'<li><span class="eq-puesto p{min(r["puesto"], 4)}">{r["puesto"]}.º</span> {e(r["carrera"])} <time datetime="{r["fecha"]}">{fecha(r["fecha"])}</time></li>' for r in c['resultados'])
+                res_c = f'<section class="eq-bloque"><h2>Resultados</h2><ul class="eq-resultados">{lis}</ul></section>'
+            dest = ''
+            if c.get('destacados'):
+                lis = ''.join(f'<li><strong>{d["temporada"]}</strong> · {e(d["texto"])}</li>' for d in sorted(c['destacados'], key=lambda d: -d['temporada']))
+                dest = f'<section class="eq-bloque"><h2>Lo más destacado</h2><ul class="eq-destacados">{lis}</ul></section>'
+            ficha = [('Equipo', f'<a href="{up}equipos/{eq["slug"]}/index.html">{e(eq["nombre"])}</a>'), ('Situación', e(MOV[c["movimiento"]] + (" (no oficial)" if c.get("oficial") is False else "")))]
+            if c.get('desde'):
+                ficha.append(('Procede de', e(c['desde'])))
+            if c.get('nacimiento'):
+                ficha.append(('Nacimiento', e(fecha(c['nacimiento']) if len(c['nacimiento']) == 10 else c['nacimiento'])))
+            dl = ''.join(f'<div><dt>{k}</dt><dd>{val}</dd></div>' for k, val in ficha)
+            rel_c = _lista_noticias(_relacionadas(textos, items, [c['nombre']]), up)
+            urls_c = [c['fuente']] + [r['fuente'] for r in c['resultados']] + [d['fuente'] for d in c.get('destacados', [])]
+            cuerpo = (f'<div class="article-actions"><a class="back" href="{up}equipos/{eq["slug"]}/index.html">{e(eq["nombre"])}</a></div>'
+                      f'<header class="page-head eq-head"><div><p class="tag">Corredor · {temp}</p><h1>{e(c["nombre"])}</h1></div>'
+                      f'<dl class="eq-cifras"><div><dt>Victorias {temp}</dt><dd>{v}</dd></div><div><dt>Podios {temp}</dt><dd>{p}</dd></div></dl></header>'
+                      f'<dl class="eq-ficha">{dl}</dl>{res_c}{dest}{rel_c}{_fuentes(urls_c)}')
+            _pagina(f'corredores/{c["slug"]}/', f'{c["nombre"]} ({eq["nombre"]})', f'{c["nombre"]}, corredor del {eq["nombre"]} en {temp}: ficha, victorias, podios y noticias.', cuerpo, up)
+            rutas.append(f'corredores/{c["slug"]}/')
+    r = datos['ranking']
+    cuerpo = (f'<header class="page-head"><div><h1>Equipos</h1><p>Los equipos élite y sub-23 de España en {temp}: plantillas, fichajes y resultados de cada corredor, '
+              f'en el orden del ranking de la Copa de España.</p></div></header>'
+              f'<p class="eq-nota">{e(r.get("nota", ""))} <a href="{e(r.get("fuente", ""))}" rel="noopener">Fuente</a>.</p>'
+              f'<ol class="eq-lista">{"".join(tarjetas)}</ol>')
+    _pagina('equipos/', 'Equipos élite y sub-23', f'Plantillas {temp} de los equipos élite y sub-23 de España: renovaciones, fichajes, victorias y podios de cada corredor.', cuerpo, '../')
+    return rutas
+
+
 def main():
     try:
         items = noticias.cargar(ROOT, os.environ.get('CHECK_IMAGES', '1') == '1')
@@ -303,8 +440,9 @@ def main():
     update_hero(items)
     update_nav()
     paginas_comunidad()
+    rutas_equipos = paginas_equipos(items)
     adsense()
-    sitemap(items)
+    sitemap(items, rutas_equipos)
     print(f'{len(items)} noticias generadas. Portada: ' + ' | '.join(a['title'] for a in items[:3]))
 
 

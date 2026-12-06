@@ -1,1 +1,4 @@
 __pycache__/
+# Se generan al publicar (fuente/equipos.json)
+equipos/
+corredores/

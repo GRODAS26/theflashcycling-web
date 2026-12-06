@@ -1,0 +1,958 @@
+{
+  "temporada": 2027,
+  "ranking": {
+    "titulo": "Equipos con derecho a participar en la Copa de España élite y sub-23 2027 (RFEC)",
+    "nota": "Orden: los primeros clasificados por equipos de la Copa de España 2026 y, después, los siguientes del ranking sub-23 de la RFEC.",
+    "fuente": "https://elpeloton.net/2026/11/novedades-en-los-criterios-de-seleccion-de-equipos-para-la-challenge-futura-y-la-copa-de-espana-elite-y-sub-23/"
+  },
+  "equipos": [
+    {
+      "slug": "caja-rural-alea",
+      "nombre": "Caja Rural-Alea",
+      "region": "Navarra",
+      "descripcion": "Filial del Caja Rural-Seguros RGA. Ganó en 2026 la general individual y por equipos de la Copa de España.",
+      "fuentes": [
+        "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+        "https://www.ciclo21.com/copa-espana-elite-sub-23-2026-vigo-cepa/"
+      ],
+      "corredores": [
+        {
+          "nombre": "Iker Pérez",
+          "movimiento": "renueva",
+          "oficial": false,
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganó la Vigo Copa de España, última prueba de la Copa de España élite y sub-23",
+              "fuente": "https://www.ciclo21.com/copa-espana-elite-sub-23-2026-vigo-cepa/"
+            }
+          ]
+        },
+        {
+          "nombre": "Alberto Roca",
+          "movimiento": "renueva",
+          "oficial": false,
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Marc Zafra",
+          "movimiento": "ficha",
+          "desde": "Soudal Quick-Step Devo Team",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Marcos Freire",
+          "movimiento": "ficha",
+          "desde": "UAE Team Emirates Gen Z (cedido)",
+          "fuente": "https://www.cyclingnews.com/pro-cycling/teams-riders/uae-team-emirates-xrg-development-rider-and-son-of-oscar-freire-sent-on-rare-loan-transfer-move-to-spanish-amateur-team/"
+        },
+        {
+          "nombre": "William Quintero",
+          "movimiento": "ficha",
+          "desde": "GW Erco",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Lucas Olvera",
+          "movimiento": "ficha",
+          "desde": "Team MP Group",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Igor Iriarte",
+          "movimiento": "ficha",
+          "desde": "Grupo Eulen",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Conor Aranburu",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Salvador Ayala",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Ferran Torrà",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Lucas Strahodinsky",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "José Vega",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Samuel Rodríguez",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Martín Gutiérrez",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Diego Rodríguez",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Eñaut Bolbao",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Santiago Delgado",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Evander Wishart",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        }
+      ],
+      "bajas": [
+        {
+          "nombre": "Daniel Cepa",
+          "destino": "Caja Rural-Seguros RGA (profesional)",
+          "fuente": "https://www.tuttobiciweb.it/article/2026/08/24/1787558806/cycling-emerging-talents-caja-rural-daniel-cepa-professionalism?lang=en"
+        },
+        {
+          "nombre": "Mikel Uncilla",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Mario Silva",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Marc Rubirola",
+          "destino": "Equipo Cortizo",
+          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+        },
+        {
+          "nombre": "Nil Aguilera",
+          "destino": "Se retira",
+          "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+        },
+        {
+          "nombre": "Jan Hernández",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        }
+      ],
+      "alias": [
+        "Caja Rural Alea"
+      ]
+    },
+    {
+      "slug": "smartlog-nest",
+      "nombre": "Smartlog Nest",
+      "region": "Gipuzkoa",
+      "descripcion": "Equipo vasco en su segunda temporada. Dirección deportiva de Iñaki Mugarza. Debutará en la Vuelta al Táchira 2027.",
+      "fuentes": [
+        "https://www.esciclismo.com/actualidad/carretera/93857.html",
+        "https://theflashcycling.com/noticias/entrevista-inaki-mugarza-smartlog-nest-2027/"
+      ],
+      "corredores": [
+        {
+          "nombre": "Eritz Atxega",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "nacimiento": "2008",
+          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+        },
+        {
+          "nombre": "Manex Larrañaga",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "nacimiento": "2008",
+          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+        },
+        {
+          "nombre": "Urko Nazabal",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "nacimiento": "2008",
+          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+        },
+        {
+          "nombre": "Eneko Ugartemendia",
+          "movimiento": "ficha",
+          "desde": "Júnior",
+          "nacimiento": "2008",
+          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+        },
+        {
+          "nombre": "Asier Arteaga",
+          "movimiento": "ficha",
+          "desde": "Eulen-Amenabar",
+          "nacimiento": "2005",
+          "fuente": "https://elpeloton.net/2026/11/asier-arteaga-eulen-amenabar-aportara-combatividad-y-polivalencia-a-smartlog-nest-en-2027/"
+        },
+        {
+          "nombre": "Aimar Kintana",
+          "movimiento": "ficha",
+          "desde": "Eiser-Hirumet",
+          "nacimiento": "2006",
+          "fuente": "https://elpeloton.net/2026/11/aimar-kintana-y-smartlog-nest-unen-sus-caminos/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Tres victorias con el Eiser-Hirumet",
+              "fuente": "https://elpeloton.net/2026/11/aimar-kintana-y-smartlog-nest-unen-sus-caminos/"
+            }
+          ]
+        },
+        {
+          "nombre": "Lohann Vulliez",
+          "movimiento": "ficha",
+          "desde": "Eulen-Amenabar",
+          "nacimiento": "2006",
+          "fuente": "https://elpeloton.net/2026/11/lohann-vulliez-aportara-polivalencia-a-smartlog-nest/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "2.º en Ayegui y 3.º en Irun",
+              "fuente": "https://elpeloton.net/2026/11/lohann-vulliez-aportara-polivalencia-a-smartlog-nest/"
+            }
+          ]
+        }
+      ],
+      "bajas": [
+        {
+          "nombre": "Aimar Erostarbe",
+          "destino": "Se retira",
+          "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+        }
+      ],
+      "alias": [
+        "Smartlog"
+      ]
+    },
+    {
+      "slug": "equipo-cortizo",
+      "nombre": "Equipo Cortizo",
+      "region": "Galicia",
+      "descripcion": "Cantera del Burgos Burpellet BH, dirigido por Marcos Serrano.",
+      "fuentes": [
+        "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+      ],
+      "corredores": [
+        {
+          "nombre": "Manuel Sanroma",
+          "movimiento": "renueva",
+          "fuente": "https://equipocortizo.com/manuel-sanroma-primera-renovacion-del-equipo-cortizo-para-la-proxima-temporada/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Campeón de España sub-23 de carretera en Sabiñánigo",
+              "fuente": "https://www.sportlife.es/ciclismoafondo/competicion/noticias-resultados-ciclismo/manuel-sanroma-rompe-sabinanigo-se-viste-campeon-espana-sub-23_328961_102.html"
+            }
+          ]
+        },
+        {
+          "nombre": "Samuel Fajardo",
+          "movimiento": "renueva",
+          "fuente": "https://equipocortizo.com/samuel-fajardo-continuara-una-temporada-mas-en-el-equipo-cortizo/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la Vuelta a Zamora, 2.º en la Vuelta a Castilla y León y 3.º en la Vuelta a Salamanca",
+              "fuente": "https://equipocortizo.com/samuel-fajardo-continuara-una-temporada-mas-en-el-equipo-cortizo/"
+            }
+          ]
+        },
+        {
+          "nombre": "Marc Rubirola",
+          "movimiento": "ficha",
+          "desde": "Caja Rural-Alea",
+          "oficial": false,
+          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+        },
+        {
+          "nombre": "José Ramón Jiménez",
+          "movimiento": "ficha",
+          "desde": "Extremadura Pebetero",
+          "oficial": false,
+          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+        }
+      ],
+      "bajas": [
+        {
+          "nombre": "Aimar Tadeo",
+          "destino": "Burgos Burpellet BH (profesional)",
+          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+        },
+        {
+          "nombre": "Presley Evans",
+          "destino": "Burgos Burpellet BH (profesional)",
+          "fuente": "https://theflashcycling.com/noticias/presley-evans-da-el-salto-al-profesionalismo-con-el-burgos-burpellet-b/"
+        },
+        {
+          "nombre": "José María Pina",
+          "destino": "Technosylva Rower Bembibre",
+          "fuente": "https://elpeloton.net/2026/11/jose-maria-pina-un-fichaje-de-primer-nivel-para-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+        },
+        {
+          "nombre": "Bernardo Cambareri",
+          "destino": "Technosylva Rower Bembibre",
+          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+        },
+        {
+          "nombre": "Pablo Ortega",
+          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+        },
+        {
+          "nombre": "Óscar Fuentes",
+          "destino": "Se retira",
+          "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+        },
+        {
+          "nombre": "Jort Dockx",
+          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+        }
+      ],
+      "alias": [
+        "Cortizo"
+      ]
+    },
+    {
+      "slug": "telco-on-clima-oses",
+      "nombre": "Telco ON Clima Osés",
+      "region": "Navarra",
+      "descripcion": "Equipo élite y sub-23 del Club Ciclista Adi. Telco Maderas, ON Clima y Gimex siguen como patrocinadores en 2027.",
+      "fuentes": [
+        "https://ccadi.es/actualidad/"
+      ],
+      "corredores": [],
+      "bajas": [
+        {
+          "nombre": "Aimar Alarcia",
+          "destino": "BBK-Euskadi",
+          "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+        }
+      ],
+      "alias": [
+        "Telco ON Clima"
+      ]
+    },
+    {
+      "slug": "natural-greatness-rali-ale",
+      "nombre": "Natural Greatness RALI ALÉ",
+      "region": "",
+      "descripcion": "Segundo en la general individual de la Copa de España 2026 con Vicent Zaragoza.",
+      "fuentes": [
+        "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+      ],
+      "corredores": [],
+      "bajas": [
+        {
+          "nombre": "Vicent Zaragoza",
+          "destino": "China Anta (profesional)",
+          "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+        },
+        {
+          "nombre": "Iban Gutiérrez",
+          "destino": "Efapel (profesional)",
+          "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+        },
+        {
+          "nombre": "Diego Gutiérrez",
+          "destino": "Se retira",
+          "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+        }
+      ],
+      "alias": [
+        "Natural Greatness"
+      ]
+    },
+    {
+      "slug": "technosylva-rower-bembibre",
+      "nombre": "Technosylva Rower Bembibre",
+      "region": "León",
+      "descripcion": "Equipo de formación del Team Polti VisitMalta desde 2027. Dirigido por Alberto Núñez.",
+      "fuentes": [
+        "https://theflashcycling.com/noticias/el-technosylva-rower-bembibre-sera-equipo-de-formacion-del-polti-visit/",
+        "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+      ],
+      "corredores": [
+        {
+          "nombre": "Eleazar Jiménez",
+          "movimiento": "renueva",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Alejandro Abril",
+          "movimiento": "ficha",
+          "desde": "Equipo Finisher",
+          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+        },
+        {
+          "nombre": "Bernardo Cambareri",
+          "movimiento": "ficha",
+          "desde": "Equipo Cortizo",
+          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+        },
+        {
+          "nombre": "Sergio Martín",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+        },
+        {
+          "nombre": "José María Pina",
+          "movimiento": "ficha",
+          "desde": "Equipo Cortizo",
+          "fuente": "https://elpeloton.net/2026/11/jose-maria-pina-un-fichaje-de-primer-nivel-para-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+        }
+      ],
+      "bajas": [
+        {
+          "nombre": "Henry Neff",
+          "destino": "Team Skyline (profesional)",
+          "fuente": "https://theflashcycling.com/noticias/henry-neff-team-skyline-2027/"
+        },
+        {
+          "nombre": "Gonçalo Rodrigues",
+          "destino": "GI Group-Simoldes (profesional)",
+          "fuente": "https://theflashcycling.com/noticias/goncalo-rodrigues-gi-group-simoldes-2027/"
+        },
+        {
+          "nombre": "Adrián Lozano",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Biel Font",
+          "destino": "Pedros-Trek",
+          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+        },
+        {
+          "nombre": "Pelayo Alonso",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Gonçalo Amaral",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Gabriel Baptista",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Darío Díaz",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Marcos Gómez",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Iker Vélez",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Daniil Kazakov",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Jesse Maris",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Izan Monroig",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        },
+        {
+          "nombre": "Óscar Orts",
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+        }
+      ],
+      "alias": [
+        "Technosylva",
+        "Bembibre Cycling Team"
+      ]
+    },
+    {
+      "slug": "supermercados-froiz",
+      "nombre": "Supermercados Froiz",
+      "region": "Galicia",
+      "descripcion": "",
+      "fuentes": [
+        "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+      ],
+      "corredores": [
+        {
+          "nombre": "Mika Vijfvinkel",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "5.º en la general individual de la Copa de España élite y sub-23",
+              "fuente": "https://rfec.com/index.php/es/smartweb/seccion/circuito/rfec/26COPAELITESUB"
+            }
+          ]
+        }
+      ],
+      "bajas": [],
+      "alias": [
+        "Froiz"
+      ]
+    },
+    {
+      "slug": "vigo-rias-baixas",
+      "nombre": "Vigo Rías Baixas",
+      "region": "Galicia",
+      "descripcion": "",
+      "fuentes": [
+        "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+      ],
+      "corredores": [
+        {
+          "nombre": "Alejandro Gomiz",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+        }
+      ],
+      "bajas": [],
+      "alias": [
+        "Rías Baixas"
+      ]
+    },
+    {
+      "slug": "odl-team-lasal-cocinas",
+      "nombre": "ODL Team Lasal Cocinas",
+      "region": "",
+      "descripcion": "",
+      "fuentes": [],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Lasal Cocinas"
+      ]
+    },
+    {
+      "slug": "extremadura-pebetero",
+      "nombre": "Extremadura Pebetero",
+      "region": "Extremadura",
+      "descripcion": "",
+      "fuentes": [
+        "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+      ],
+      "corredores": [
+        {
+          "nombre": "Paco Fernández",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+        }
+      ],
+      "bajas": [
+        {
+          "nombre": "José Ramón Jiménez",
+          "destino": "Equipo Cortizo",
+          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+        }
+      ],
+      "alias": [
+        "Pebetero"
+      ]
+    },
+    {
+      "slug": "el-bicho-plataforma-central-iberum",
+      "nombre": "El Bicho-Plataforma Central Iberum",
+      "region": "Madrid",
+      "descripcion": "Con sede en Fuenlabrada. Nació en 2022 y estrena filial en 2027, el Team Urban-Pizzería Española.",
+      "fuentes": [
+        "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+      ],
+      "corredores": [
+        {
+          "nombre": "Hugo Pradas",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Víctor García",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Rubén García",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Mario García",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Emilio Reinosa",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Alvar Martín",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Alejandro Paredes",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Sergio Ortega",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Gabriel Rodas",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Francisco Crespí",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "José Luis Díaz",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Unai Díez",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        },
+        {
+          "nombre": "Álvaro Navas",
+          "movimiento": "ficha",
+          "fuente": "https://alcabodelacalle.es/sin-categoria/ciclismo-el-bicho-fuenlabrada-concreta-varios-fichajes-de-alto-nivel-para-su-proyecto-de-2027",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Campeón de Europa sub-23 de ómnium en Cottbus",
+              "fuente": "https://alcabodelacalle.es/sin-categoria/ciclismo-el-bicho-fuenlabrada-concreta-varios-fichajes-de-alto-nivel-para-su-proyecto-de-2027"
+            }
+          ]
+        },
+        {
+          "nombre": "Youssef Issmaili",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+        }
+      ],
+      "bajas": [],
+      "alias": [
+        "El Bicho"
+      ]
+    },
+    {
+      "slug": "high-level-gsport",
+      "nombre": "High Level Gsport",
+      "region": "",
+      "descripcion": "",
+      "fuentes": [],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Gsport"
+      ]
+    },
+    {
+      "slug": "team-mp-group-doltcini",
+      "nombre": "Team MP Group Doltcini",
+      "region": "",
+      "descripcion": "",
+      "fuentes": [],
+      "corredores": [],
+      "bajas": [
+        {
+          "nombre": "Lucas Olvera",
+          "destino": "Caja Rural-Alea",
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        }
+      ],
+      "alias": [
+        "MP Group"
+      ]
+    },
+    {
+      "slug": "bbk-euskadi",
+      "nombre": "BBK-Euskadi",
+      "region": "Euskadi",
+      "descripcion": "Equipo de formación sub-23 de la Fundación Euskadi, filial del Euskaltel-Euskadi.",
+      "fuentes": [
+        "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+      ],
+      "corredores": [
+        {
+          "nombre": "Bastian Laffitte",
+          "movimiento": "ficha",
+          "desde": "Team Iparralde",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+        },
+        {
+          "nombre": "Ion Eguía",
+          "movimiento": "ficha",
+          "desde": "Alimco-Campagnolo",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+        },
+        {
+          "nombre": "Iñaki López",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+        },
+        {
+          "nombre": "Ekain Imaz",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+        },
+        {
+          "nombre": "Oskitx Egiguren",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+        },
+        {
+          "nombre": "Markel González",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+        },
+        {
+          "nombre": "Ibai Azanza",
+          "movimiento": "ficha",
+          "desde": "Equipo Kern Pharma (profesional)",
+          "nacimiento": "2004-02-22",
+          "fuente": "https://theflashcycling.com/noticias/ibai-azanza-vuelve-al-campo-amateur-con-el-bbk-euskadi-tras-dos-anos-e/"
+        },
+        {
+          "nombre": "Aimar Alarcia",
+          "movimiento": "ficha",
+          "desde": "Telco ON Clima Osés",
+          "nacimiento": "2005",
+          "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+        },
+        {
+          "nombre": "Unax Errasti",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+        }
+      ],
+      "bajas": [],
+      "alias": [
+        "BBK Euskadi"
+      ]
+    },
+    {
+      "slug": "eiser-hirumet",
+      "nombre": "Eiser-Hirumet",
+      "region": "Euskadi",
+      "descripcion": "",
+      "fuentes": [],
+      "corredores": [],
+      "bajas": [
+        {
+          "nombre": "Aimar Kintana",
+          "destino": "Smartlog Nest",
+          "fuente": "https://elpeloton.net/2026/11/aimar-kintana-y-smartlog-nest-unen-sus-caminos/"
+        }
+      ],
+      "alias": [
+        "Eiser Hirumet"
+      ]
+    },
+    {
+      "slug": "tenerife-bikepoint-la-sede",
+      "nombre": "Tenerife BikePoint La Sede",
+      "region": "Canarias",
+      "descripcion": "",
+      "fuentes": [],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Tenerife BikePoint"
+      ]
+    },
+    {
+      "slug": "surne-bilbao",
+      "nombre": "Surne Bilbao",
+      "region": "Euskadi",
+      "descripcion": "",
+      "fuentes": [],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Surne Bilbao"
+      ]
+    },
+    {
+      "slug": "torres-sobato",
+      "nombre": "Torres Sobato",
+      "region": "",
+      "descripcion": "",
+      "fuentes": [],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Torres Sobato"
+      ]
+    },
+    {
+      "slug": "orihuela-cycling-team",
+      "nombre": "Orihuela Cycling Team",
+      "region": "Alicante",
+      "descripcion": "Nació en noviembre de 2024. Mánager general y director deportivo: Manuel Mateo Muñoz.",
+      "fuentes": [
+        "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+      ],
+      "corredores": [
+        {
+          "nombre": "Miquel Pons",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Ibon Díaz",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Thierry Verberght",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "José Antonio González",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Mario de Mingo",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Ricardo Giner",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Luis Bernabeu",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Víctor Castellano",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "José Ramón Guijarro",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Vicent Izquierdo",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Pau Salvador",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Marc Moncho",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Campeón sub-23 de la Comunitat Valenciana de ciclocrós en Castalla",
+              "fuente": "https://elpeloton.net/2026/11/marc-moncho-y-sara-bonillo-triunfan-en-el-campeonato-de-la-comunitat-valenciana-de-castalla/"
+            }
+          ]
+        },
+        {
+          "nombre": "Jean Le Levreur",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Alfonso Mateo",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Thomas Harel",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Joel Pastor",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Antonio Monterosso",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Mauro Van Cauteren",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Joan Ravie",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        },
+        {
+          "nombre": "Carlos Baeza",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+        }
+      ],
+      "bajas": [],
+      "alias": [
+        "Orihuela Cycling"
+      ]
+    },
+    {
+      "slug": "cc-lleida-dpedros",
+      "nombre": "CC Lleida Dpedros",
+      "region": "Lleida",
+      "descripcion": "",
+      "fuentes": [],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Lleida Dpedros",
+        "Lleida D-Pedros"
+      ]
+    }
+  ]
+}
