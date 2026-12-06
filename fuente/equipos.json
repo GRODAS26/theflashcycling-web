@@ -173,19 +173,79 @@
           "nombre": "Igor Iriarte",
           "movimiento": "ficha",
           "desde": "Grupo Eulen",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Igor Iriarte Sanz",
+            "nacimiento": "2006-05-20",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/ciclista/igor-iriarte-sanz/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Eulen Amenabar",
+              "fuente": "https://elpeloton.net/ciclista/igor-iriarte-sanz/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Grupo Eulen-Nuuk",
+              "fuente": "https://elpeloton.net/ciclista/igor-iriarte-sanz/"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Limousin-Oriako",
+              "fuente": "https://elpeloton.net/ciclista/igor-iriarte-sanz/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "3.º en la Santikutz Klasika y 8.º en el Campeonato de España sub-23",
+              "fuente": "https://elpeloton.net/2026/11/lucas-olvera-e-igor-iriarte-continuaran-su-andadura-en-caja-rural-alea/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Seleccionado por España sub-23 para la Clásica de Andorra y la Vuelta a Asturias",
+              "fuente": "https://elpeloton.net/2026/11/lucas-olvera-e-igor-iriarte-continuaran-su-andadura-en-caja-rural-alea/"
+            }
+          ]
         },
         {
           "nombre": "Conor Aranburu",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Conor Aranburu O'Reilly",
+            "nacimiento": "2008-07-17",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/ciclista/conor-aranburu-oreilly/"
+          },
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la cronoescalada a San Miguel de Aralar (júnior)",
+              "fuente": "https://elpeloton.net/2026/07/cinco-juveniles-competiran-como-stagiaires-de-filial-caja-rural-alea/"
+            }
+          ]
         },
         {
           "nombre": "Salvador Ayala",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Salvador Ayala López",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/07/cinco-juveniles-competiran-como-stagiaires-de-filial-caja-rural-alea/"
+          },
+          "destacados": [
+            {
+              "temporada": 2025,
+              "texto": "3.º en la Vuelta Camporrobles-Memorial Juan García y 4.º en la Challenge Subbética (júnior)",
+              "fuente": "https://elpeloton.net/ciclista/salvador-ayala-lopez/"
+            }
+          ]
         },
         {
           "nombre": "Ferran Torrà",
@@ -256,7 +316,19 @@
           "nombre": "Samuel Rodríguez",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Samuel Rodríguez Isla",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/07/cinco-juveniles-competiran-como-stagiaires-de-filial-caja-rural-alea/"
+          },
+          "destacados": [
+            {
+              "temporada": 2025,
+              "texto": "Ganador de la 3.ª etapa de la Vuelta Besaya júnior",
+              "fuente": "https://ciclo21.com/3a-vuelta-besaya-junior-2025-rodriguez-matyasik"
+            }
+          ]
         },
         {
           "nombre": "Martín Gutiérrez",
@@ -855,7 +927,32 @@
         {
           "nombre": "Eleazar Jiménez",
           "movimiento": "renueva",
-          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html"
+          "fuente": "https://www.diariodeleon.es/deportes/261107/2102485/eleazar-jimenez-continuara-technosylva-rower-bembibre-cycling-team-2027.html",
+          "perfil": {
+            "completo": "Eleazar Jiménez Martínez",
+            "nacimiento": "2006-09-23",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/ciclista/eleazar-jimenez-martinez/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Technosylva Rower Bembibre",
+              "fuente": "https://elpeloton.net/ciclista/eleazar-jimenez-martinez/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Gomur-Cantabria Infinita",
+              "fuente": "https://elpeloton.net/ciclista/eleazar-jimenez-martinez/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "8.º en la Clásica de Pascua y 2.º de la montaña en la Vuelta a Salamanca",
+              "fuente": "https://elpeloton.net/2026/11/eleazar-jimenez-continuara-en-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+            }
+          ]
         },
         {
           "nombre": "Alejandro Abril",
@@ -882,25 +979,127 @@
           "nombre": "Bernardo Cambareri",
           "movimiento": "ficha",
           "desde": "Equipo Cortizo",
-          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/",
+          "perfil": {
+            "completo": "Bernardo Gastón Cambareri",
+            "nacionalidad": "Argentina",
+            "fuente": "https://www.heraldodeleon.es/deportes/mas-deporte/argentino-bernardo-cambareri-ficha-technosylva-rower-bembibre-2027/20261110121842117170.html"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Cortizo",
+              "fuente": "https://elpeloton.net/2026/01/hector-fernandez-y-bernardo-cambareri-se-incorporan-al-equipo-cortizo/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Lasal Cocinas-Craega",
+              "fuente": "https://elpeloton.net/2026/01/hector-fernandez-y-bernardo-cambareri-se-incorporan-al-equipo-cortizo/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2025,
+              "texto": "Ganador de la 4.ª etapa de la Vuelta a Castilla-La Mancha (Monasterio de Uclés)",
+              "fuente": "https://elpeloton.net/2025/08/bernardo-cambareri-lasal-cocinas-gana-en-el-monasterio-de-ucles-con-moya-high-level-gsport-lider-de-la-vuelta-a-castilla-la-mancha-a-falta-de-la-etapa-final/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador del GP Cidade de Vigo élite y sub-23",
+              "fuente": "https://www.atlantico.net/deporte-local/cambareri-hernandez-ganan-lluvia_1_20260824-4390885.html"
+            }
+          ]
         },
         {
           "nombre": "Sergio Martín",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/",
+          "perfil": {
+            "completo": "Sergio Martín Gamonales",
+            "nacimiento": "2008-09-29",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/ciclista/sergio-martin-gamonales/"
+          },
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "2.º en el Trofeo Júnior de Moixent, final de la Copa de España júnior, y ganador de su montaña",
+              "fuente": "https://elpeloton.net/2026/11/sergio-martin-da-el-salto-a-la-categoria-sub-23-de-la-mano-del-technosylva-rower-bembibre-cycling-team/"
+            }
+          ]
         },
         {
           "nombre": "José María Pina",
           "movimiento": "ficha",
           "desde": "Equipo Cortizo",
-          "fuente": "https://elpeloton.net/2026/11/jose-maria-pina-un-fichaje-de-primer-nivel-para-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+          "fuente": "https://elpeloton.net/2026/11/jose-maria-pina-un-fichaje-de-primer-nivel-para-el-technosylva-rower-bembibre-cycling-team-en-2027/",
+          "perfil": {
+            "completo": "José María Pina Pérez",
+            "nacimiento": "2006-03-24",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/ciclista/jose-maria-pina-perez/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Cortizo",
+              "fuente": "https://elpeloton.net/ciclista/jose-maria-pina-perez/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Valverde Team-Ricardo Fuentes",
+              "fuente": "https://elpeloton.net/ciclista/jose-maria-pina-perez/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2025,
+              "texto": "Ganador de etapas en la Vuelta a Ávila y la Vuelta a Castilla-La Mancha",
+              "fuente": "https://elpeloton.net/ciclista/jose-maria-pina-perez/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador de una etapa de la Vuelta a Extremadura, de la que fue líder",
+              "fuente": "https://elpeloton.net/2026/11/jose-maria-pina-un-fichaje-de-primer-nivel-para-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+            }
+          ]
         },
         {
           "nombre": "Marc Collell",
           "movimiento": "ficha",
           "fuente": "https://www.heraldodeleon.es/deportes/mas-deporte/marc-collell-refuerza-apuesta-bembibre-cycling-team-2027/20261120183924118870.html",
           "desde": "Telco-On Clima-Osés",
-          "oficial": false
+          "oficial": false,
+          "perfil": {
+            "completo": "Marc Collell Vallelado",
+            "nacimiento": "2005-05-27",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/ciclista/marc-collell-vallelado/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Telco-ON Clima-Osés",
+              "fuente": "https://elpeloton.net/ciclista/marc-collell-vallelado/"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Team MP Group",
+              "fuente": "https://elpeloton.net/ciclista/marc-collell-vallelado/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2025,
+              "texto": "Ganador del Campionat de Sabadell",
+              "fuente": "https://elpeloton.net/2025/03/marc-collell-telco-on-clima-oses-vence-en-solitario-en-el-campionat-de-sabadell/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la 4.ª etapa de la Vuelta a Madrid sub-23 y 2.º en la general de la Volta a València, con el maillot de mejor joven",
+              "fuente": "https://elpeloton.net/2026/11/marc-collell-un-refuerzo-de-peso-para-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+            }
+          ]
         }
       ],
       "bajas": [
@@ -988,6 +1187,65 @@
               "temporada": 2026,
               "texto": "5.º en la general individual de la Copa de España élite y sub-23",
               "fuente": "https://rfec.com/index.php/es/smartweb/seccion/circuito/rfec/26COPAELITESUB"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador de una etapa de la Vuelta a Castilla y León en Guijuelo",
+              "fuente": "https://elpeloton.net/2026/07/mika-vijfvinkel-froiz-es-pata-negra-en-guijuelo/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la primera etapa y primer líder de la Vuelta a Madrid sub-23 en Móstoles",
+              "fuente": "https://elpeloton.net/2026/07/mika-vijfvinkel-supermercados-froiz-es-el-primer-lider-de-la-vuelta-a-madrid-sub-23-en-mostoles/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador de Os Reis da Terra en Caldas de Reis",
+              "fuente": "https://elpeloton.net/2026/09/mika-vijfvinkel-froiz-estrena-el-casillero-de-os-reis-da-terra-de-caldas-de-reis/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "2.º en el Trofeo Guerrita, de la Copa de España",
+              "fuente": "https://www.pontevedraviva.com/es/deportes/mika-vijfvinkel-supermercados-froiz-segundo-trofeo-guerrita-copa-espana_515053_102.html"
+            }
+          ],
+          "perfil": {
+            "nacimiento": "2005-06-01",
+            "nacionalidad": "Países Bajos",
+            "fuente": "https://elpeloton.net/ciclista/mika-vijfvinkel/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Supermercados Froiz",
+              "fuente": "https://www.pontevedraviva.com/es/deportes/froiz-apuesta-talento-internacional-temporada-2026_513319_102.html"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Essax-Svico Foundation",
+              "fuente": "https://elpeloton.net/ciclista/mika-vijfvinkel/"
+            }
+          ]
+        },
+        {
+          "nombre": "Jaume Figuls",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/mas-rumores-del-mercado-roca-y-figuls-renovarian-olvera-y-pablo-garcia/",
+          "oficial": false,
+          "perfil": {
+            "nacionalidad": "España",
+            "fuente": "https://www.santsalvadordeguardiola.cat/actualitat/noticies/el-ciclista-guardiolenc-jaume-figuls-completa-una-fantastica-temporada-fitxant-per-lequip-mpgroup-de-tarragona-.html"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Supermercados Froiz",
+              "fuente": "https://www.pontevedraviva.com/es/deportes/froiz-apuesta-talento-internacional-temporada-2026_513319_102.html"
+            },
+            {
+              "temporadas": "2024-2025",
+              "equipo": "Team MP Group",
+              "fuente": "https://www.santsalvadordeguardiola.cat/actualitat/noticies/el-ciclista-guardiolenc-jaume-figuls-completa-una-fantastica-temporada-fitxant-per-lequip-mpgroup-de-tarragona-.html"
             }
           ]
         }
@@ -1010,7 +1268,37 @@
         {
           "nombre": "Alejandro Gomiz",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/primeros-fichajes-confirmados-del-mercado-amateur-para-2027/",
+          "perfil": {
+            "completo": "Alejandro Gomiz Pérez",
+            "nacimiento": "1997-11-21",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/ciclista/alejandro-gomiz-perez/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "XWS Racing-Ricardo Fuentes",
+              "fuente": "https://elpeloton.net/2026/11/el-vigo-rias-baixas-incorpora-a-alejandro-gomiz-para-2027/"
+            },
+            {
+              "temporadas": "2022-2024",
+              "equipo": "Supermercados Froiz",
+              "fuente": "https://elpeloton.net/ciclista/alejandro-gomiz-perez/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Once victorias, entre ellas el GP Porriño (Campeonato de Galicia), el Modest Capell y el GP Ciudad de Móstoles, y campeón de la Comunitat Valenciana élite en ruta",
+              "fuente": "https://elpeloton.net/2026/11/el-vigo-rias-baixas-incorpora-a-alejandro-gomiz-para-2027/"
+            },
+            {
+              "temporada": 2015,
+              "texto": "Campeón de España júnior en ruta en Sabiñánigo",
+              "fuente": "https://www.diariodelavega.com/el-almoradidense-alejandro-gomiz-se-proclama-campeon-de-espana-junior-de-ciclismo-en-ruta/"
+            }
+          ]
         }
       ],
       "bajas": [],
@@ -1257,7 +1545,22 @@
       "region": "",
       "descripcion": "",
       "fuentes": [],
-      "corredores": [],
+      "corredores": [
+        {
+          "nombre": "Aitor Arlandis",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/rumores-del-mercado-para-2027-arlandis-y-monroig-en-la-orbita-del-high/",
+          "desde": "Equipo Controlpack",
+          "oficial": false
+        },
+        {
+          "nombre": "Izan Monroig",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/rumores-del-mercado-para-2027-arlandis-y-monroig-en-la-orbita-del-high/",
+          "desde": "Technosylva Rower Bembibre",
+          "oficial": false
+        }
+      ],
       "bajas": [],
       "alias": [
         "Gsport"
@@ -1415,8 +1718,22 @@
       "region": "Euskadi",
       "descripcion": "",
       "fuentes": [],
-      "corredores": [],
-      "bajas": [],
+      "corredores": [
+        {
+          "nombre": "Pablo García",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/mas-rumores-del-mercado-roca-y-figuls-renovarian-olvera-y-pablo-garcia/",
+          "desde": "Eiser-Hirumet",
+          "oficial": false
+        }
+      ],
+      "bajas": [
+        {
+          "nombre": "Neriah Meunier Sow",
+          "fuente": "https://www.domestiquecycling.com/en/news/south-africa-came-saw-and-conquered-at-the-14th-edition-of-the-african-continental-cycling-championships/",
+          "destino": "Team BIKE AID"
+        }
+      ],
       "alias": [
         "Surne Bilbao"
       ],
