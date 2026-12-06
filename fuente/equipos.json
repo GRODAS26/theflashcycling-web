@@ -528,7 +528,31 @@
           "movimiento": "ficha",
           "desde": "Eulen-Amenabar",
           "nacimiento": "2005",
-          "fuente": "https://elpeloton.net/2026/11/asier-arteaga-eulen-amenabar-aportara-combatividad-y-polivalencia-a-smartlog-nest-en-2027/"
+          "fuente": "https://elpeloton.net/2026/11/asier-arteaga-eulen-amenabar-aportara-combatividad-y-polivalencia-a-smartlog-nest-en-2027/",
+          "perfil": {
+            "completo": "Asier Arteaga Arzallus",
+            "nacimiento": "2005",
+            "fuente": "https://elpeloton.net/2026/11/asier-arteaga-eulen-amenabar-aportara-combatividad-y-polivalencia-a-smartlog-nest-en-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Eulen-Amenabar",
+              "fuente": "https://elpeloton.net/2026/11/asier-arteaga-eulen-amenabar-aportara-combatividad-y-polivalencia-a-smartlog-nest-en-2027/"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Grupo Eulen Nuuk",
+              "fuente": "https://elpeloton.net/2024/09/grupo-eulen-nuuk-cumple-en-el-torneo-lehendakari"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "2.º en Ereño y en Iturmendi",
+              "fuente": "https://elpeloton.net/2026/11/asier-arteaga-eulen-amenabar-aportara-combatividad-y-polivalencia-a-smartlog-nest-en-2027/"
+            }
+          ]
         },
         {
           "nombre": "Aimar Kintana",
@@ -541,6 +565,33 @@
               "temporada": 2026,
               "texto": "Tres victorias con el Eiser-Hirumet",
               "fuente": "https://elpeloton.net/2026/11/aimar-kintana-y-smartlog-nest-unen-sus-caminos/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Victorias en Murgia, Oiartzun y la 2.ª etapa de la Vuelta a Gran Canaria, donde fue 2.º en la general; 2.º en Leintz-Gatzaga",
+              "fuente": "https://elpeloton.net/2026/11/aimar-kintana-y-smartlog-nest-unen-sus-caminos/"
+            }
+          ],
+          "perfil": {
+            "completo": "Aimar Quintana Castillo",
+            "nacimiento": "2006",
+            "fuente": "https://elpeloton.net/2026/11/aimar-kintana-y-smartlog-nest-unen-sus-caminos/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Eiser-Hirumet",
+              "fuente": "https://procyclingstats.com/rider/aimar-quintana"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Loiumat-P.G.",
+              "fuente": "https://procyclingstats.com/rider/aimar-quintana"
+            },
+            {
+              "temporadas": "2023",
+              "equipo": "Alimco-Campagnolo (júnior)",
+              "fuente": "https://procyclingstats.com/rider/aimar-quintana"
             }
           ]
         },
@@ -554,6 +605,17 @@
             {
               "temporada": 2026,
               "texto": "2.º en Ayegui y 3.º en Irun",
+              "fuente": "https://elpeloton.net/2026/11/lohann-vulliez-aportara-polivalencia-a-smartlog-nest/"
+            }
+          ],
+          "perfil": {
+            "nacionalidad": "Francia",
+            "fuente": "https://www.the-sports.org/lohann-vulliez-cycling-spf774639.html"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Eulen-Amenabar",
               "fuente": "https://elpeloton.net/2026/11/lohann-vulliez-aportara-polivalencia-a-smartlog-nest/"
             }
           ]
@@ -634,7 +696,42 @@
           "movimiento": "ficha",
           "desde": "Caja Rural-Alea",
           "oficial": false,
-          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/",
+          "perfil": {
+            "completo": "Marc Rubirola Vila",
+            "nacimiento": "2004",
+            "lugar": "Porqueres (Girona)",
+            "fuente": "https://elpeloton.net/2024/11/marc-rubirola-y-nil-aguilera-se-unen-al-caja-rural-alea-para-2025"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Caja Rural-Alea",
+              "fuente": "https://procyclingstats.com/rider/marc-rubirola"
+            },
+            {
+              "temporadas": "2023-2024",
+              "equipo": "Team MP Group",
+              "fuente": "https://procyclingstats.com/rider/marc-rubirola"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador de las Rutas Xacobeas (Copa de España élite y sub-23)",
+              "fuente": "https://equipocortizo.com/marc-rubirola-se-impone-en-una-emocionante-rutas-xacobeas/"
+            },
+            {
+              "temporada": 2024,
+              "texto": "3.º en las Rutas Xacobeas y 4.º en el Memorial José Mari Anza",
+              "fuente": "https://elpeloton.net/equipo/team-mp-group-2024/resultados/"
+            },
+            {
+              "temporada": 2024,
+              "texto": "Ganador del Critèrium de Camarles y 7.º en el Campeonato de España sub-23 en ruta con la selección catalana",
+              "fuente": "https://www.ciclisme.cat/printpdf/node/5270350"
+            }
+          ]
         },
         {
           "nombre": "José Ramón Jiménez",
