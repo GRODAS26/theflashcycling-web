@@ -485,7 +485,7 @@ def paginas_equipos(items):
     r = datos['ranking']
     cuerpo = (f'<header class="page-head"><div><h1>Equipos</h1><p>Los equipos élite y sub-23 de España en {temp}: plantillas, fichajes y resultados de cada corredor, '
               f'en el orden del ranking de la Copa de España.</p></div></header>'
-              f'<p class="eq-nota">{e(r.get("nota", ""))} <a href="{e(r.get("fuente", ""))}" rel="noopener">Fuente</a>.</p>'
+              f'<p class="eq-nota">{e(r.get("nota", ""))}</p>'
               f'<ol class="eq-lista">{"".join(t for t, eq in zip(tarjetas, datos["equipos"]) if eq.get("copa", True))}</ol>'
               f'<h2 class="eq-subtitulo">Más equipos élite y sub-23</h2>'
               f'<p class="eq-nota">Otros equipos del ranking de la RFEC y nuevos proyectos para {temp}. Vamos completando sus plantillas.</p>'
