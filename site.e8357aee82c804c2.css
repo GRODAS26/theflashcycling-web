@@ -479,3 +479,76 @@ h1, h2, h3, .story-copy :is(h2,h3), .event h3 {
   .eq-tabla :is(td,th):is(:nth-child(3),:nth-child(4),:nth-child(5)) { display: none; }
   .eq-fuentes ul { columns: 1; }
 }
+
+/* Rediseño «Línea de meta» (dic 2026): capa minimalista sobre lo anterior.
+   Fondo liso de asfalto, sin collage; la foto de portada es el único elemento protagonista. */
+.palette-clasico {
+  --asfalto: #1a1214; --calzada: #241a1d; --arcen: #3a2a2e; --tiza: #f3eeee; --grava: #b3a6a9; --meta: #e33a44; --vino: #b52029;
+  --surface: var(--calzada); --line: var(--arcen); --ink: var(--tiza); --muted: var(--grava);
+  --paper: var(--asfalto); --red-light: var(--meta); --accent-text: var(--meta);
+  background: var(--asfalto); color: var(--tiza);
+}
+html.background-victorias, .background-victorias body { background: #1a1214; }
+/* Toque: resplandor rojo que entra desde arriba, la esencia del antiguo collage sin las fotos */
+.background-victorias body { background:
+  radial-gradient(70rem 32rem at 12% -6rem, rgb(181 32 41 / .38), transparent 70%),
+  radial-gradient(50rem 26rem at 100% 0, rgb(181 32 41 / .16), transparent 70%),
+  #1a1214 no-repeat; }
+.season-collage { display: none; }
+
+/* Cabecera fija, ligera */
+.header { position: sticky; top: 0; z-index: 10; background: #1a1214; border-bottom: 1px solid var(--arcen); }
+.header-line { min-height: 3.6rem; }
+.header .brand-art { width: clamp(7rem, 24vw, 8.6rem); }
+.header > .wrap { display: flex; }
+.nav { gap: 0 clamp(.9rem, 2.4vw, 2.1rem); }
+.nav a { min-height: 2.6rem; border-bottom-width: 2px; color: var(--grava); font-weight: 600; }
+.nav a[aria-current], .nav a:hover { color: var(--tiza); border-color: var(--meta); }
+
+/* Tipografía: Anton solo en titulares; el resto, aire */
+h1 { font-family: var(--headline); font-weight: 400; text-transform: none; letter-spacing: -.005em; line-height: .95; }
+h2 { font-family: var(--headline); font-weight: 400; letter-spacing: 0; }
+.main { padding-block: clamp(2rem, 5vw, 3.6rem) 5rem; }
+.page-head { border-bottom: 1px solid var(--arcen); padding-bottom: 1.4rem; margin-bottom: 2.2rem; }
+.page-head p, .dek { color: var(--grava); font-size: 1.05rem; }
+.tag { letter-spacing: .04em; font-weight: 700; }
+
+/* El protagonista: la portada, con la línea de meta */
+.hero { min-height: clamp(26rem, 52vw, 36rem); border-radius: 4px; background: #241a1d; }
+.hero::after { background: linear-gradient(0deg, rgb(26 14 16 / .96) 0%, rgb(40 14 18 / .72) 30%, rgb(26 14 16 / .08) 70%), linear-gradient(90deg, rgb(181 32 41 / .28), transparent 55%); }
+.hero-content { position: relative; padding: clamp(1.5rem, 4.5vw, 3.2rem); }
+.hero-content::before { content: ""; display: block; width: 5.5rem; height: 6px; margin-bottom: 1.2rem; background: var(--meta); transform: skewX(-24deg); transform-origin: left; }
+.hero h1 { font-size: clamp(3.2rem, 8vw, 6.6rem); line-height: .86; }
+.hero .tag { border-left: 0; padding-left: 0; color: var(--tiza); opacity: .8; }
+
+/* Listados sin cajas: separadores finos */
+.news-list { gap: 0; }
+.news-list article { background: transparent; border-left: 0; border-bottom: 1px solid var(--arcen); padding: 1.4rem 0; }
+.news-list article:hover { background: transparent; }
+.news-list article:hover h2 a { color: var(--meta); }
+.news-list h2 { font-size: clamp(1.5rem, 2.8vw, 2rem); line-height: 1.08; }
+.news-photo { border-radius: 4px; }
+.home-block .news-list article:first-child { padding-top: .4rem; }
+
+/* Equipos con el mismo lenguaje */
+.eq-tarjeta { background: transparent; border: 0; border-bottom: 1px solid var(--arcen); border-radius: 0; padding: 1rem 0; }
+.eq-tarjeta:hover { transform: none; }
+.eq-tarjeta:hover h2 a { color: var(--meta); }
+.eq-pos { color: var(--grava); font-size: 1.4rem; }
+.eq-lista { column-gap: 2.5rem; row-gap: 0; }
+.eq-ficha, .eq-aviso, .article-sources { background: var(--calzada); border-radius: 4px; }
+
+/* Pie sobrio */
+.footer { background: #140d0f; border-top: 2px solid var(--vino); }
+.footer p { color: var(--grava); }
+
+/* Inicio: sin cajas, todo respira alrededor de la portada */
+.front-news { background: transparent; border-top: 0; padding: 0; margin-bottom: 2rem; }
+.front-news li { border-top: 1px solid var(--arcen); padding-top: .7rem; }
+.section-head { border-top: 1px solid var(--arcen); padding-top: 1.2rem; }
+.section-head h2, .front-news-title h2 { text-transform: none; }
+.event { background: transparent; border-top: 1px solid var(--arcen); padding: 1.1rem 0 0; }
+.event:hover { background: transparent; }
+.hero h1 { font-size: clamp(3rem, 6.4vw, 5.4rem); max-width: 9ch; }
+.hero p { max-width: 34ch; }
+@media (max-width: 50rem) { .header { position: static; } }
