@@ -1332,7 +1332,33 @@
         {
           "nombre": "Paco Fernández",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+          "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/",
+          "perfil": {
+            "completo": "Francisco Jesús Fernández Marín",
+            "nacimiento": "2005-08-11",
+            "lugar": "Cabra de Santo Cristo (Jaén)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2025/11/seis-renovaciones-en-el-extremadura-pebetero-para-2026/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Extremadura Pebetero",
+              "fuente": "https://elpeloton.net/2025/11/seis-renovaciones-en-el-extremadura-pebetero-para-2026/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "2º en la general final de la Bidasoa Itzulia",
+              "fuente": "https://elpeloton.net/2026/05/francisco-jesus-fernandez-extremadura-pebetero-sube-al-podium-final-de-la-bidasoa-itzulia/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador del Ranking Sub-23 de la RFEC",
+              "fuente": "https://elpeloton.net/2026/10/extremadura-pebetero-mantiene-su-columna-vertebral-de-cara-a-2027/"
+            }
+          ]
         }
       ],
       "bajas": [
@@ -1493,27 +1519,125 @@
         {
           "nombre": "Sergio Ortega",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "perfil": {
+            "completo": "Sergio Ortega Montes",
+            "fuente": "https://elpeloton.net/2026/09/el-bicho-plataforma-central-iberum-firma-un-11o-puesto-con-mario-anguela-en-naquera-y-estrena-a-sergio-ortega/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Illes Balears-Arabay",
+              "fuente": "https://elpeloton.net/2026/09/el-bicho-plataforma-central-iberum-firma-un-11o-puesto-con-mario-anguela-en-naquera-y-estrena-a-sergio-ortega/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "3º en la última etapa del Cinturón de La Mancha",
+              "fuente": "https://elpeloton.net/2026/09/el-bicho-plataforma-central-iberum-firma-un-11o-puesto-con-mario-anguela-en-naquera-y-estrena-a-sergio-ortega/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Top-10 en el Trofeu Fira d'Agost de Xàtiva",
+              "fuente": "https://elpeloton.net/2026/09/el-bicho-plataforma-central-iberum-firma-un-11o-puesto-con-mario-anguela-en-naquera-y-estrena-a-sergio-ortega/"
+            }
+          ]
         },
         {
           "nombre": "Gabriel Rodas",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "perfil": {
+            "completo": "Gabriel Rodas Jimeno",
+            "nacimiento": "2001-07-26",
+            "lugar": "Paracuellos de Jarama (Madrid)",
+            "fuente": "https://elpeloton.net/ciclista/gabriel-rodas-jimeno/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Vigo-Rías Baixas",
+              "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "High Level-Gsport",
+              "fuente": "https://elpeloton.net/ciclista/gabriel-rodas-jimeno/"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Equipo EBS",
+              "fuente": "https://elpeloton.net/ciclista/gabriel-rodas-jimeno/"
+            },
+            {
+              "temporadas": "2022-2023",
+              "equipo": "Caja Rural-Alea",
+              "fuente": "https://elpeloton.net/ciclista/gabriel-rodas-jimeno/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2023,
+              "texto": "Ganador de la general de la Volta a Castelló",
+              "fuente": "https://elpeloton.net/ciclista/gabriel-rodas-jimeno/"
+            },
+            {
+              "temporada": 2025,
+              "texto": "Campeón de Madrid élite",
+              "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Francisco Crespí",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Illes Balears-Arabay",
+              "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Campeón de España de gravel sub-23 en Alcaraz (7º de la general absoluta)",
+              "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "José Luis Díaz",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "4º en la general de la Vuelta a Talavera (júnior)",
+              "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Unai Díez",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Gomur-Cantabria Deporte",
+              "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Campeón de Castilla y León sub-23 (Vuelta a Segovia)",
+              "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Álvaro Navas",
@@ -1524,13 +1648,29 @@
               "temporada": 2026,
               "texto": "Campeón de Europa sub-23 de ómnium en Cottbus",
               "fuente": "https://alcabodelacalle.es/sin-categoria/ciclismo-el-bicho-fuenlabrada-concreta-varios-fichajes-de-alto-nivel-para-su-proyecto-de-2027"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Habitual de la selección española de pista",
+              "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
             }
-          ]
+          ],
+          "perfil": {
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+          }
         },
         {
           "nombre": "Youssef Issmaili",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador de una etapa de la Titan Desert Almería",
+              "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            }
+          ]
         }
       ],
       "bajas": [],
@@ -1551,14 +1691,37 @@
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/rumores-del-mercado-para-2027-arlandis-y-monroig-en-la-orbita-del-high/",
           "desde": "Equipo Controlpack",
-          "oficial": false
+          "oficial": false,
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Controlpack",
+              "fuente": "https://elpeloton.net/2026/02/el-controlpack-incorpora-a-cinco-talentos-sub-23-para-la-temporada-2026/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Ayuso Team UAE (desarrollo)",
+              "fuente": "https://elpeloton.net/2026/02/el-controlpack-incorpora-a-cinco-talentos-sub-23-para-la-temporada-2026/"
+            }
+          ]
         },
         {
           "nombre": "Izan Monroig",
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/rumores-del-mercado-para-2027-arlandis-y-monroig-en-la-orbita-del-high/",
           "desde": "Technosylva Rower Bembibre",
-          "oficial": false
+          "oficial": false,
+          "perfil": {
+            "nacimiento": "2004",
+            "fuente": "https://elpeloton.net/2026/03/technosylva-rower-bembibre-sigue-creciendo-con-un-potente-bloque-para-2026/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Technosylva Rower Bembibre",
+              "fuente": "https://elpeloton.net/2026/03/technosylva-rower-bembibre-sigue-creciendo-con-un-potente-bloque-para-2026/"
+            }
+          ]
         }
       ],
       "bajas": [],
@@ -1599,33 +1762,149 @@
           "nombre": "Bastian Laffitte",
           "movimiento": "ficha",
           "desde": "Team Iparralde",
-          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/",
+          "perfil": {
+            "nacimiento": "2008",
+            "lugar": "Asson",
+            "nacionalidad": "Francia",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Team Iparralde",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Seleccionado por Francia en el calendario internacional júnior",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Ion Eguía",
           "movimiento": "ficha",
           "desde": "Alimco-Campagnolo",
-          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/",
+          "perfil": {
+            "completo": "Ion Eguía Barañano",
+            "nacimiento": "2008",
+            "lugar": "Arakaldo",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Alimco-Campagnolo",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "3º de la Copa de España júnior",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Victorias de etapa en la Vuelta a Valladolid y la Vuelta a la Ribera del Duero (júnior)",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Iñaki López",
           "movimiento": "ficha",
-          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/",
+          "perfil": {
+            "completo": "Iñaki López Rey",
+            "nacimiento": "2007",
+            "lugar": "Sarriguren (Navarra)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Finisher",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la Clásica La Rioja y de la Gasteizko Proba",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Ekain Imaz",
           "movimiento": "ficha",
-          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/",
+          "perfil": {
+            "completo": "Ekain Imaz Pérez",
+            "nacimiento": "2007",
+            "lugar": "Altsasu (Navarra)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Finisher",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Oskitx Egiguren",
           "movimiento": "ficha",
-          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/",
+          "perfil": {
+            "completo": "Oskitx Eguiguren Santamaría",
+            "nacimiento": "2006",
+            "lugar": "Bilbao",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Equipo Finisher",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Markel González",
           "movimiento": "ficha",
-          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/",
+          "perfil": {
+            "completo": "Markel González Somarriba",
+            "nacimiento": "2006",
+            "lugar": "Bizkaia",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Equipo Finisher",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "3º en Natxitua y en Antzuola",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-refuerza-su-apuesta-por-la-cantera-con-seis-incorporaciones-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Ibai Azanza",
@@ -1666,12 +1945,74 @@
           "movimiento": "ficha",
           "desde": "Telco ON Clima Osés",
           "nacimiento": "2005",
-          "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+          "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/",
+          "perfil": {
+            "completo": "Aimar Alarcia Quintano",
+            "nacimiento": "2005",
+            "lugar": "Donostia",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Telco ON Clima Osés",
+              "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Campeón de Euskadi sub-23 en la Klasika Primavera de Amorebieta (2º de la general)",
+              "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador en solitario de la 2ª etapa de la Vuelta a Extremadura",
+              "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Bronce en la contrarreloj del Campeonato de España sub-23 en Sabiñánigo con la selección de Euskadi",
+              "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Subcampeón de Euskadi de contrarreloj",
+              "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Unax Errasti",
           "movimiento": "ficha",
-          "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+          "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/",
+          "perfil": {
+            "completo": "Unax Errasti Urteaga",
+            "nacimiento": "2005",
+            "lugar": "Antzuola",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Equipo Finisher",
+              "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+            },
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Kern Pharma (stagiaire)",
+              "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la San Martín Proba de Ataun y campeón de Gipuzkoa sub-23",
+              "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+            }
+          ]
         }
       ],
       "bajas": [],
@@ -1764,17 +2105,53 @@
         {
           "nombre": "Miquel Pons",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Orihuela Cycling Team",
+              "fuente": "https://elpeloton.net/2026/01/orihuela-cycling-team-presenta-su-ambicioso-proyecto-2026/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Bronce en la contrarreloj élite del Campeonato de la Comunitat Valenciana en Nules",
+              "fuente": "https://elpeloton.net/2026/06/el-orihuela-cycling-team-firma-un-gran-campeonato-de-la-comunidad-valenciana-en-nules-con-un-bronce-para-miquel-pons/"
+            }
+          ]
         },
         {
           "nombre": "Ibon Díaz",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "perfil": {
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/06/el-orihuela-cycling-team-firma-un-gran-campeonato-de-la-comunidad-valenciana-en-nules-con-un-bronce-para-miquel-pons/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Orihuela Cycling Team",
+              "fuente": "https://elpeloton.net/2026/01/orihuela-cycling-team-presenta-su-ambicioso-proyecto-2026/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "3º en la contrarreloj del Campeonato de la Comunitat Valenciana en Nules",
+              "fuente": "https://elpeloton.net/2026/06/el-orihuela-cycling-team-firma-un-gran-campeonato-de-la-comunidad-valenciana-en-nules-con-un-bronce-para-miquel-pons/"
+            }
+          ]
         },
         {
           "nombre": "Thierry Verberght",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "perfil": {
+            "nacionalidad": "Bélgica",
+            "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+          }
         },
         {
           "nombre": "José Antonio González",
