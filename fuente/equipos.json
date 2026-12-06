@@ -274,25 +274,105 @@
           "nombre": "Diego Rodríguez",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Diego Rodríguez López",
+            "nacimiento": "2008",
+            "fuente": "https://teamcajarural-segurosrga.com/enaut-bilbao-y-diego-rodriguez-unen-sus-caminos-a-filial-caja-rural-alea/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Sidra Menéndez-Las Mestas",
+              "fuente": "https://teamcajarural-segurosrga.com/enaut-bilbao-y-diego-rodriguez-unen-sus-caminos-a-filial-caja-rural-alea/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador del prólogo de la Challenge Junior Carballo",
+              "fuente": "https://teamcajarural-segurosrga.com/enaut-bilbao-y-diego-rodriguez-unen-sus-caminos-a-filial-caja-rural-alea/"
+            }
+          ]
         },
         {
           "nombre": "Eñaut Bolbao",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Eñaut Bilbao Arriaga",
+            "nacimiento": "2008",
+            "fuente": "https://teamcajarural-segurosrga.com/enaut-bilbao-y-diego-rodriguez-unen-sus-caminos-a-filial-caja-rural-alea/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "S.D. Amorebieta",
+              "fuente": "https://teamcajarural-segurosrga.com/enaut-bilbao-y-diego-rodriguez-unen-sus-caminos-a-filial-caja-rural-alea/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la Arantzazu Igoera júnior",
+              "fuente": "https://teamcajarural-segurosrga.com/enaut-bilbao-y-diego-rodriguez-unen-sus-caminos-a-filial-caja-rural-alea/"
+            }
+          ]
         },
         {
           "nombre": "Santiago Delgado",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Santiago Delgado Mantilla",
+            "nacionalidad": "Colombia",
+            "fuente": "https://elpeloton.net/2026/11/talento-internacional-para-filial-caja-rural-alea-con-delgado-y-wishart/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Purito Cycling Team",
+              "fuente": "https://elpeloton.net/2026/11/talento-internacional-para-filial-caja-rural-alea-con-delgado-y-wishart/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Etapa en la Vuelta a los Valles Cántabros, victoria en El Prat y 3.º en la general de la Vuelta a Pamplona",
+              "fuente": "https://elpeloton.net/2026/11/talento-internacional-para-filial-caja-rural-alea-con-delgado-y-wishart/"
+            }
+          ]
         },
         {
           "nombre": "Evander Wishart",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "nacionalidad": "Reino Unido",
+            "fuente": "https://elpeloton.net/2026/11/talento-internacional-para-filial-caja-rural-alea-con-delgado-y-wishart/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Decathlon CMA CGM Juniors",
+              "fuente": "https://elpeloton.net/2026/11/talento-internacional-para-filial-caja-rural-alea-con-delgado-y-wishart/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Campeón británico júnior en ruta",
+              "fuente": "https://thebritishcontinental.co.uk/2026/07/05/wishart-crowns-long-range-move-with-junior-national-road-race-title/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Seleccionado por Gran Bretaña para el Mundial júnior de Canadá",
+              "fuente": "https://elpeloton.net/2026/11/talento-internacional-para-filial-caja-rural-alea-con-delgado-y-wishart/"
+            }
+          ]
         }
       ],
       "bajas": [
@@ -344,28 +424,104 @@
           "movimiento": "ficha",
           "desde": "Júnior",
           "nacimiento": "2008",
-          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/",
+          "perfil": {
+            "completo": "Eritz Atxega Iraola",
+            "nacimiento": "2008",
+            "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "AMPO Goierriko T.B.",
+              "fuente": "https://procyclingstats.com/rider/eritz-atxega"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Victoria en Lazkao y 2.º en la general de la Vuelta a Pamplona y del Circuito Montañés júnior",
+              "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+            }
+          ]
         },
         {
           "nombre": "Manex Larrañaga",
           "movimiento": "ficha",
           "desde": "Júnior",
           "nacimiento": "2008",
-          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/",
+          "perfil": {
+            "completo": "Manex Larrañaga Sarriegi",
+            "nacimiento": "2008",
+            "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Besa-Geminis",
+              "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Victorias júnior en Anoeta y Zestoa; stagiaire con Smartlog Nest",
+              "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+            }
+          ]
         },
         {
           "nombre": "Urko Nazabal",
           "movimiento": "ficha",
           "desde": "Júnior",
           "nacimiento": "2008",
-          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/",
+          "perfil": {
+            "completo": "Urko Nazabal Elola",
+            "nacimiento": "2008",
+            "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Limousin Kartoiak",
+              "fuente": "https://www.procyclingstats.com/rider/urko-nazabal"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Victoria júnior en Oñati",
+              "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+            }
+          ]
         },
         {
           "nombre": "Eneko Ugartemendia",
           "movimiento": "ficha",
           "desde": "Júnior",
           "nacimiento": "2008",
-          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+          "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/",
+          "perfil": {
+            "completo": "Eneko Ugartemendia Parra",
+            "nacimiento": "2008",
+            "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Danena",
+              "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Campeón de Gipuzkoa júnior en ruta, ganador de la general de la Vuelta a Pamplona y victoria en Estella; stagiaire con Smartlog Nest",
+              "fuente": "https://elpeloton.net/2026/11/4-fichajes-junior-daran-el-salto-de-categoria-con-smartlog-nest/"
+            }
+          ]
         },
         {
           "nombre": "Asier Arteaga",
