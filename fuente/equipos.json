@@ -799,6 +799,11 @@
           "nombre": "Aimar Alarcia",
           "destino": "BBK-Euskadi",
           "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
+        },
+        {
+          "nombre": "Marc Collell",
+          "fuente": "https://www.heraldodeleon.es/deportes/mas-deporte/marc-collell-refuerza-apuesta-bembibre-cycling-team-2027/20261120183924118870.html",
+          "destino": "Technosylva Rower Bembibre"
         }
       ],
       "alias": [
@@ -889,6 +894,13 @@
           "movimiento": "ficha",
           "desde": "Equipo Cortizo",
           "fuente": "https://elpeloton.net/2026/11/jose-maria-pina-un-fichaje-de-primer-nivel-para-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+        },
+        {
+          "nombre": "Marc Collell",
+          "movimiento": "ficha",
+          "fuente": "https://www.heraldodeleon.es/deportes/mas-deporte/marc-collell-refuerza-apuesta-bembibre-cycling-team-2027/20261120183924118870.html",
+          "desde": "Telco-On Clima-Osés",
+          "oficial": false
         }
       ],
       "bajas": [
