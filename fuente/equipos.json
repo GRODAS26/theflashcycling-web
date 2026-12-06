@@ -50,10 +50,14 @@
           ]
         },
         {
-          "nombre": "Alberto Roca",
+          "nombre": "Albert Roca",
           "movimiento": "renueva",
           "oficial": false,
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Albert Roca Trias",
+            "fuente": "https://rfec.com/index.php/es/smartweb/seccion/clasificacioncircuito/rfec/carretera/ELITE-SUB23/2026/26RANKELITESUB/5579-SUB-23"
+          }
         },
         {
           "nombre": "Marc Zafra",
@@ -156,7 +160,13 @@
           "nombre": "Martín Gutiérrez",
           "movimiento": "ficha",
           "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
+          "perfil": {
+            "completo": "Martín Gutiérrez Montalvo",
+            "nacimiento": "2008-09-15",
+            "nacionalidad": "España",
+            "fuente": "https://procyclingstats.com/rider/martin-gutierrez"
+          }
         },
         {
           "nombre": "Diego Rodríguez",
@@ -214,7 +224,8 @@
       ],
       "alias": [
         "Caja Rural Alea"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "smartlog-nest",
@@ -299,7 +310,8 @@
       ],
       "alias": [
         "Smartlog"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "equipo-cortizo",
@@ -371,7 +383,11 @@
           "movimiento": "ficha",
           "desde": "Extremadura Pebetero",
           "oficial": false,
-          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/"
+          "fuente": "https://theflashcycling.com/noticias/instagram-DgZ7AXACGSe/",
+          "perfil": {
+            "completo": "José Ramón Jiménez Blázquez",
+            "fuente": "https://rfec.com/index.php/es/smartweb/seccion/clasificacioncircuito/rfec/carretera/ELITE-SUB23/2026/26RANKELITESUB/5579-SUB-23"
+          }
         }
       ],
       "bajas": [
@@ -411,7 +427,8 @@
       ],
       "alias": [
         "Cortizo"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "telco-on-clima-oses",
@@ -431,7 +448,8 @@
       ],
       "alias": [
         "Telco ON Clima"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "natural-greatness-rali-ale",
@@ -461,7 +479,8 @@
       ],
       "alias": [
         "Natural Greatness"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "technosylva-rower-bembibre",
@@ -581,7 +600,8 @@
       "alias": [
         "Technosylva",
         "Bembibre Cycling Team"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "supermercados-froiz",
@@ -608,7 +628,8 @@
       "bajas": [],
       "alias": [
         "Froiz"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "vigo-rias-baixas",
@@ -628,7 +649,8 @@
       "bajas": [],
       "alias": [
         "Rías Baixas"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "odl-team-lasal-cocinas",
@@ -640,7 +662,8 @@
       "bajas": [],
       "alias": [
         "Lasal Cocinas"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "extremadura-pebetero",
@@ -666,7 +689,8 @@
       ],
       "alias": [
         "Pebetero"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "el-bicho-plataforma-central-iberum",
@@ -680,37 +704,136 @@
         {
           "nombre": "Hugo Pradas",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "perfil": {
+            "completo": "Hugo Pradas Blanco",
+            "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "El Bicho-Plataforma Central Iberum",
+              "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+            }
+          ]
         },
         {
           "nombre": "Víctor García",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "perfil": {
+            "completo": "Víctor García Guell",
+            "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "El Bicho-Plataforma Central Iberum",
+              "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+            }
+          ]
         },
         {
           "nombre": "Rubén García",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "perfil": {
+            "completo": "Rubén García Galán",
+            "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "El Bicho-Plataforma Central Iberum",
+              "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+            }
+          ]
         },
         {
           "nombre": "Mario García",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "perfil": {
+            "completo": "Mario García Galán",
+            "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "El Bicho-Plataforma Central Iberum",
+              "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Biciobiker-Excon-Ciudad de Talavera",
+              "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+            }
+          ]
         },
         {
-          "nombre": "Emilio Reinosa",
+          "nombre": "Emilio Reinoso",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "perfil": {
+            "completo": "Emilio Reinoso Sánchez",
+            "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+          },
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Subcampeón de España de ciclocrós",
+              "fuente": "https://elpeloton.net/2026/02/el-bicho-plataforma-central-iberum-se-estrena-en-la-copa-de-espana-elite-y-sub-23-2026-como-equipo-oficial/"
+            }
+          ],
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "El Bicho-Plataforma Central Iberum",
+              "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Victory Endurance-Spiuk",
+              "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+            }
+          ]
         },
         {
           "nombre": "Alvar Martín",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "perfil": {
+            "completo": "Alvar Martín Martín",
+            "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "El Bicho-Plataforma Central Iberum",
+              "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Gomur-Cantabria Infinita",
+              "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+            }
+          ]
         },
         {
           "nombre": "Alejandro Paredes",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/"
+          "fuente": "https://theflashcycling.com/noticias/el-bicho-confirma-siete-renovaciones-y-siete-fichajes-para-2027/",
+          "perfil": {
+            "completo": "Alejandro Paredes Garrido",
+            "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "El Bicho-Plataforma Central Iberum",
+              "fuente": "https://elpeloton.net/equipo/el-bicho-plataforma-central-iberum-2026/plantilla/"
+            }
+          ]
         },
         {
           "nombre": "Sergio Ortega",
@@ -758,7 +881,8 @@
       "bajas": [],
       "alias": [
         "El Bicho"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "high-level-gsport",
@@ -770,7 +894,8 @@
       "bajas": [],
       "alias": [
         "Gsport"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "team-mp-group-doltcini",
@@ -788,7 +913,8 @@
       ],
       "alias": [
         "MP Group"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "bbk-euskadi",
@@ -881,7 +1007,8 @@
       "bajas": [],
       "alias": [
         "BBK Euskadi"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "eiser-hirumet",
@@ -899,7 +1026,8 @@
       ],
       "alias": [
         "Eiser Hirumet"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "tenerife-bikepoint-la-sede",
@@ -911,7 +1039,8 @@
       "bajas": [],
       "alias": [
         "Tenerife BikePoint"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "surne-bilbao",
@@ -923,7 +1052,8 @@
       "bajas": [],
       "alias": [
         "Surne Bilbao"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "torres-sobato",
@@ -935,7 +1065,8 @@
       "bajas": [],
       "alias": [
         "Torres Sobato"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "orihuela-cycling-team",
@@ -1057,7 +1188,8 @@
       "bajas": [],
       "alias": [
         "Orihuela Cycling"
-      ]
+      ],
+      "copa": true
     },
     {
       "slug": "cc-lleida-dpedros",
@@ -1070,7 +1202,146 @@
       "alias": [
         "Lleida Dpedros",
         "Lleida D-Pedros"
-      ]
+      ],
+      "copa": true
+    },
+    {
+      "slug": "team-oiense",
+      "nombre": "Team Oiense",
+      "region": "Galicia",
+      "descripcion": "Equipo oficial de la Copa de España 2026. En 2027 estrena filial élite y sub-23, el Team Oiense-Escuela Estévez.",
+      "fuentes": [
+        "https://elpeloton.net/2026/01/anunciados-los-20-equipos-oficiales-de-la-copa-de-espana-elite-y-sub-23-para-2026/",
+        "https://ciclismoaldia.es/ciclismo/galicia-suma-un-nuevo-integrante-al-peloton-el-lanzamiento-prepara-formar-jovenes-talentos-en-2027"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Oiense"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "maxge-ambilamp",
+      "nombre": "MAXGE Ambilamp",
+      "region": "",
+      "descripcion": "Equipo oficial de la Copa de España 2026.",
+      "fuentes": [
+        "https://elpeloton.net/2026/01/anunciados-los-20-equipos-oficiales-de-la-copa-de-espana-elite-y-sub-23-para-2026/"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Ambilamp"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "brocoli-mecanico-sakata-lorca",
+      "nombre": "Brócoli Mecánico Sakata Lorca",
+      "region": "Murcia",
+      "descripcion": "",
+      "fuentes": [
+        "https://rfec.com/es/smartweb/seccion/clasificacionequipos/rfec/carretera/ELITE-SUB23/2026/26RANKELITESUB"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Brócoli Mecánico"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "huesca-la-magia",
+      "nombre": "Huesca La Magia",
+      "region": "Aragón",
+      "descripcion": "",
+      "fuentes": [
+        "https://rfec.com/es/smartweb/seccion/clasificacionequipos/rfec/carretera/ELITE-SUB23/2026/26RANKELITESUB"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Huesca La Magia"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "antaix-evobac",
+      "nombre": "Antaix-Evobac",
+      "region": "",
+      "descripcion": "",
+      "fuentes": [
+        "https://rfec.com/es/smartweb/seccion/clasificacionequipos/rfec/carretera/ELITE-SUB23/2026/26RANKELITESUB"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Antaix"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "electro-alavesa-zuia-ingenieria",
+      "nombre": "Electro Alavesa-Zuia Ingeniería",
+      "region": "Álava",
+      "descripcion": "",
+      "fuentes": [
+        "https://rfec.com/index.php/es/smartweb/seccion/clasificacionequipos/rfec/carretera/ELITE-SUB23/2025/25RANKELITESUB/4759-SUB-23"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Electro Alavesa",
+        "Zuia Ingeniería"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "team-urban-pizzeria-espanola",
+      "nombre": "Team Urban-Pizzería Española",
+      "region": "Madrid",
+      "descripcion": "Nuevo equipo de formación de El Bicho para 2027.",
+      "fuentes": [
+        "https://theflashcycling.com/noticias/nace-el-team-urban-pizzeria-espanola-nuevo-filial-de-el-bicho-para-202/",
+        "https://elpeloton.net/2026/07/el-bicho-plataforma-central-iberum-lanza-su-equipo-de-formacion-para-2027/"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Urban Pizzería"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "mostoles-el-peloton",
+      "nombre": "CD Móstoles El Pelotón",
+      "region": "Madrid",
+      "descripcion": "Nuevo equipo élite y sub-23 para 2027, dentro del Club Deportivo Móstoles El Pelotón.",
+      "fuentes": [
+        "http://www.mostoles.es/MostolesDeporte/es/noticias/mostoles-equipo-ciclista-elite-sub-23-2027"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Móstoles El Pelotón"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "els-pins-camping-sierra-calderona",
+      "nombre": "Els Pins-Camping Sierra Calderona",
+      "region": "Valencia",
+      "descripcion": "Nuevo equipo élite y sub-23 para 2027 del Club Ciclista Estivella, con Rafa Casero como mánager y director.",
+      "fuentes": [
+        "https://www.purociclismo.es/2026/11/nace-un-nuevo-equipo-elite-sub23-en-la.html"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Els Pins"
+      ],
+      "copa": false
     }
   ]
 }

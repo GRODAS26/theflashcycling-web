@@ -560,3 +560,5 @@ h2 { font-family: var(--headline); font-weight: 400; letter-spacing: 0; }
 .eq-foto figcaption { color: var(--muted); font-size: .72rem; margin-top: .35rem; }
 .eq-trayectoria strong { display: inline-block; min-width: 6.5rem; font-variant-numeric: tabular-nums; }
 @media (max-width: 40rem) { .eq-perfil { flex-direction: column; } .eq-foto { flex-basis: auto; width: 9.5rem; } }
+.eq-subtitulo { margin: 3rem 0 .6rem; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.eq-pos:empty { display: none; }

@@ -273,6 +273,29 @@ def sitemap(items, extra=()):
         f'User-agent: *\nDisallow: /fuente/\nSitemap: {SITE_URL}/sitemap.xml\n')
 
 
+CSP = ("default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://challenges.cloudflare.com https://*.googlesyndication.com "
+       "https://*.google.com https://*.googletagservices.com https://*.doubleclick.net https://*.gstatic.com https://*.adtrafficquality.google "
+       "https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; "
+       "connect-src 'self' https://*.supabase.co wss://*.supabase.co https:; frame-src https://challenges.cloudflare.com https:; "
+       "base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests")
+SEGURIDAD_META = (f'<meta http-equiv="Content-Security-Policy" content="{CSP}">'
+                  '<meta name="referrer" content="strict-origin-when-cross-origin">')
+
+
+def seguridad():
+    """Política de seguridad dentro de cada página (GitHub Pages no permite cabeceras propias)."""
+    for dirpath, dirs, files in os.walk(ROOT):
+        if os.path.relpath(dirpath, ROOT).split(os.sep)[0] in ('.git', '.github', 'fuente', 'scripts', 'supabase', 'node_modules'):
+            continue
+        for f in files:
+            if f.endswith('.html'):
+                path = os.path.join(dirpath, f)
+                html = open(path, encoding='utf-8').read()
+                if 'http-equiv="Content-Security-Policy"' in html or '<meta charset="utf-8">' not in html:
+                    continue
+                open(path, 'w', encoding='utf-8').write(html.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + SEGURIDAD_META, 1))
+
+
 def version_css():
     """Añade ?v=<huella> a las hojas de estilo propias: si cambian, navegadores y Cloudflare descargan la nueva."""
     import hashlib
@@ -375,8 +398,11 @@ def paginas_equipos(items):
         vic = sum(equipos.resumen(c, temp)[0] for c in cs)
         pod = sum(equipos.resumen(c, temp)[1] for c in cs)
         estado = 'Plantilla en construcción' if len(cs) < 10 else f'{len(cs)} corredores'
+        en_copa = eq.get('copa', True)
+        pos_txt = f'{eq["posicion"]:02d}' if en_copa else ''
+        pos_tag = f'N.º {eq["posicion"]} · ' if en_copa else ''
         tarjetas.append(
-            f'<li class="eq-tarjeta"><span class="eq-pos">{eq["posicion"]:02d}</span><div><h2><a href="{eq["slug"]}/index.html">{e(eq["nombre"])}</a></h2>'
+            f'<li class="eq-tarjeta"><span class="eq-pos">{pos_txt}</span><div><h2><a href="{eq["slug"]}/index.html">{e(eq["nombre"])}</a></h2>'
             f'<p>{e(eq.get("region") or "")}{" · " if eq.get("region") else ""}{estado}{f" · {vic} victorias" if vic else ""}</p></div></li>')
         # Página del equipo
         up = '../../'
@@ -405,7 +431,7 @@ def paginas_equipos(items):
         rel = _lista_noticias(_relacionadas(textos, items, nombres), up)
         urls = eq.get('fuentes', []) + [c['fuente'] for c in cs] + [b['fuente'] for b in eq.get('bajas', [])]
         cuerpo = (f'<div class="article-actions"><a class="back" href="../index.html">Equipos</a></div>'
-                  f'<header class="page-head eq-head"><div><p class="tag">N.º {eq["posicion"]} · Élite y sub-23 · {temp}</p><h1>{e(eq["nombre"])}</h1>'
+                  f'<header class="page-head eq-head"><div><p class="tag">{pos_tag}Élite y sub-23 · {temp}</p><h1>{e(eq["nombre"])}</h1>'
                   f'{desc_eq}</div>'
                   f'<dl class="eq-cifras"><div><dt>Corredores</dt><dd>{len(cs)}</dd></div><div><dt>Fichajes</dt><dd>{sum(c["movimiento"] == "ficha" for c in cs)}</dd></div>'
                   f'<div><dt>Victorias {temp}</dt><dd>{vic}</dd></div><div><dt>Podios {temp}</dt><dd>{pod}</dd></div></dl></header>'
@@ -460,7 +486,10 @@ def paginas_equipos(items):
     cuerpo = (f'<header class="page-head"><div><h1>Equipos</h1><p>Los equipos élite y sub-23 de España en {temp}: plantillas, fichajes y resultados de cada corredor, '
               f'en el orden del ranking de la Copa de España.</p></div></header>'
               f'<p class="eq-nota">{e(r.get("nota", ""))} <a href="{e(r.get("fuente", ""))}" rel="noopener">Fuente</a>.</p>'
-              f'<ol class="eq-lista">{"".join(tarjetas)}</ol>')
+              f'<ol class="eq-lista">{"".join(t for t, eq in zip(tarjetas, datos["equipos"]) if eq.get("copa", True))}</ol>'
+              f'<h2 class="eq-subtitulo">Más equipos élite y sub-23</h2>'
+              f'<p class="eq-nota">Otros equipos del ranking de la RFEC y nuevos proyectos para {temp}. Vamos completando sus plantillas.</p>'
+              f'<ul class="eq-lista">{"".join(t for t, eq in zip(tarjetas, datos["equipos"]) if not eq.get("copa", True))}</ul>')
     _pagina('equipos/', 'Equipos élite y sub-23', f'Plantillas {temp} de los equipos élite y sub-23 de España: renovaciones, fichajes, victorias y podios de cada corredor.', cuerpo, '../')
     return rutas
 
@@ -481,6 +510,7 @@ def main():
     paginas_comunidad()
     rutas_equipos = paginas_equipos(items)
     adsense()
+    seguridad()
     version_css()
     sitemap(items, rutas_equipos)
     print(f'{len(items)} noticias generadas. Portada: ' + ' | '.join(a['title'] for a in items[:3]))
