@@ -1598,6 +1598,11 @@
               "temporadas": "2026",
               "equipo": "Illes Balears-Arabay",
               "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Illes Balears-Arabay",
+              "fuente": "https://elpeloton.net/2025/01/el-illes-balears-arabay-presenta-al-equipo-sub-23-para-2025"
             }
           ],
           "destacados": [
@@ -2015,7 +2020,13 @@
           ]
         }
       ],
-      "bajas": [],
+      "bajas": [
+        {
+          "nombre": "Alain Suárez",
+          "fuente": "https://theflashcycling.com/noticias/alain-suarez-sube-del-bbk-euskadi-al-euskaltel-euskadi-hasta-2028/",
+          "destino": "Euskaltel-Euskadi (profesional)"
+        }
+      ],
       "alias": [
         "BBK Euskadi"
       ],
@@ -2111,6 +2122,11 @@
               "temporadas": "2026",
               "equipo": "Orihuela Cycling Team",
               "fuente": "https://elpeloton.net/2026/01/orihuela-cycling-team-presenta-su-ambicioso-proyecto-2026/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Ulevel-Frutamine",
+              "fuente": "https://www.procyclingstats.com/rider/miquel-pons"
             }
           ],
           "destacados": [
@@ -2161,7 +2177,24 @@
         {
           "nombre": "Mario de Mingo",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Orihuela Cycling Team",
+              "fuente": "https://www.procyclingstats.com/rider/mario-de-mingo"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Lucta-Granja Rinya",
+              "fuente": "https://www.procyclingstats.com/rider/mario-de-mingo"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Grupo Fores-Hiper Europa",
+              "fuente": "https://www.procyclingstats.com/rider/mario-de-mingo"
+            }
+          ]
         },
         {
           "nombre": "Ricardo Giner",
