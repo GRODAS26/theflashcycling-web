@@ -815,6 +815,13 @@
             "completo": "José Ramón Jiménez Blázquez",
             "fuente": "https://rfec.com/index.php/es/smartweb/seccion/clasificacioncircuito/rfec/carretera/ELITE-SUB23/2026/26RANKELITESUB/5579-SUB-23"
           }
+        },
+        {
+          "nombre": "Miguel Domínguez",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/segunda-entrega-de-rumores-para-2027-estevez-estevan-miguel-dominguez/",
+          "desde": "CC Rías Baixas",
+          "oficial": false
         }
       ],
       "bajas": [
@@ -1098,6 +1105,32 @@
               "temporada": 2026,
               "texto": "Ganador de la 4.ª etapa de la Vuelta a Madrid sub-23 y 2.º en la general de la Volta a València, con el maillot de mejor joven",
               "fuente": "https://elpeloton.net/2026/11/marc-collell-un-refuerzo-de-peso-para-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Mario Anguela",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/rumores-del-mercado-para-2027-anguela-pepe-vega-y-oscar-orts-en-el-foc/",
+          "desde": "El Bicho-Plataforma Central Iberum",
+          "oficial": false
+        },
+        {
+          "nombre": "Iván Estévez",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/segunda-entrega-de-rumores-para-2027-estevez-estevan-miguel-dominguez/",
+          "desde": "Team Polti VisitMalta",
+          "oficial": false,
+          "perfil": {
+            "completo": "Iván Estevez Arguello",
+            "nacimiento": "2008-11-18",
+            "fuente": "https://www.procyclingstats.com/rider/ivan-estevez"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Team Polti VisitMalta Junior",
+              "fuente": "https://www.procyclingstats.com/rider/ivan-estevez"
             }
           ]
         }
