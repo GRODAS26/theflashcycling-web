@@ -821,7 +821,72 @@
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/segunda-entrega-de-rumores-para-2027-estevez-estevan-miguel-dominguez/",
           "desde": "CC Rías Baixas",
-          "oficial": false
+          "oficial": false,
+          "perfil": {
+            "completo": "Miguel Domínguez Martín",
+            "nacimiento": "2005-11-16",
+            "lugar": "Salamanca",
+            "nacionalidad": "España",
+            "fuente": "https://clubciclistariasbaixas.com/dt_team/miguel-dominguez-martin/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Vigo-Rías Baixas",
+              "fuente": "https://elpeloton.net/ciclista/miguel-dominguez-martin/"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Zamora Enamora",
+              "fuente": "https://elpeloton.net/ciclista/miguel-dominguez-martin/"
+            },
+            {
+              "temporadas": "2023",
+              "equipo": "Eolo Kometa Junior",
+              "fuente": "https://elpeloton.net/ciclista/miguel-dominguez-martin/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Subcampeón de España sub-23 de ruta en Sabiñánigo",
+              "fuente": "https://clubciclistariasbaixas.com/miguel-dominguez-lleva-al-vigo-rias-baixas-al-podio-del-campeonato-de-espana/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la montaña de la Vuelta a Castilla y León élite y sub-23",
+              "fuente": "https://elpeloton.net/2026/07/miguel-dominguez-vigo-rias-baixas-reina-en-las-montanas-de-castilla-y-leon/"
+            },
+            {
+              "temporada": 2025,
+              "texto": "2.º en la general de la Vuelta a Castilla-La Mancha",
+              "fuente": "https://elpeloton.net/ciclista/miguel-dominguez-martin/"
+            }
+          ]
+        },
+        {
+          "nombre": "Pablo Osorio",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/12/pablo-osorio-continuara-su-progresion-en-el-equipo-cortizo/",
+          "perfil": {
+            "completo": "Pablo Osorio Robledo",
+            "nacimiento": "2007",
+            "fuente": "https://elpeloton.net/2026/12/pablo-osorio-continuara-su-progresion-en-el-equipo-cortizo/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Cortizo",
+              "fuente": "https://elpeloton.net/2026/12/pablo-osorio-continuara-su-progresion-en-el-equipo-cortizo/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "5.º en la general de la Vuelta a Salamanca y mejor joven",
+              "fuente": "https://elpeloton.net/2026/12/pablo-osorio-continuara-su-progresion-en-el-equipo-cortizo/"
+            }
+          ]
         }
       ],
       "bajas": [
@@ -1113,7 +1178,32 @@
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/rumores-del-mercado-para-2027-anguela-pepe-vega-y-oscar-orts-en-el-foc/",
           "desde": "El Bicho-Plataforma Central Iberum",
-          "oficial": false
+          "oficial": false,
+          "perfil": {
+            "completo": "Mario Anguela Yagüez",
+            "nacimiento": "2004-07-15",
+            "nacionalidad": "España",
+            "fuente": "https://www.the-sports.org/mario-anguela-cycling-spf720343.html"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "El Bicho",
+              "fuente": "https://alcabodelacalle.es/deportes/ciclismo-mario-anguela-y-yeray-sastre-seguiran-un-ano-mas-en-las-filas-de-el-bicho-fuenlabrada/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2024,
+              "texto": "Bronce en eliminación en el Campeonato de Europa sub-23 de pista (Cottbus)",
+              "fuente": "https://elpeloton.net/2024/07/mario-anguela-el-bicho-prime-numbers-medalla-de-bronce-en-eliminacion-en-el-campeonato-europeo-sub-23"
+            },
+            {
+              "temporada": 2022,
+              "texto": "4.º en madison en el Mundial júnior de pista",
+              "fuente": "https://www.the-sports.org/mario-anguela-yaguez-track-cycling-spf749760.html"
+            }
+          ]
         },
         {
           "nombre": "Iván Estévez",
@@ -1633,6 +1723,11 @@
               "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
             },
             {
+              "temporadas": "2025-2026",
+              "equipo": "Illes Balears-Arabay",
+              "fuente": "https://elpeloton.net/2025/12/el-illes-balears-arabay-desvela-su-plantilla-elite-y-sub-23-para-2026/"
+            },
+            {
               "temporadas": "2025",
               "equipo": "Illes Balears-Arabay",
               "fuente": "https://elpeloton.net/2025/01/el-illes-balears-arabay-presenta-al-equipo-sub-23-para-2025"
@@ -1656,7 +1751,11 @@
               "texto": "4º en la general de la Vuelta a Talavera (júnior)",
               "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
             }
-          ]
+          ],
+          "perfil": {
+            "nacimiento": "2008",
+            "fuente": "https://www.purociclismo.es/2026/11/el-bicho-plataforma-central-iberum.html"
+          }
         },
         {
           "nombre": "Unai Díez",
@@ -1667,6 +1766,11 @@
               "temporadas": "2026",
               "equipo": "Gomur-Cantabria Deporte",
               "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Lasal Cocinas",
+              "fuente": "https://elpeloton.net/2026/02/el-equipo-gomur-presenta-su-plantilla-2026-en-busca-de-nuevos-exitos/"
             }
           ],
           "destacados": [
@@ -1675,7 +1779,11 @@
               "texto": "Campeón de Castilla y León sub-23 (Vuelta a Segovia)",
               "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
             }
-          ]
+          ],
+          "perfil": {
+            "nacimiento": "2004",
+            "fuente": "https://elpeloton.net/2026/02/el-equipo-gomur-presenta-su-plantilla-2026-en-busca-de-nuevos-exitos/"
+          }
         },
         {
           "nombre": "Álvaro Navas",
@@ -1707,8 +1815,17 @@
               "temporada": 2026,
               "texto": "Ganador de una etapa de la Titan Desert Almería",
               "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador de una etapa de la Titan Desert Almería",
+              "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
             }
-          ]
+          ],
+          "perfil": {
+            "nacionalidad": "Marruecos",
+            "fuente": "https://futeros.com/youssef-issmaili-campeon-en-la-titan-desert-almeria-en-2023-pague-1-700-euros-para-cruzar-escondido-en-un-camion/"
+          }
         }
       ],
       "bajas": [],
@@ -1741,7 +1858,11 @@
               "equipo": "Ayuso Team UAE (desarrollo)",
               "fuente": "https://elpeloton.net/2026/02/el-controlpack-incorpora-a-cinco-talentos-sub-23-para-la-temporada-2026/"
             }
-          ]
+          ],
+          "perfil": {
+            "completo": "Aitor Arlandis Agudelo",
+            "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          }
         },
         {
           "nombre": "Izan Monroig",
@@ -1751,7 +1872,8 @@
           "oficial": false,
           "perfil": {
             "nacimiento": "2004",
-            "fuente": "https://elpeloton.net/2026/03/technosylva-rower-bembibre-sigue-creciendo-con-un-potente-bloque-para-2026/"
+            "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+            "completo": "Izan Monroig Gimeno"
           },
           "trayectoria": [
             {
@@ -1760,9 +1882,184 @@
               "fuente": "https://elpeloton.net/2026/03/technosylva-rower-bembibre-sigue-creciendo-con-un-potente-bloque-para-2026/"
             }
           ]
+        },
+        {
+          "nombre": "Kike Pérez",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+        },
+        {
+          "nombre": "Igor Bellido",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+        },
+        {
+          "nombre": "Xavi Mestre",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "perfil": {
+            "completo": "Xavi Mestre Ginestar",
+            "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          }
+        },
+        {
+          "nombre": "Emilio Llopis",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "perfil": {
+            "completo": "Emilio Llopis Giner",
+            "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          }
+        },
+        {
+          "nombre": "Enrique Maranchón",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "desde": "NSN (filial)",
+          "perfil": {
+            "completo": "Enrique Maranchón Vidal",
+            "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "NSN (filial)",
+              "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Eloi Gamper",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "desde": "Vigo-Rías Baixas",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Vigo-Rías Baixas",
+              "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Adrián Prieto",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "desde": "Picusa Academy",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Picusa Academy",
+              "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Luis Cayuela",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "desde": "Ayuso Team",
+          "perfil": {
+            "completo": "Luis Cayuela Cánovas",
+            "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Ayuso Team",
+              "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Yoav Lewin",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "desde": "Picusa Academy",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Picusa Academy",
+              "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Alejandro Soto",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "desde": "El Nieto del Lobo",
+          "perfil": {
+            "completo": "Alejandro Soto Cervantes",
+            "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "El Nieto del Lobo",
+              "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Arnau González",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "desde": "Ayuso Team",
+          "perfil": {
+            "completo": "Arnau González Soriano",
+            "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Ayuso Team",
+              "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Hugo Melero",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "desde": "Castillo de Onda",
+          "perfil": {
+            "completo": "Hugo Melero Sánchez",
+            "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Castillo de Onda",
+              "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+            }
+          ]
         }
       ],
-      "bajas": [],
+      "bajas": [
+        {
+          "nombre": "Victor Benaureau",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "destino": "TPCT Pro Cycling Team"
+        },
+        {
+          "nombre": "José Salgueiro",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "destino": "Gi Group Holding Simoldes-UDO"
+        },
+        {
+          "nombre": "Joan Martí Bennassar",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+        },
+        {
+          "nombre": "Francesc Bennassar",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+        },
+        {
+          "nombre": "Miguel Moya",
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+        }
+      ],
       "alias": [
         "Gsport"
       ],
