@@ -937,7 +937,57 @@
       "fuentes": [
         "https://ccadi.es/actualidad/"
       ],
-      "corredores": [],
+      "corredores": [
+        {
+          "nombre": "Beñat Sainz",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/",
+          "nacimiento": "2007",
+          "perfil": {
+            "completo": "Beñat Sainz Arriola",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
+          }
+        },
+        {
+          "nombre": "Ioritz Dorronsoro",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/",
+          "nacimiento": "2007",
+          "perfil": {
+            "completo": "Ioritz Dorronsoro Iparragirre",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Telco-ON Clima-Osés",
+              "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
+            }
+          ]
+        },
+        {
+          "nombre": "Dawid Rutkowicz",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/",
+          "nacimiento": "2007",
+          "perfil": {
+            "nacionalidad": "Polonia",
+            "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
+          }
+        },
+        {
+          "nombre": "Bruno Baścik",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/",
+          "nacimiento": "2007",
+          "perfil": {
+            "nacionalidad": "Polonia",
+            "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
+          }
+        }
+      ],
       "bajas": [
         {
           "nombre": "Aimar Alarcia",
@@ -1938,8 +1988,18 @@
               "temporadas": "2026",
               "equipo": "Vigo-Rías Baixas",
               "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+            },
+            {
+              "temporadas": "2024-2025",
+              "equipo": "Team MP Group",
+              "fuente": "https://elpeloton.net/ciclista/eloi-gamper-saez/"
             }
-          ]
+          ],
+          "perfil": {
+            "completo": "Eloi Gamper Sáez",
+            "nacimiento": "2005-04-27",
+            "fuente": "https://elpeloton.net/ciclista/eloi-gamper-saez/"
+          }
         },
         {
           "nombre": "Adrián Prieto",
@@ -1951,6 +2011,18 @@
               "temporadas": "2026",
               "equipo": "Picusa Academy",
               "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador del GP Ayuntamiento de Villamanín-Cuenca Minera y del Memorial Manolo Gloria (Benavides de Órbigo)",
+              "fuente": "https://www.diariodeleon.es/deportes/260823/2095067/adrian-prieto-picusa-academy-firma-semana-perfecto-tierra-victoria-benavides-orbigo.html"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la general de la Challenge Castilla y León",
+              "fuente": "https://www.diariodeleon.es/deportes/260823/2095067/adrian-prieto-picusa-academy-firma-semana-perfecto-tierra-victoria-benavides-orbigo.html"
             }
           ]
         },
@@ -1982,7 +2054,11 @@
               "equipo": "Picusa Academy",
               "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
             }
-          ]
+          ],
+          "perfil": {
+            "nacimiento": "2008-01-23",
+            "fuente": "https://elpeloton.net/ciclista/yoav-lewin/"
+          }
         },
         {
           "nombre": "Alejandro Soto",
@@ -2374,6 +2450,11 @@
           "nombre": "Aimar Kintana",
           "destino": "Smartlog Nest",
           "fuente": "https://elpeloton.net/2026/11/aimar-kintana-y-smartlog-nest-unen-sus-caminos/"
+        },
+        {
+          "nombre": "Pablo García",
+          "fuente": "https://theflashcycling.com/noticias/pablo-garcia-haber-conseguido-varios-top-10-en-mi-primer-ano-es-algo-q/",
+          "destino": "Surne Bilbao"
         }
       ],
       "alias": [
