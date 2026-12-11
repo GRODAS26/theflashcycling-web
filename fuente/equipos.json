@@ -947,7 +947,14 @@
             "completo": "Beñat Sainz Arriola",
             "nacionalidad": "España",
             "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
-          }
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Telco-ON Clima-Osés",
+              "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
+            }
+          ]
         },
         {
           "nombre": "Ioritz Dorronsoro",
@@ -964,6 +971,11 @@
               "temporadas": "2026",
               "equipo": "Telco-ON Clima-Osés",
               "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
+            },
+            {
+              "temporadas": "Hasta 2025",
+              "equipo": "Zu Eta Biok",
+              "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
             }
           ]
         },
@@ -975,7 +987,14 @@
           "perfil": {
             "nacionalidad": "Polonia",
             "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
-          }
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Telco-ON Clima-Osés",
+              "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
+            }
+          ]
         },
         {
           "nombre": "Bruno Baścik",
@@ -985,7 +1004,14 @@
           "perfil": {
             "nacionalidad": "Polonia",
             "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
-          }
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Telco-ON Clima-Osés",
+              "fuente": "https://elpeloton.net/2026/12/el-telco-on-clima-oses-renueva-su-apuesta-por-la-generacion-de-2007/"
+            }
+          ]
         }
       ],
       "bajas": [
@@ -2022,6 +2048,11 @@
             {
               "temporada": 2026,
               "texto": "Ganador de la general de la Challenge Castilla y León",
+              "fuente": "https://www.diariodeleon.es/deportes/260823/2095067/adrian-prieto-picusa-academy-firma-semana-perfecto-tierra-victoria-benavides-orbigo.html"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador del Memorial Manolo Gloria en Benavides de Órbigo y del Gran Premio Ayuntamiento de Villamanín-Cuenca Minera",
               "fuente": "https://www.diariodeleon.es/deportes/260823/2095067/adrian-prieto-picusa-academy-firma-semana-perfecto-tierra-victoria-benavides-orbigo.html"
             }
           ]
