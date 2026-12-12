@@ -1024,6 +1024,11 @@
           "nombre": "Marc Collell",
           "fuente": "https://www.heraldodeleon.es/deportes/mas-deporte/marc-collell-refuerza-apuesta-bembibre-cycling-team-2027/20261120183924118870.html",
           "destino": "Technosylva Rower Bembibre"
+        },
+        {
+          "nombre": "Manuel Recuerda",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "destino": "Extremadura Pebetero"
         }
       ],
       "alias": [
@@ -1558,6 +1563,141 @@
               "fuente": "https://elpeloton.net/2026/10/extremadura-pebetero-mantiene-su-columna-vertebral-de-cara-a-2027/"
             }
           ]
+        },
+        {
+          "nombre": "Gonzalo Pérez",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "perfil": {
+            "completo": "Gonzalo Pérez Lebrato",
+            "lugar": "Zahinos (Badajoz)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2024/11/el-extremadura-pebetero-planifica-la-temporada-2025"
+          }
+        },
+        {
+          "nombre": "Pablo Leno",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/"
+        },
+        {
+          "nombre": "Manuel Rodríguez",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "perfil": {
+            "completo": "Manuel Rodríguez Palacios",
+            "nacimiento": "2006-05-19",
+            "lugar": "Chipiona (Cádiz)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2024/11/el-extremadura-pebetero-ficha-a-tres-jovenes-talentos-procedentes-de-la-categoria-junior-para-la-temporada-2025"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2024",
+              "equipo": "Team Grupo Serman (júnior)",
+              "fuente": "https://elpeloton.net/2024/11/el-extremadura-pebetero-ficha-a-tres-jovenes-talentos-procedentes-de-la-categoria-junior-para-la-temporada-2025"
+            }
+          ]
+        },
+        {
+          "nombre": "Alberto Gallego",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "perfil": {
+            "completo": "Alberto Gallego Guijarro",
+            "nacimiento": "2006-04-24",
+            "lugar": "Baena (Córdoba)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2024/11/el-extremadura-pebetero-ficha-a-tres-jovenes-talentos-procedentes-de-la-categoria-junior-para-la-temporada-2025"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2024",
+              "equipo": "Team Grupo Serman (júnior)",
+              "fuente": "https://elpeloton.net/2024/11/el-extremadura-pebetero-ficha-a-tres-jovenes-talentos-procedentes-de-la-categoria-junior-para-la-temporada-2025"
+            }
+          ]
+        },
+        {
+          "nombre": "Pablo Antúnez",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "perfil": {
+            "completo": "Pablo Antúnez Romero",
+            "nacimiento": "2005-02-24",
+            "lugar": "Jerez de los Caballeros (Badajoz)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2024/12/pablo-antunez-otro-extremeno-para-el-extremadura-pebetero"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2024",
+              "equipo": "Zamora Enamora",
+              "fuente": "https://elpeloton.net/2024/12/pablo-antunez-otro-extremeno-para-el-extremadura-pebetero"
+            }
+          ]
+        },
+        {
+          "nombre": "Jesús Moreno",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/"
+        },
+        {
+          "nombre": "Daniel Nieto",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/"
+        },
+        {
+          "nombre": "Miguel Monje",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/"
+        },
+        {
+          "nombre": "Saúl Mateo",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/"
+        },
+        {
+          "nombre": "Hugo Arnalte",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "desde": "Ricardo Fuentes"
+        },
+        {
+          "nombre": "Carlos Tienda",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "desde": "Team Grupo Serman"
+        },
+        {
+          "nombre": "Javier Muñoz",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "desde": "Polti VisitMalta"
+        },
+        {
+          "nombre": "Álvaro Domínguez",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "desde": "Electromercantil"
+        },
+        {
+          "nombre": "Manuel Sernan",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "desde": "Tenerife Bike Point"
+        },
+        {
+          "nombre": "Manuel Recuerda",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "desde": "Telco On Clima"
+        },
+        {
+          "nombre": "Carlos Conseglieri",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "desde": "Tenerife Bike Point"
         }
       ],
       "bajas": [
@@ -2500,7 +2640,18 @@
       "descripcion": "",
       "fuentes": [],
       "corredores": [],
-      "bajas": [],
+      "bajas": [
+        {
+          "nombre": "Manuel Sernan",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "destino": "Extremadura Pebetero"
+        },
+        {
+          "nombre": "Carlos Conseglieri",
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "destino": "Extremadura Pebetero"
+        }
+      ],
       "alias": [
         "Tenerife BikePoint"
       ],
