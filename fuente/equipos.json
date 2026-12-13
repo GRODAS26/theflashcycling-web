@@ -887,6 +887,30 @@
               "fuente": "https://elpeloton.net/2026/12/pablo-osorio-continuara-su-progresion-en-el-equipo-cortizo/"
             }
           ]
+        },
+        {
+          "nombre": "Héctor Fernández",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/12/hector-fernandez-rubrica-su-continuidad-en-el-equipo-cortizo/",
+          "perfil": {
+            "completo": "Héctor Fernández Alonso",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/hector-fernandez-rubrica-su-continuidad-en-el-equipo-cortizo/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Cortizo",
+              "fuente": "https://elpeloton.net/2026/12/hector-fernandez-rubrica-su-continuidad-en-el-equipo-cortizo/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "2.º en la general del GP Cidade de Vigo",
+              "fuente": "https://elpeloton.net/2026/12/hector-fernandez-rubrica-su-continuidad-en-el-equipo-cortizo/"
+            }
+          ]
         }
       ],
       "bajas": [
@@ -1578,7 +1602,13 @@
         {
           "nombre": "Pablo Leno",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/"
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "perfil": {
+            "nacimiento": "2006-01-21",
+            "lugar": "Cáceres",
+            "nacionalidad": "España",
+            "fuente": "https://lagacetaindependiente.com/2026/10/23/francisco-jesus-fernandez-paco-encabeza-las-renovaciones-del-extremadura-pebetero-para-la-temporada-2027/"
+          }
         },
         {
           "nombre": "Manuel Rodríguez",
@@ -1640,64 +1670,193 @@
         {
           "nombre": "Jesús Moreno",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/"
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "perfil": {
+            "nacimiento": "2007-10-22",
+            "lugar": "Huelma (Jaén)",
+            "nacionalidad": "España",
+            "fuente": "https://lagacetaindependiente.com/2026/10/23/francisco-jesus-fernandez-paco-encabeza-las-renovaciones-del-extremadura-pebetero-para-la-temporada-2027/"
+          }
         },
         {
           "nombre": "Daniel Nieto",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/"
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "perfil": {
+            "nacimiento": "2006-09-20",
+            "lugar": "Úbeda (Jaén)",
+            "nacionalidad": "España",
+            "fuente": "https://lagacetaindependiente.com/2026/10/23/francisco-jesus-fernandez-paco-encabeza-las-renovaciones-del-extremadura-pebetero-para-la-temporada-2027/"
+          }
         },
         {
           "nombre": "Miguel Monje",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/"
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "perfil": {
+            "completo": "Miguel Monge",
+            "nacimiento": "2007-10-04",
+            "lugar": "Zafra (Badajoz)",
+            "nacionalidad": "España",
+            "fuente": "https://lagacetaindependiente.com/2026/10/23/francisco-jesus-fernandez-paco-encabeza-las-renovaciones-del-extremadura-pebetero-para-la-temporada-2027/"
+          }
         },
         {
           "nombre": "Saúl Mateo",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/"
+          "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
+          "perfil": {
+            "nacimiento": "2005-02-16",
+            "nacionalidad": "España",
+            "fuente": "https://lagacetaindependiente.com/2026/10/23/francisco-jesus-fernandez-paco-encabeza-las-renovaciones-del-extremadura-pebetero-para-la-temporada-2027/"
+          }
         },
         {
           "nombre": "Hugo Arnalte",
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
-          "desde": "Ricardo Fuentes"
+          "desde": "Ricardo Fuentes",
+          "perfil": {
+            "completo": "Hugo Arnalte Alegre",
+            "nacimiento": "2008-05-05",
+            "lugar": "Segorbe (Castellón)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/tres-nuevos-talentos-fichados-por-el-extremadura-pebetero-reforzaran-el-equipo-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Ricardo Fuentes (júnior)",
+              "fuente": "https://elpeloton.net/2026/12/tres-nuevos-talentos-fichados-por-el-extremadura-pebetero-reforzaran-el-equipo-2027/"
+            }
+          ]
         },
         {
           "nombre": "Carlos Tienda",
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
-          "desde": "Team Grupo Serman"
+          "desde": "Team Grupo Serman",
+          "perfil": {
+            "completo": "Carlos Tienda Bernabeu",
+            "nacimiento": "2008-06-14",
+            "lugar": "Baena (Córdoba)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/cuatro-jovenes-talentos-junior-se-incorporan-al-extremadura-pebetero-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Team Grupo Serman (júnior)",
+              "fuente": "https://elpeloton.net/2026/12/cuatro-jovenes-talentos-junior-se-incorporan-al-extremadura-pebetero-2027/"
+            }
+          ]
         },
         {
           "nombre": "Javier Muñoz",
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
-          "desde": "Polti VisitMalta"
+          "desde": "Polti VisitMalta",
+          "perfil": {
+            "completo": "Javier Muñoz Pérez",
+            "nacimiento": "2008-09-30",
+            "lugar": "La Puebla de Cazalla (Sevilla)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/cuatro-jovenes-talentos-junior-se-incorporan-al-extremadura-pebetero-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Polti VisitMalta (júnior)",
+              "fuente": "https://elpeloton.net/2026/12/cuatro-jovenes-talentos-junior-se-incorporan-al-extremadura-pebetero-2027/"
+            }
+          ]
         },
         {
           "nombre": "Álvaro Domínguez",
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
-          "desde": "Electromercantil"
+          "desde": "Electromercantil",
+          "perfil": {
+            "completo": "Álvaro Domínguez Gómez",
+            "nacimiento": "2008-04-14",
+            "lugar": "Cáceres",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/tres-nuevos-talentos-fichados-por-el-extremadura-pebetero-reforzaran-el-equipo-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Electromercantil (júnior)",
+              "fuente": "https://elpeloton.net/2026/12/tres-nuevos-talentos-fichados-por-el-extremadura-pebetero-reforzaran-el-equipo-2027/"
+            }
+          ]
         },
         {
           "nombre": "Manuel Sernan",
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
-          "desde": "Tenerife Bike Point"
+          "desde": "Tenerife Bike Point",
+          "perfil": {
+            "completo": "Manuel Román Serna",
+            "nacimiento": "2008-07-28",
+            "lugar": "Dos Hermanas (Sevilla)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/cuatro-jovenes-talentos-junior-se-incorporan-al-extremadura-pebetero-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Tenerife Bike Point (júnior)",
+              "fuente": "https://elpeloton.net/2026/12/cuatro-jovenes-talentos-junior-se-incorporan-al-extremadura-pebetero-2027/"
+            }
+          ]
         },
         {
           "nombre": "Manuel Recuerda",
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
-          "desde": "Telco On Clima"
+          "desde": "Telco On Clima",
+          "perfil": {
+            "completo": "Manuel Recuerda Bueno",
+            "nacimiento": "2004-11-30",
+            "lugar": "Porcuna (Jaén)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/tres-nuevos-talentos-fichados-por-el-extremadura-pebetero-reforzaran-el-equipo-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Telco ON Clima Osés",
+              "fuente": "https://elpeloton.net/2026/12/tres-nuevos-talentos-fichados-por-el-extremadura-pebetero-reforzaran-el-equipo-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "7.º en la general de la Vuelta a Salamanca",
+              "fuente": "https://elpeloton.net/2026/12/tres-nuevos-talentos-fichados-por-el-extremadura-pebetero-reforzaran-el-equipo-2027/"
+            }
+          ]
         },
         {
           "nombre": "Carlos Conseglieri",
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/el-extremadura-pebetero-cierra-su-plantilla-para-2027-con-diez-renovac/",
-          "desde": "Tenerife Bike Point"
+          "desde": "Tenerife Bike Point",
+          "perfil": {
+            "completo": "Carlos Agustín Conseglieri",
+            "nacimiento": "2008-03-23",
+            "lugar": "Aljaraque (Huelva)",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/cuatro-jovenes-talentos-junior-se-incorporan-al-extremadura-pebetero-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Tenerife Bike Point (júnior)",
+              "fuente": "https://elpeloton.net/2026/12/cuatro-jovenes-talentos-junior-se-incorporan-al-extremadura-pebetero-2027/"
+            }
+          ]
         }
       ],
       "bajas": [
