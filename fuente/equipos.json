@@ -1084,6 +1084,11 @@
           "nombre": "Diego Gutiérrez",
           "destino": "Se retira",
           "fuente": "https://theflashcycling.com/noticias/dominadores-amateur-donde-estaran-2027/"
+        },
+        {
+          "nombre": "José Ramón Guijarro",
+          "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/",
+          "destino": "Orihuela Cycling Team"
         }
       ],
       "alias": [
@@ -1328,6 +1333,201 @@
               "fuente": "https://www.procyclingstats.com/rider/ivan-estevez"
             }
           ]
+        },
+        {
+          "nombre": "Joan Cadena",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/11/joan-cadena-seguira-en-el-technosylva-rower-bembibre-en-2027/",
+          "perfil": {
+            "completo": "Joan Cadena Subirana",
+            "nacimiento": "2004-12-19",
+            "fuente": "https://elpeloton.net/ciclista/joan-cadena-subirana/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Technosylva Rower Bembibre",
+              "fuente": "https://elpeloton.net/ciclista/joan-cadena-subirana/"
+            },
+            {
+              "temporadas": "2024-2025",
+              "equipo": "High Level-Gsport",
+              "fuente": "https://elpeloton.net/ciclista/joan-cadena-subirana/"
+            },
+            {
+              "temporadas": "2023",
+              "equipo": "Vigo-Rías Baixas",
+              "fuente": "https://elpeloton.net/ciclista/joan-cadena-subirana/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la primera etapa del Grande Prémio Jornal de Notícias (Portugal)",
+              "fuente": "https://elpeloton.net/2026/11/joan-cadena-seguira-en-el-technosylva-rower-bembibre-en-2027/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador de una etapa de la Vuelta a Castilla-La Mancha",
+              "fuente": "https://elpeloton.net/2026/11/joan-cadena-seguira-en-el-technosylva-rower-bembibre-en-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Iván Loaisa",
+          "movimiento": "renueva",
+          "fuente": "https://www.elbierzodigital.com/ivan-loaisa-seguira-defendiendo-los-colores-del-technosylva-rower-bembibre-en-2027/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "3.º en la general y mejor joven de la Vuelta a Castilla y León élite y sub-23",
+              "fuente": "https://www.elbierzodigital.com/ivan-loaisa-seguira-defendiendo-los-colores-del-technosylva-rower-bembibre-en-2027/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador en São João de Ver (Portugal)",
+              "fuente": "https://www.elbierzodigital.com/ivan-loaisa-seguira-defendiendo-los-colores-del-technosylva-rower-bembibre-en-2027/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "7.º en el Campeonato de España sub-23 de ruta",
+              "fuente": "https://www.elbierzodigital.com/ivan-loaisa-seguira-defendiendo-los-colores-del-technosylva-rower-bembibre-en-2027/"
+            },
+            {
+              "temporada": 2025,
+              "texto": "2.º en el Campeonato de España sub-23 de ruta",
+              "fuente": "https://elpeloton.net/ciclista/ivan-loaisa-lopez/"
+            },
+            {
+              "temporada": 2024,
+              "texto": "Ganador de la Vuelta a Valladolid júnior",
+              "fuente": "https://elpeloton.net/ciclista/ivan-loaisa-lopez/"
+            }
+          ],
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Technosylva Rower Bembibre",
+              "fuente": "https://www.elbierzodigital.com/ivan-loaisa-seguira-defendiendo-los-colores-del-technosylva-rower-bembibre-en-2027/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Valverde Team-Ricardo Fuentes",
+              "fuente": "https://elpeloton.net/ciclista/ivan-loaisa-lopez/"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Team Polti Kometa Junior",
+              "fuente": "https://elpeloton.net/ciclista/ivan-loaisa-lopez/"
+            },
+            {
+              "temporadas": "2023",
+              "equipo": "Eolo-Kometa Junior",
+              "fuente": "https://elpeloton.net/ciclista/ivan-loaisa-lopez/"
+            }
+          ],
+          "perfil": {
+            "completo": "Iván Loaisa López",
+            "nacimiento": "2006-11-28",
+            "fuente": "https://elpeloton.net/ciclista/ivan-loaisa-lopez/"
+          }
+        },
+        {
+          "nombre": "Raúl Martín",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/11/raul-martin-se-une-al-technosylva-rower-bembibre-cycling-team-para-la-temporada-2027/",
+          "desde": "Equipo Finisher",
+          "perfil": {
+            "completo": "Raúl Martín Gamonales",
+            "nacimiento": "2006-08-05",
+            "fuente": "https://elpeloton.net/ciclista/raul-martin-gamonales/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Equipo Finisher",
+              "fuente": "https://elpeloton.net/ciclista/raul-martin-gamonales/"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "MMR Academy",
+              "fuente": "https://elpeloton.net/ciclista/raul-martin-gamonales/"
+            },
+            {
+              "temporadas": "2023",
+              "equipo": "Maguisa Guijuelo",
+              "fuente": "https://elpeloton.net/ciclista/raul-martin-gamonales/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "5.º en la general de la Vuelta a Extremadura",
+              "fuente": "https://elpeloton.net/2026/11/raul-martin-se-une-al-technosylva-rower-bembibre-cycling-team-para-la-temporada-2027/"
+            },
+            {
+              "temporada": 2025,
+              "texto": "5.º en la Vuelta a Castilla y León élite y sub-23",
+              "fuente": "https://elpeloton.net/ciclista/raul-martin-gamonales/"
+            }
+          ]
+        },
+        {
+          "nombre": "Santiago Basso",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/santiago-basso-talento-italiano-procedente-del-bahrain-victorious-devo-refuerza-al-technosylva-rower-bembibre-cycling-team-en-2027/",
+          "desde": "Bahrain Victorious Development Team",
+          "perfil": {
+            "nacimiento": "2006-05-26",
+            "nacionalidad": "Italia",
+            "fuente": "https://elpeloton.net/ciclista/santiago-basso/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2024",
+              "equipo": "Team Polti Kometa Junior",
+              "fuente": "https://elpeloton.net/ciclista/santiago-basso/"
+            }
+          ]
+        },
+        {
+          "nombre": "Facundo Tivani",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/11/facundo-tivani-talento-argentino-para-el-futuro-del-technosylva-rower-bembibre-cycling-team/",
+          "desde": "Júnior",
+          "perfil": {
+            "nacionalidad": "Argentina",
+            "fuente": "https://elpeloton.net/2026/11/facundo-tivani-talento-argentino-para-el-futuro-del-technosylva-rower-bembibre-cycling-team/"
+          },
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Campeón de Argentina júnior de ruta y 2.º en la contrarreloj",
+              "fuente": "https://elpeloton.net/2026/11/facundo-tivani-talento-argentino-para-el-futuro-del-technosylva-rower-bembibre-cycling-team/"
+            }
+          ]
+        },
+        {
+          "nombre": "Rikeyberth Josué Alvarado",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/11/rikeyberth-josue-alvarado-talento-venezolano-para-el-technosylva-rower-bembibre-cycling-team-en-2027/",
+          "desde": "Júnior",
+          "perfil": {
+            "nacionalidad": "Venezuela",
+            "fuente": "https://elpeloton.net/2026/11/rikeyberth-josue-alvarado-talento-venezolano-para-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+          },
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Subcampeón de Venezuela contrarreloj y 7.º en la Vuelta a Barinitas",
+              "fuente": "https://elpeloton.net/2026/11/rikeyberth-josue-alvarado-talento-venezolano-para-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+            },
+            {
+              "temporada": 2025,
+              "texto": "Ganador de la Vuelta a la Juventud",
+              "fuente": "https://elpeloton.net/2026/11/rikeyberth-josue-alvarado-talento-venezolano-para-el-technosylva-rower-bembibre-cycling-team-en-2027/"
+            }
+          ]
         }
       ],
       "bajas": [
@@ -1478,7 +1678,13 @@
           ]
         }
       ],
-      "bajas": [],
+      "bajas": [
+        {
+          "nombre": "Víctor Castellano",
+          "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/",
+          "destino": "Orihuela Cycling Team"
+        }
+      ],
       "alias": [
         "Froiz"
       ],
@@ -1529,7 +1735,13 @@
           ]
         }
       ],
-      "bajas": [],
+      "bajas": [
+        {
+          "nombre": "Vicent Izquierdo",
+          "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/",
+          "destino": "Orihuela Cycling Team"
+        }
+      ],
       "alias": [
         "Rías Baixas"
       ],
@@ -2203,7 +2415,13 @@
           }
         }
       ],
-      "bajas": [],
+      "bajas": [
+        {
+          "nombre": "Mario Anguela",
+          "fuente": "https://elpeloton.net/2026/11/mario-anguela-un-brillante-refuerzo-para-el-technosylva-rower-bembibre-cycling-team-en-2027/",
+          "destino": "Technosylva Rower Bembibre"
+        }
+      ],
       "alias": [
         "El Bicho"
       ],
@@ -2261,12 +2479,23 @@
         {
           "nombre": "Kike Pérez",
           "movimiento": "renueva",
-          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "perfil": {
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          }
         },
         {
           "nombre": "Igor Bellido",
           "movimiento": "renueva",
-          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
+          "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "High Level-Gsport",
+              "fuente": "https://www.zikloland.com/high-level-gsport-apuesta-por-el-triatleta-igor-bellido/"
+            }
+          ]
         },
         {
           "nombre": "Xavi Mestre",
@@ -2754,6 +2983,179 @@
               "fuente": "https://elpeloton.net/2026/12/aimar-alarcia-y-unax-errasti-refuerzan-el-bbk-euskadi-para-2027/"
             }
           ]
+        },
+        {
+          "nombre": "Ander Otegi",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/",
+          "nacimiento": "2006",
+          "perfil": {
+            "completo": "Ander Otegi Ariztimuño",
+            "nacimiento": "2006",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "BBK-Euskadi",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Cuatro victorias con el BBK-Euskadi y stagiaire del Euskaltel-Euskadi",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Kepa Ormazabal",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/",
+          "nacimiento": "2006",
+          "perfil": {
+            "completo": "Kepa Ormazabal Galdós",
+            "nacimiento": "2006",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "BBK-Euskadi",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la Clásica Valladolid (Copa de España) y stagiaire del Euskaltel-Euskadi",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Aimar Marín",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/",
+          "nacimiento": "2006",
+          "perfil": {
+            "completo": "Aimar Marín Bustinza",
+            "nacimiento": "2006",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "BBK-Euskadi",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Ekhi Uriarte",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/",
+          "nacimiento": "2007",
+          "perfil": {
+            "completo": "Ekhi Uriarte Leizea",
+            "nacimiento": "2007",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "BBK-Euskadi",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Dos victorias, entre ellas una etapa de la Vuelta a la Comunidad de Madrid",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Aimar Fernández de Gorostiza",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/",
+          "nacimiento": "2007",
+          "perfil": {
+            "completo": "Aimar Fernández de Gorostiza Mitxele",
+            "nacimiento": "2007",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "BBK-Euskadi",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Joan Cardona",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/",
+          "nacimiento": "2007",
+          "perfil": {
+            "completo": "Joan Cardona Valdajos",
+            "nacimiento": "2007",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "BBK-Euskadi",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Iker Colmenero",
+          "movimiento": "renueva",
+          "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/",
+          "nacimiento": "2007",
+          "perfil": {
+            "completo": "Iker Colmenero Larrakoetxea",
+            "nacimiento": "2007",
+            "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "BBK-Euskadi",
+              "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            }
+          ]
+        },
+        {
+          "nombre": "Ekai Morras",
+          "movimiento": "ficha",
+          "fuente": "https://elpeloton.net/2026/12/ibai-azanza-y-ekai-morras-talento-y-experiencia-para-el-bbk-euskadi/",
+          "desde": "Equipo Finisher",
+          "nacimiento": "2004",
+          "perfil": {
+            "completo": "Ekai Morras Huerta",
+            "nacimiento": "2004",
+            "fuente": "https://elpeloton.net/2026/12/ibai-azanza-y-ekai-morras-talento-y-experiencia-para-el-bbk-euskadi/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Finisher",
+              "fuente": "https://elpeloton.net/2026/12/ibai-azanza-y-ekai-morras-talento-y-experiencia-para-el-bbk-euskadi/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "4.º en la general del Memorial Manuel Sanroma y 3.º en el Campeonato de Navarra contrarreloj",
+              "fuente": "https://elpeloton.net/2026/12/ibai-azanza-y-ekai-morras-talento-y-experiencia-para-el-bbk-euskadi/"
+            }
+          ]
         }
       ],
       "bajas": [
@@ -2924,7 +3326,14 @@
         {
           "nombre": "José Antonio González",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Orihuela Cycling Team",
+              "fuente": "https://elpeloton.net/2026/01/orihuela-cycling-team-presenta-su-ambicioso-proyecto-2026/"
+            }
+          ]
         },
         {
           "nombre": "Mario de Mingo",
@@ -2956,17 +3365,86 @@
         {
           "nombre": "Luis Bernabeu",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Orihuela Cycling Team",
+              "fuente": "https://elpeloton.net/2026/01/orihuela-cycling-team-presenta-su-ambicioso-proyecto-2026/"
+            },
+            {
+              "temporadas": "2024-2025",
+              "equipo": "Equipo Ciclista Cartagena",
+              "fuente": "https://alicanteconelplatogrande.com/2025/10/10/luis-bernabeu-llega-al-orihuela-cycling-procedente-del-equipo-ciclista-cartagena/"
+            }
+          ],
+          "perfil": {
+            "completo": "Luis Bernabeu Pérez",
+            "nacimiento": "2007-05-12",
+            "fuente": "https://alicanteconelplatogrande.com/2025/10/10/luis-bernabeu-llega-al-orihuela-cycling-procedente-del-equipo-ciclista-cartagena/"
+          }
         },
         {
           "nombre": "Víctor Castellano",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "perfil": {
+            "completo": "Víctor Castellano Arean",
+            "nacimiento": "1999-09-14",
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/ciclista/victor-castellano-arean/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Supermercados Froiz",
+              "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Gomur-Cantabria Infinita / Orihuela Cycling Team",
+              "fuente": "https://elpeloton.net/ciclista/victor-castellano-arean/"
+            },
+            {
+              "temporadas": "2023-2024",
+              "equipo": "Esetec-Salazones Ricardo Fuentes",
+              "fuente": "https://elpeloton.net/ciclista/victor-castellano-arean/"
+            },
+            {
+              "temporadas": "2022",
+              "equipo": "Arabay Cycling Friendly Team Baleares",
+              "fuente": "https://elpeloton.net/ciclista/victor-castellano-arean/"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2025,
+              "texto": "Campeón de España élite de contrarreloj",
+              "fuente": "https://elpeloton.net/ciclista/victor-castellano-arean/"
+            },
+            {
+              "temporada": 2024,
+              "texto": "Ganador de la Clàssica Camp de Morvedre",
+              "fuente": "https://elpeloton.net/ciclista/victor-castellano-arean/"
+            },
+            {
+              "temporada": 2023,
+              "texto": "Tres victorias: Vila de Sarrià, Ronda al Maestrat y Trofeu Sant Bertomeu",
+              "fuente": "https://elpeloton.net/ciclista/victor-castellano-arean/"
+            }
+          ]
         },
         {
           "nombre": "José Ramón Guijarro",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Natural Greatness-Rali-Ale",
+              "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Vicent Izquierdo",
