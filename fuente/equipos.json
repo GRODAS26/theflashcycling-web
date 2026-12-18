@@ -474,6 +474,11 @@
         {
           "nombre": "Jan Hernández",
           "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/"
+        },
+        {
+          "nombre": "Estanislao Calabuig",
+          "fuente": "https://theflashcycling.com/noticias/estanis-calabuig-da-el-salto-a-profesionales-con-el-sabgal-anicolor/",
+          "destino": "Sabgal-Anicolor"
         }
       ],
       "alias": [
@@ -1674,6 +1679,34 @@
               "temporadas": "2024-2025",
               "equipo": "Team MP Group",
               "fuente": "https://www.santsalvadordeguardiola.cat/actualitat/noticies/el-ciclista-guardiolenc-jaume-figuls-completa-una-fantastica-temporada-fitxant-per-lequip-mpgroup-de-tarragona-.html"
+            }
+          ]
+        },
+        {
+          "nombre": "Diego López",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-supermercados-froiz-ficha-a-diego-lopez-y-lois-de-jesus-procedentes/",
+          "desde": "Tavfer-Ovos Matinados-Mortágua"
+        },
+        {
+          "nombre": "Lois De Jesús",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-supermercados-froiz-ficha-a-diego-lopez-y-lois-de-jesus-procedentes/",
+          "desde": "Tavfer-Ovos Matinados-Mortágua",
+          "perfil": {
+            "nacimiento": "2006",
+            "fuente": "https://elpeloton.net/2024/11/lois-de-jesus-del-picusa-academy-al-profesionalismo-con-el-tavfer-portugues"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Tavfer-Ovos Matinados-Mortágua",
+              "fuente": "https://theflashcycling.com/noticias/el-supermercados-froiz-ficha-a-diego-lopez-y-lois-de-jesus-procedentes/"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Picusa Academy",
+              "fuente": "https://elpeloton.net/2024/11/lois-de-jesus-del-picusa-academy-al-profesionalismo-con-el-tavfer-portugues"
             }
           ]
         }
@@ -3230,7 +3263,14 @@
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/mas-rumores-del-mercado-roca-y-figuls-renovarian-olvera-y-pablo-garcia/",
           "desde": "Eiser-Hirumet",
-          "oficial": false
+          "oficial": false,
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Eiser-Hirumet",
+              "fuente": "https://theflashcycling.com/noticias/pablo-garcia-haber-conseguido-varios-top-10-en-mi-primer-ano-es-algo-q/"
+            }
+          ]
         }
       ],
       "bajas": [
