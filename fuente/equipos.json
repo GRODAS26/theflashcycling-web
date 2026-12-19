@@ -1686,7 +1686,25 @@
           "nombre": "Diego López",
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/el-supermercados-froiz-ficha-a-diego-lopez-y-lois-de-jesus-procedentes/",
-          "desde": "Tavfer-Ovos Matinados-Mortágua"
+          "desde": "Tavfer-Ovos Matinados-Mortágua",
+          "perfil": {
+            "completo": "Diego López Cano",
+            "nacimiento": "2007-09-29",
+            "nacionalidad": "España",
+            "fuente": "https://www.wielerflits.nl/profiel/diego-lopez-cano/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Tavfer-Ovos Matinados-Mortágua",
+              "fuente": "https://www.wielerflits.nl/profiel/diego-lopez-cano/"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "CC Padronés-Cortizo",
+              "fuente": "https://www.wielerflits.nl/profiel/diego-lopez-cano/"
+            }
+          ]
         },
         {
           "nombre": "Lois De Jesús",
@@ -2528,6 +2546,20 @@
               "equipo": "High Level-Gsport",
               "fuente": "https://www.zikloland.com/high-level-gsport-apuesta-por-el-triatleta-igor-bellido/"
             }
+          ],
+          "perfil": {
+            "completo": "Igor Bellido Mikhailova",
+            "nacimiento": "2002",
+            "lugar": "Sevilla",
+            "nacionalidad": "España",
+            "fuente": "https://triathlon.org/athletes/profile/123693/igor-bellido-mikhailova"
+          },
+          "destacados": [
+            {
+              "temporada": 2021,
+              "texto": "Campeón del mundo júnior de triatlón en Quarteira",
+              "fuente": "https://triathlon.org/es/news/spains-igor-bellido-finds-golden-touch-to-win-2021-junior-world-title-in-quarteira"
+            }
           ]
         },
         {
@@ -2614,6 +2646,11 @@
             {
               "temporada": 2026,
               "texto": "Ganador del Memorial Manolo Gloria en Benavides de Órbigo y del Gran Premio Ayuntamiento de Villamanín-Cuenca Minera",
+              "fuente": "https://www.diariodeleon.es/deportes/260823/2095067/adrian-prieto-picusa-academy-firma-semana-perfecto-tierra-victoria-benavides-orbigo.html"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador del GP Ayuntamiento de Villamanín-Cuenca Minera y del III Memorial Manolo Gloria de Benavides de Órbigo, y de la general de la Challenge Castilla y León",
               "fuente": "https://www.diariodeleon.es/deportes/260823/2095067/adrian-prieto-picusa-academy-firma-semana-perfecto-tierra-victoria-benavides-orbigo.html"
             }
           ]
