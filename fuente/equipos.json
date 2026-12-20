@@ -916,6 +916,39 @@
               "fuente": "https://elpeloton.net/2026/12/hector-fernandez-rubrica-su-continuidad-en-el-equipo-cortizo/"
             }
           ]
+        },
+        {
+          "nombre": "Luke Valenti",
+          "movimiento": "renueva",
+          "fuente": "https://equipocortizo.com/el-equipo-cortizo-renueva-a-luke-valenti/",
+          "nacimiento": "2004",
+          "perfil": {
+            "lugar": "Orangeville",
+            "nacionalidad": "Canadá",
+            "fuente": "https://equipocortizo.com/el-equipo-cortizo-renueva-a-luke-valenti/"
+          },
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la Vuelta a Castilla y León y de una etapa",
+              "fuente": "https://equipocortizo.com/el-equipo-cortizo-renueva-a-luke-valenti/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador del Circuito del Guadiana (Copa de España)",
+              "fuente": "https://equipocortizo.com/el-equipo-cortizo-renueva-a-luke-valenti/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Ganador de la general del Memorial Sanroma",
+              "fuente": "https://equipocortizo.com/el-equipo-cortizo-renueva-a-luke-valenti/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Subcampeón de Canadá en ruta",
+              "fuente": "https://equipocortizo.com/el-equipo-cortizo-renueva-a-luke-valenti/"
+            }
+          ]
         }
       ],
       "bajas": [
