@@ -866,6 +866,11 @@
               "temporada": 2025,
               "texto": "2.º en la general de la Vuelta a Castilla-La Mancha",
               "fuente": "https://elpeloton.net/ciclista/miguel-dominguez-martin/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "2.º en el Campeonato de España sub-23 en ruta, en Sabiñánigo",
+              "fuente": "https://www.sportlife.es/ciclismoafondo/competicion/noticias-resultados-ciclismo/manuel-sanroma-rompe-sabinanigo-se-viste-campeon-espana-sub-23_328961_102.html"
             }
           ]
         },
@@ -1192,6 +1197,23 @@
               "temporadas": "2025-2026",
               "equipo": "Equipo Finisher",
               "fuente": "https://www.procyclingstats.com/rider/alejandro-abril"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Equipo Finisher",
+              "fuente": "https://elpeloton.net/2023/10/alejandro-abril-y-sergio-romeo-se-incorporan-al-equipo-finisher"
+            },
+            {
+              "temporadas": "2023",
+              "equipo": "Valverde Team-Ricardo Fuentes",
+              "fuente": "https://elpeloton.net/2023/10/alejandro-abril-y-sergio-romeo-se-incorporan-al-equipo-finisher"
+            }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "3.º en el Campeonato de España sub-23 en ruta, en Sabiñánigo",
+              "fuente": "https://www.sportlife.es/ciclismoafondo/competicion/noticias-resultados-ciclismo/manuel-sanroma-rompe-sabinanigo-se-viste-campeon-espana-sub-23_328961_102.html"
             }
           ]
         },
@@ -2410,7 +2432,11 @@
               "texto": "Campeón de España de gravel sub-23 en Alcaraz (7º de la general absoluta)",
               "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
             }
-          ]
+          ],
+          "perfil": {
+            "nacionalidad": "España",
+            "fuente": "https://elpeloton.net/2026/11/el-bicho-plataforma-central-iberum-reune-a-campeones-de-europa-espana-y-autonomicos-para-2027/"
+          }
         },
         {
           "nombre": "José Luis Díaz",
