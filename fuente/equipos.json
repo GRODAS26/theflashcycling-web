@@ -3425,7 +3425,11 @@
               "texto": "Bronce en la contrarreloj élite del Campeonato de la Comunitat Valenciana en Nules",
               "fuente": "https://elpeloton.net/2026/06/el-orihuela-cycling-team-firma-un-gran-campeonato-de-la-comunidad-valenciana-en-nules-con-un-bronce-para-miquel-pons/"
             }
-          ]
+          ],
+          "perfil": {
+            "lugar": "Jávea",
+            "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+          }
         },
         {
           "nombre": "Ibon Díaz",
@@ -3469,7 +3473,11 @@
               "equipo": "Orihuela Cycling Team",
               "fuente": "https://elpeloton.net/2026/01/orihuela-cycling-team-presenta-su-ambicioso-proyecto-2026/"
             }
-          ]
+          ],
+          "perfil": {
+            "lugar": "Molina de Segura",
+            "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+          }
         },
         {
           "nombre": "Mario de Mingo",
@@ -3491,12 +3499,20 @@
               "equipo": "Grupo Fores-Hiper Europa",
               "fuente": "https://www.procyclingstats.com/rider/mario-de-mingo"
             }
-          ]
+          ],
+          "perfil": {
+            "lugar": "Montserrat",
+            "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+          }
         },
         {
           "nombre": "Ricardo Giner",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "perfil": {
+            "lugar": "Santomera",
+            "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+          }
         },
         {
           "nombre": "Luis Bernabeu",
@@ -3580,17 +3596,43 @@
               "equipo": "Natural Greatness-Rali-Ale",
               "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
             }
-          ]
+          ],
+          "perfil": {
+            "lugar": "Torrevieja",
+            "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+          }
         },
         {
           "nombre": "Vicent Izquierdo",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "perfil": {
+            "lugar": "Torrent",
+            "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Vigo-Rías Baixas",
+              "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Pau Salvador",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "perfil": {
+            "lugar": "Benicàssim",
+            "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Ayuso Team (júnior)",
+              "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Marc Moncho",
@@ -3623,12 +3665,27 @@
         {
           "nombre": "Alfonso Mateo",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "perfil": {
+            "lugar": "Bigastro",
+            "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "C.C. Catral Telfy",
+              "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+            }
+          ]
         },
         {
           "nombre": "Thomas Harel",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "perfil": {
+            "nacionalidad": "Mauricio",
+            "fuente": "https://elpeloton.net/2026/11/el-orihuela-cycling-team-se-refuerza-para-2027/"
+          }
         },
         {
           "nombre": "Joel Pastor",
