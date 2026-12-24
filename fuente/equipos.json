@@ -954,6 +954,12 @@
               "fuente": "https://equipocortizo.com/el-equipo-cortizo-renueva-a-luke-valenti/"
             }
           ]
+        },
+        {
+          "nombre": "Álvaro Sansano",
+          "movimiento": "renueva",
+          "fuente": "https://equipocortizo.com/alvaro-sansano-cierra-el-capitulo-de-renovaciones-del-equipo-cortizo/",
+          "nacimiento": "2007"
         }
       ],
       "bajas": [
@@ -3628,7 +3634,19 @@
         {
           "nombre": "Thomas Harel",
           "movimiento": "ficha",
-          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/"
+          "fuente": "https://theflashcycling.com/noticias/el-orihuela-cycling-team-confirma-siete-renovaciones-y-trece-fichajes/",
+          "perfil": {
+            "nacimiento": "2008-12-26",
+            "nacionalidad": "Mauricio",
+            "fuente": "https://fr.allafrica.com/stories/202610310087.html"
+          },
+          "destacados": [
+            {
+              "temporada": 2025,
+              "texto": "4.º en la prueba en línea y en la contrarreloj de los Juegos Africanos de la Juventud (Luanda)",
+              "fuente": "https://fr.allafrica.com/stories/202512150381.html"
+            }
+          ]
         },
         {
           "nombre": "Joel Pastor",
@@ -3811,6 +3829,38 @@
       "bajas": [],
       "alias": [
         "Els Pins"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "equipo-finisher",
+      "nombre": "Equipo Finisher",
+      "region": "Navarra",
+      "descripcion": "Equipo sub-23 de la A. D. Galibier, filial del Equipo Kern Pharma; en 2026 ganó la Vuelta a Madrid con Mario Cordero.",
+      "fuentes": [
+        "https://elpeloton.net/2022/11/finisher-de-kern-pharma-dara-nombre-al-equipo-sub-23-de-la-a-d-galibier",
+        "https://equipofinisher.com/actualidad/"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Finisher"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "equipo-gomur",
+      "nombre": "Equipo Gomur",
+      "region": "",
+      "descripcion": "Equipo élite y sub-23 que colabora con la Fundación Contador en la formación de talento sub-23; en 2026 tuvo al campeón de España sub-23 de contrarreloj, Óscar Vian.",
+      "fuentes": [
+        "https://elpeloton.net/2024/11/la-fundacion-contador-colaborara-con-el-equipo-gomur-para-la-formacion-de-talento-sub-23",
+        "https://theflashcycling.com/noticias/oscar-vian-campeon-de-espana-sub-23-de-contrarreloj-en-sabinanigo/"
+      ],
+      "corredores": [],
+      "bajas": [],
+      "alias": [
+        "Gomur"
       ],
       "copa": false
     }
