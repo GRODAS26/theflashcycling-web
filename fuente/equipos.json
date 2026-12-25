@@ -871,6 +871,11 @@
               "temporada": 2026,
               "texto": "2.º en el Campeonato de España sub-23 en ruta, en Sabiñánigo",
               "fuente": "https://www.sportlife.es/ciclismoafondo/competicion/noticias-resultados-ciclismo/manuel-sanroma-rompe-sabinanigo-se-viste-campeon-espana-sub-23_328961_102.html"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Subcampeón de España sub-23 de carretera en Sabiñánigo",
+              "fuente": "https://www.sportlife.es/ciclismoafondo/competicion/noticias-resultados-ciclismo/manuel-sanroma-rompe-sabinanigo-se-viste-campeon-espana-sub-23_328961_102.html"
             }
           ]
         },
@@ -1213,6 +1218,11 @@
             {
               "temporada": 2026,
               "texto": "3.º en el Campeonato de España sub-23 en ruta, en Sabiñánigo",
+              "fuente": "https://www.sportlife.es/ciclismoafondo/competicion/noticias-resultados-ciclismo/manuel-sanroma-rompe-sabinanigo-se-viste-campeon-espana-sub-23_328961_102.html"
+            },
+            {
+              "temporada": 2026,
+              "texto": "Bronce en el Campeonato de España sub-23 de carretera en Sabiñánigo",
               "fuente": "https://www.sportlife.es/ciclismoafondo/competicion/noticias-resultados-ciclismo/manuel-sanroma-rompe-sabinanigo-se-viste-campeon-espana-sub-23_328961_102.html"
             }
           ]
@@ -3292,6 +3302,11 @@
           "nombre": "Alain Suárez",
           "fuente": "https://theflashcycling.com/noticias/alain-suarez-sube-del-bbk-euskadi-al-euskaltel-euskadi-hasta-2028/",
           "destino": "Euskaltel-Euskadi (profesional)"
+        },
+        {
+          "nombre": "Aimar Galdós",
+          "fuente": "https://www.ciclo21.com/peloton-espanol-2026-2030-noviembre27/",
+          "destino": "MG.KVIS"
         }
       ],
       "alias": [
