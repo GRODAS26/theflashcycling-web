@@ -959,7 +959,19 @@
           "nombre": "Álvaro Sansano",
           "movimiento": "renueva",
           "fuente": "https://equipocortizo.com/alvaro-sansano-cierra-el-capitulo-de-renovaciones-del-equipo-cortizo/",
-          "nacimiento": "2007"
+          "nacimiento": "2007",
+          "perfil": {
+            "completo": "Álvaro Sansano Céspedes",
+            "nacionalidad": "España",
+            "fuente": "https://www.wielerflits.nl/profiel/alvaro-sansano-cespedes/resultaten"
+          },
+          "destacados": [
+            {
+              "temporada": 2025,
+              "texto": "Tercero en la 2.ª etapa y octavo en la general de la Vuelta a Cantabria",
+              "fuente": "https://www.the-sports.org/alvaro-sansano-cycling-spf798811.html"
+            }
+          ]
         }
       ],
       "bajas": [
