@@ -12,11 +12,10 @@ y el DNS de theflashcycling.com ya está en Cloudflare.
 pasa de 5 MB.
 
 ## Paso 1 · Preparar Cloudflare (Gabriel, 10 min, no afecta a la web)
-1. **Cloudflare → Workers & Pages → Create → Pages → Upload assets** (subida directa, sin conectar Git).
-   Nombre del proyecto: `theflashcycling`. Sube cualquier carpeta vacía o un `index.html` de prueba.
+1. El proyecto `theflashcycling` de Cloudflare Pages lo crea solo la primera publicación.
 2. **Account ID:** Workers & Pages → panel derecho → copia el *Account ID*.
-3. **Token:** My Profile → API Tokens → Create Token → plantilla *Edit Cloudflare Workers*, o personalizado
-   con el permiso *Account → Cloudflare Pages → Edit*. Copia el token.
+3. **Token:** My Profile → API Tokens → Create Token → *Create Custom Token*, con el permiso
+   *Account → Cloudflare Pages → Edit*. Copia el token.
 4. **GitHub → Settings → Secrets → Actions:** crea `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`.
 
 ## Paso 2 · Probar (no afecta a la web)

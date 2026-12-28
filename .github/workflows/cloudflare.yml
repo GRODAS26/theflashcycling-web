@@ -47,4 +47,6 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          # La primera vez crea el proyecto; las siguientes ese paso falla sin más y se ignora.
+          preCommands: npx wrangler pages project create theflashcycling --production-branch=main || true
           command: pages deploy _site --project-name=theflashcycling --branch=main --commit-dirty=true
