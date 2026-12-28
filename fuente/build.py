@@ -35,7 +35,7 @@ MENU = [('Inicio', 'index.html'), ('Noticias', 'noticias/index.html'), ('Equipos
         ('Calendario', 'calendario/index.html'), ('FlashBack.DR', 'flashback-dr/index.html')]
 ADSENSE_ID = 'ca-pub-7139753089942921'
 ADSENSE_TAG = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_ID}" crossorigin="anonymous"></script>'
-SIN_ANUNCIOS = ('admin', 'baja', 'cuenta')
+SIN_ANUNCIOS = ('admin', 'baja', 'cuenta', 'anunciate')
 SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'
 # Datos para las páginas legales. Rellenar el correo antes de lanzar.
 LEGAL = {'responsable': 'TheFlashCycling', 'email': os.environ.get('CONTACTO_EMAIL') or 'flashbackdiegorodas@gmail.com'}
