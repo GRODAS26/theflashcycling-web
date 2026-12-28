@@ -47,6 +47,7 @@ Web estática de TheFlashCycling y FlashBack.DR, publicada con GitHub Pages.
 | Secrets → Actions | `GH_PAT` | Token de GitHub de grano fino, solo este repo, permiso *Secrets: Read and write* |
 | Variables → Actions | `SITE_URL` | `https://tudominio.com` |
 | Variables → Actions | `DOMINIO` | `tudominio.com` |
+| Variables → Actions | `PUBLICIDAD_EMAIL` | Correo para marcas en `/anunciate/` (si falta, la página remite al Instagram) |
 | Pages | Source | **GitHub Actions** |
 
 ## Tareas manuales

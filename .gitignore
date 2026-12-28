@@ -2,3 +2,5 @@ __pycache__/
 # Se generan al publicar (fuente/equipos.json)
 equipos/
 corredores/
+# Se genera al publicar (fuente/build.py)
+anunciate/

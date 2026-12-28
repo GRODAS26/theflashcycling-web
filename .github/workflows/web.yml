@@ -28,6 +28,7 @@ jobs:
         env:
           SITE_URL: ${{ vars.SITE_URL }}
           CONTACTO_EMAIL: ${{ vars.CONTACTO_EMAIL }}
+          PUBLICIDAD_EMAIL: ${{ vars.PUBLICIDAD_EMAIL }}
           CHECK_IMAGES: "1"
         run: python fuente/build.py .
       - name: Conectar la comunidad (Supabase)

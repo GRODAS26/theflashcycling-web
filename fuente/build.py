@@ -39,6 +39,8 @@ SIN_ANUNCIOS = ('admin', 'baja', 'cuenta')
 SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'
 # Datos para las páginas legales. Rellenar el correo antes de lanzar.
 LEGAL = {'responsable': 'TheFlashCycling', 'email': os.environ.get('CONTACTO_EMAIL') or 'flashbackdiegorodas@gmail.com'}
+# Correo para marcas en /anunciate/. Vacío: se pide escribir por Instagram.
+PUBLICIDAD_EMAIL = os.environ.get('PUBLICIDAD_EMAIL', '')
 
 
 def nav(up, actual):
@@ -78,7 +80,7 @@ def head(title, desc, up, og_img=None, og_type='website', canonical_path=None, a
 
 def foot(up):
     return f'''  <footer class="footer"><div class="wrap footer-line"><div><a class="brand" href="{up}index.html" aria-label="TheFlashCycling, inicio"><span class="brand-art" aria-hidden="true"><img src="{up}media/flashcycling-marca.png" alt="" width="1080" height="1350"></span></a><p>Medio y comunidad del ciclismo amateur.</p></div>
-    <div class="footer-links"><a href="https://www.instagram.com/theflashcycling/">Instagram</a><a href="{up}normas/index.html">Normas</a><a href="{up}privacidad/index.html">Privacidad</a><a href="{up}creditos/index.html">Créditos</a></div></div></footer></body></html>
+    <div class="footer-links"><a href="https://www.instagram.com/theflashcycling/">Instagram</a><a href="{up}normas/index.html">Normas</a><a href="{up}privacidad/index.html">Privacidad</a><a href="{up}creditos/index.html">Créditos</a><a href="{up}anunciate/index.html">Anúnciate</a></div></div></footer></body></html>
 '''
 
 
@@ -247,6 +249,47 @@ def paginas_comunidad():
         open(os.path.join(ROOT, carpeta, 'index.html'), 'w', encoding='utf-8').write(html)
 
 
+ANUNCIATE = """<article class="article legal"><h1>Anúnciate en TheFlashCycling</h1>
+<div class="prose">
+<p>TheFlashCycling es un medio y una comunidad del ciclismo amateur, élite y sub-23 en España. Contamos lo que pasa en las carreras, los fichajes y las plantillas de los equipos, y cada día lo publicamos en la web, en Instagram y en un resumen por correo.</p>
+<h2>A quién llegas</h2>
+<ul><li>Corredores élite, sub-23 y juveniles, y sus familias.</li>
+<li>Directores, auxiliares y entrenadores de los equipos.</li>
+<li>Organizadores de carreras y aficionados que siguen el calendario nacional.</li></ul>
+<p>Hoy la web reúne {noticias} noticias, las plantillas de {equipos} equipos élite y sub-23 y un foro para buscar equipo, corredores, entrenadores o patrocinio. Si te interesan las cifras de audiencia, te las enviamos con el dossier.</p>
+<h2>Qué ofrecemos</h2>
+<ul><li><strong>Patrocinio de sección:</strong> tu marca junto al calendario, las plantillas de los equipos o el resumen diario.</li>
+<li><strong>Contenido patrocinado:</strong> un artículo o una serie sobre tu producto, tu carrera o tu servicio.</li>
+<li><strong>Publicaciones en Instagram:</strong> post o historias en @theflashcycling.</li>
+<li><strong>Carreras y equipos:</strong> cobertura de una prueba, promoción de inscripciones o ficha destacada del equipo.</li></ul>
+<p>Preparamos cada propuesta a medida, según lo que quieras conseguir y tu presupuesto.</p>
+<h2>Cómo lo hacemos</h2>
+<ul><li>Todo el contenido pagado se señala como «Publicidad» o «Patrocinado por…».</li>
+<li>El patrocinio no cambia lo que contamos de los resultados, los equipos ni los corredores.</li>
+<li>Solo trabajamos con marcas y servicios relacionados con el deporte y el ciclismo.</li></ul>
+<h2>Contacto</h2>
+<p>Escríbenos {contacto} contándonos quién eres y qué quieres anunciar, y te enviamos el dossier con formatos y tarifas.</p>
+</div></article>"""
+
+
+def contacto_publicidad():
+    if PUBLICIDAD_EMAIL:
+        return f'a <a href="mailto:{e(PUBLICIDAD_EMAIL)}?subject=Publicidad%20en%20TheFlashCycling">{e(PUBLICIDAD_EMAIL)}</a>'
+    return 'por mensaje directo a <a href="https://www.instagram.com/theflashcycling/">@theflashcycling</a> en Instagram'
+
+
+def pagina_anunciate(items):
+    """Página para marcas, equipos y organizadores que quieren anunciarse."""
+    n_equipos = len(equipos.cargar(ROOT)['equipos'])
+    cuerpo = ANUNCIATE.format(noticias=len(items), equipos=n_equipos, contacto=contacto_publicidad())
+    up = '../'
+    html = (head('Anúnciate', 'Publicidad y patrocinio en TheFlashCycling: web, Instagram y resumen diario del ciclismo amateur, élite y sub-23.',
+                 up, None, 'website', 'anunciate/', '')
+            + f'  <main class="wrap main" id="contenido">{cuerpo}</main>\n' + foot(up))
+    os.makedirs(os.path.join(ROOT, 'anunciate'), exist_ok=True)
+    open(os.path.join(ROOT, 'anunciate', 'index.html'), 'w', encoding='utf-8').write(html)
+
+
 def update_nav():
     """Mismo menú en las páginas que no genera este script."""
     for ruta, up, actual in (('index.html', '', 'Inicio'), ('calendario/index.html', '../', 'Calendario'), ('creditos/index.html', '../', '')):
@@ -254,7 +297,8 @@ def update_nav():
         s = open(p, encoding='utf-8').read()
         s = re.sub(r'<nav class="wrap nav" aria-label="Principal">.*?</nav>', lambda m: nav(up, actual), s, count=1, flags=re.S)
         pie = (f'<div class="footer-links"><a href="https://www.instagram.com/theflashcycling/">Instagram</a><a href="{up}normas/index.html">Normas</a>'
-               f'<a href="{up}privacidad/index.html">Privacidad</a><a href="{up}creditos/index.html">Créditos</a></div>')
+               f'<a href="{up}privacidad/index.html">Privacidad</a><a href="{up}creditos/index.html">Créditos</a>'
+               f'<a href="{up}anunciate/index.html">Anúnciate</a></div>')
         s = re.sub(r'<div class="footer-links">.*?</div>', lambda m: pie, s, count=1, flags=re.S)
         open(p, 'w', encoding='utf-8').write(s)
 
@@ -263,7 +307,7 @@ def sitemap(items, extra=()):
     if not SITE_URL:
         return
     today = date.today().isoformat()
-    urls = [('', today), ('noticias/', items[0]['date'] if items else today), ('calendario/', today), ('flashback-dr/', today), ('creditos/', today), ('foro/', today), ('normas/', today), ('privacidad/', today)]
+    urls = [('', today), ('noticias/', items[0]['date'] if items else today), ('calendario/', today), ('flashback-dr/', today), ('creditos/', today), ('foro/', today), ('normas/', today), ('privacidad/', today), ('anunciate/', today)]
     urls += [(f'noticias/{a["slug"]}/', a['date']) for a in items]
     urls += [(u, today) for u in extra]
     xml = ''.join(f'<url><loc>{e(SITE_URL + "/" + u)}</loc><lastmod>{d}</lastmod></url>' for u, d in urls)
@@ -508,6 +552,7 @@ def main():
     update_hero(items)
     update_nav()
     paginas_comunidad()
+    pagina_anunciate(items)
     rutas_equipos = paginas_equipos(items)
     adsense()
     seguridad()
