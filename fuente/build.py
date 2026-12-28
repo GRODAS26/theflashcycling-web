@@ -258,7 +258,7 @@ ANUNCIATE = """<article class="article legal"><h1>Anúnciate en TheFlashCycling<
 <ul><li>Corredores élite, sub-23 y juveniles, y sus familias.</li>
 <li>Directores, auxiliares y entrenadores de los equipos.</li>
 <li>Organizadores de carreras y aficionados que siguen el calendario nacional.</li></ul>
-<p>Hoy la web reúne {noticias} noticias, las plantillas de {equipos} equipos élite y sub-23 y un foro para buscar equipo, corredores, entrenadores o patrocinio. Si te interesan las cifras de audiencia, te las enviamos con el dossier.</p>
+<p>Hoy la web reúne {noticias} noticias, las plantillas de {equipos} equipos élite y sub-23 y un foro para buscar equipo, corredores, entrenadores o patrocinio.</p>
 <h2>Qué ofrecemos</h2>
 <ul><li><strong>Patrocinio de sección:</strong> tu marca junto al calendario, las plantillas de los equipos o el resumen diario.</li>
 <li><strong>Contenido patrocinado:</strong> un artículo o una serie sobre tu producto, tu carrera o tu servicio.</li>
