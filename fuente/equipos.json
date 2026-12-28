@@ -3434,7 +3434,14 @@
         {
           "nombre": "Aitor Ondarra",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "3.º en el Campeonato de Navarra de contrarreloj élite",
+              "fuente": "https://theflashcycling.com/noticias/aimar-lacasta-e-ismael-goni-campeones-de-navarra-de-contrarreloj/"
+            }
+          ]
         },
         {
           "nombre": "Ángel Laruelo",
@@ -3449,7 +3456,14 @@
         {
           "nombre": "Eduardo de la Hoz",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "Ganador del GP Fernando Expósito - Circuito Montañés",
+              "fuente": "https://theflashcycling.com/noticias/eduardo-de-la-hoz-gana-el-gp-fernando-exposito-reducido-a-una-sola-jor/"
+            }
+          ]
         },
         {
           "nombre": "Mauro Ibáñez",
