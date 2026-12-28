@@ -31,6 +31,7 @@ Web estática de TheFlashCycling y FlashBack.DR, publicada con GitHub Pages.
 
 - `fuente/equipos.json`: los 20 equipos con derecho a la Copa de España, en orden de ranking, con plantilla,
   salidas, resultados y destacados por corredor. Cada línea lleva la URL de su fuente.
+- Fichas de corredor sin resultados, palmarés ni trayectoria (2+ equipos): `noindex`, fuera del sitemap y sin anuncios hasta que tengan datos.
 - `fuente/equipos.py`: valida los datos y los modifica desde la línea de órdenes (`estado`, `corredor`, `baja`,
   `resultado`, `destacado`). Tests en `tests/test_equipos.py`.
 - `build.py` genera `/equipos/`, una página por equipo y otra por corredor (`/corredores/`), con sus noticias
