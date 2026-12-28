@@ -35,7 +35,9 @@ MENU = [('Inicio', 'index.html'), ('Noticias', 'noticias/index.html'), ('Equipos
         ('Calendario', 'calendario/index.html'), ('FlashBack.DR', 'flashback-dr/index.html')]
 ADSENSE_ID = 'ca-pub-7139753089942921'
 ADSENSE_TAG = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_ID}" crossorigin="anonymous"></script>'
-SIN_ANUNCIOS = ('admin', 'baja', 'cuenta', 'anunciate')
+# Sin anuncios: páginas de servicio, legales o sin contenido editorial propio (política de AdSense).
+SIN_ANUNCIOS = ('admin', 'baja', 'cuenta', 'foro', 'normas', 'privacidad', 'creditos', 'quienes-somos', 'anunciate')
+NOINDEX = '<meta name="robots" content="noindex">'
 SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'
 # Datos para las páginas legales. Rellenar el correo antes de lanzar.
 LEGAL = {'responsable': 'TheFlashCycling', 'email': os.environ.get('CONTACTO_EMAIL') or 'flashbackdiegorodas@gmail.com'}
@@ -80,7 +82,7 @@ def head(title, desc, up, og_img=None, og_type='website', canonical_path=None, a
 
 def foot(up):
     return f'''  <footer class="footer"><div class="wrap footer-line"><div><a class="brand" href="{up}index.html" aria-label="TheFlashCycling, inicio"><span class="brand-art" aria-hidden="true"><img src="{up}media/flashcycling-marca.png" alt="" width="1080" height="1350"></span></a><p>Medio y comunidad del ciclismo amateur.</p></div>
-    <div class="footer-links"><a href="https://www.instagram.com/theflashcycling/">Instagram</a><a href="{up}normas/index.html">Normas</a><a href="{up}privacidad/index.html">Privacidad</a><a href="{up}creditos/index.html">Créditos</a><a href="{up}anunciate/index.html">Anúnciate</a></div></div></footer></body></html>
+    <div class="footer-links"><a href="https://www.instagram.com/theflashcycling/">Instagram</a><a href="{up}normas/index.html">Normas</a><a href="{up}privacidad/index.html">Privacidad</a><a href="{up}creditos/index.html">Créditos</a><a href="{up}quienes-somos/index.html">Quiénes somos</a><a href="{up}anunciate/index.html">Anúnciate</a></div></div></footer></body></html>
 '''
 
 
@@ -244,7 +246,7 @@ def paginas_comunidad():
         html = (head(titulo, desc, up, None, 'website', f'{carpeta}/', actual)
                 + f'  <main class="wrap main" id="contenido">{cuerpo}</main>{scripts_comunidad(up)}\n' + foot(up))
         if carpeta in ('baja', 'admin'):
-            html = html.replace('<meta name="viewport"', '<meta name="robots" content="noindex"><meta name="viewport"', 1)
+            html = html.replace('<meta name="viewport"', NOINDEX + '<meta name="viewport"', 1)
         os.makedirs(os.path.join(ROOT, carpeta), exist_ok=True)
         open(os.path.join(ROOT, carpeta, 'index.html'), 'w', encoding='utf-8').write(html)
 
@@ -298,6 +300,7 @@ def update_nav():
         s = re.sub(r'<nav class="wrap nav" aria-label="Principal">.*?</nav>', lambda m: nav(up, actual), s, count=1, flags=re.S)
         pie = (f'<div class="footer-links"><a href="https://www.instagram.com/theflashcycling/">Instagram</a><a href="{up}normas/index.html">Normas</a>'
                f'<a href="{up}privacidad/index.html">Privacidad</a><a href="{up}creditos/index.html">Créditos</a>'
+               f'<a href="{up}quienes-somos/index.html">Quiénes somos</a>'
                f'<a href="{up}anunciate/index.html">Anúnciate</a></div>')
         s = re.sub(r'<div class="footer-links">.*?</div>', lambda m: pie, s, count=1, flags=re.S)
         open(p, 'w', encoding='utf-8').write(s)
@@ -307,7 +310,7 @@ def sitemap(items, extra=()):
     if not SITE_URL:
         return
     today = date.today().isoformat()
-    urls = [('', today), ('noticias/', items[0]['date'] if items else today), ('calendario/', today), ('flashback-dr/', today), ('creditos/', today), ('foro/', today), ('normas/', today), ('privacidad/', today), ('anunciate/', today)]
+    urls = [('', today), ('noticias/', items[0]['date'] if items else today), ('calendario/', today), ('flashback-dr/', today), ('creditos/', today), ('foro/', today), ('normas/', today), ('privacidad/', today), ('quienes-somos/', today), ('anunciate/', today)]
     urls += [(f'noticias/{a["slug"]}/', a['date']) for a in items]
     urls += [(u, today) for u in extra]
     xml = ''.join(f'<url><loc>{e(SITE_URL + "/" + u)}</loc><lastmod>{d}</lastmod></url>' for u, d in urls)
@@ -371,7 +374,7 @@ def adsense():
                 continue
             path = os.path.join(dirpath, f)
             html = open(path, encoding='utf-8').read()
-            if 'adsbygoogle.js' in html or '</head>' not in html:
+            if 'adsbygoogle.js' in html or '</head>' not in html or NOINDEX in html:
                 continue
             open(path, 'w', encoding='utf-8').write(html.replace('</head>', ADSENSE_TAG + '</head>', 1))
     open(os.path.join(ROOT, 'ads.txt'), 'w', encoding='utf-8').write(
@@ -417,11 +420,49 @@ def _fuentes(urls):
     return f'<section class="article-sources eq-fuentes" aria-label="Fuentes"><h2>Fuentes</h2><ul>{lis}</ul></section>'
 
 
-def _pagina(ruta, titulo, desc, cuerpo, up):
+def _pagina(ruta, titulo, desc, cuerpo, up, indexar=True):
     html = head(titulo, desc, up, None, 'website', ruta, 'Equipos') + f'  <main class="wrap main" id="contenido">{cuerpo}</main>\n' + foot(up)
+    if not indexar:
+        html = html.replace('<meta name="viewport"', NOINDEX + '<meta name="viewport"', 1)
     d = os.path.join(ROOT, *ruta.strip('/').split('/'))
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(html)
+
+
+def ficha_completa(c):
+    """True si la ficha del corredor aporta datos propios (resultados, palmarés o trayectoria), no solo nombre y equipo."""
+    return bool(c.get('resultados') or c.get('destacados') or len(c.get('trayectoria', [])) >= 2)
+
+
+QUIENES = """<article class="article legal"><h1>Quiénes somos</h1>
+<div class="prose">
+<p>TheFlashCycling es un medio y una comunidad del ciclismo amateur en España, con especial atención a las categorías élite y sub-23. Nació en Instagram como <a href="https://www.instagram.com/theflashcycling/">@theflashcycling</a> y en diciembre de 2026 estrenó esta web.</p>
+<p>Detrás de TheFlashCycling estamos Diego y Gabriel, los mismos que impulsamos <a href="../flashback-dr/index.html">FlashBack.DR</a>, nuestro proyecto de comunicación y marketing digital para deportistas, equipos y marcas.</p>
+<h2>Qué encontrarás</h2>
+<ul><li><strong>Noticias:</strong> fichajes, renovaciones, resultados, entrevistas y movimientos del pelotón amateur. Hoy hay {noticias} publicadas.</li>
+<li><strong>Equipos:</strong> las plantillas de {equipos} equipos élite y sub-23, con renovaciones, fichajes, salidas, victorias y podios de cada corredor.</li>
+<li><strong>Calendario:</strong> las fechas de las principales carreras élite y sub-23, femeninas y otras citas destacadas.</li>
+<li><strong>Foro:</strong> un espacio gratuito para debatir y publicar anuncios para quien busca equipo, corredores, auxiliares o patrocinio.</li></ul>
+<h2>Cómo trabajamos</h2>
+<ul><li>Cada dato que publicamos de un corredor o de un equipo (fichajes, bajas, resultados, trayectoria) lleva la fuente que lo confirma: el comunicado del equipo, la federación o un medio especializado. Si no hay fuente, no lo publicamos.</li>
+<li>Los rumores se señalan como «no oficial» y citamos dónde se publicaron.</li>
+<li>Las opiniones y análisis se presentan como opinión de TheFlashCycling, separados de la información.</li>
+<li>El contenido patrocinado se señala siempre como publicidad.</li>
+<li>Si ves un error, escríbenos y lo corregimos.</li></ul>
+<h2>Contacto</h2>
+<p>Para noticias, correcciones, notas de prensa de equipos y carreras o cualquier consulta, escríbenos a {contacto} o por mensaje directo en <a href="https://www.instagram.com/theflashcycling/">Instagram</a>.</p>
+</div></article>"""
+
+
+def pagina_quienes(items):
+    """Página «Quiénes somos» con la línea editorial y el contacto."""
+    cuerpo = QUIENES.format(noticias=len(items), equipos=len(equipos.cargar(ROOT)['equipos']), contacto=contacto_legal())
+    up = '../'
+    html = (head('Quiénes somos', 'Qué es TheFlashCycling, cómo trabajamos las noticias del ciclismo amateur, élite y sub-23 y cómo contactar con nosotros.',
+                 up, None, 'website', 'quienes-somos/', '')
+            + f'  <main class="wrap main" id="contenido">{cuerpo}</main>\n' + foot(up))
+    os.makedirs(os.path.join(ROOT, 'quienes-somos'), exist_ok=True)
+    open(os.path.join(ROOT, 'quienes-somos', 'index.html'), 'w', encoding='utf-8').write(html)
 
 
 def paginas_equipos(items):
@@ -524,8 +565,11 @@ def paginas_equipos(items):
                       f'<header class="page-head eq-head"><div><p class="tag">Corredor · {temp}</p><h1>{e(c["nombre"])}</h1>{sub_c}</div>'
                       f'<dl class="eq-cifras"><div><dt>Victorias {temp}</dt><dd>{v}</dd></div><div><dt>Podios {temp}</dt><dd>{p}</dd></div></dl></header>'
                       f'<div class="eq-perfil">{foto}<dl class="eq-ficha">{dl}</dl></div>{res_c}{dest}{tray}{rel_c}{_fuentes(urls_c)}')
-            _pagina(f'corredores/{c["slug"]}/', f'{c["nombre"]} ({eq["nombre"]})', f'{c["nombre"]}, corredor del {eq["nombre"]} en {temp}: ficha, victorias, podios y noticias.', cuerpo, up)
-            rutas.append(f'corredores/{c["slug"]}/')
+            # Una ficha sin resultados, palmarés ni trayectoria es contenido escaso: no se indexa ni lleva anuncios.
+            completa = ficha_completa(c)
+            _pagina(f'corredores/{c["slug"]}/', f'{c["nombre"]} ({eq["nombre"]})', f'{c["nombre"]}, corredor del {eq["nombre"]} en {temp}: ficha, victorias, podios y noticias.', cuerpo, up, completa)
+            if completa:
+                rutas.append(f'corredores/{c["slug"]}/')
     r = datos['ranking']
     cuerpo = (f'<header class="page-head"><div><h1>Equipos</h1><p>Los equipos élite y sub-23 de España en {temp}: plantillas, fichajes y resultados de cada corredor, '
               f'en el orden del ranking de la Copa de España.</p></div></header>'
@@ -552,6 +596,7 @@ def main():
     update_hero(items)
     update_nav()
     paginas_comunidad()
+    pagina_quienes(items)
     pagina_anunciate(items)
     rutas_equipos = paginas_equipos(items)
     adsense()
