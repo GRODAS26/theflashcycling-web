@@ -3339,6 +3339,21 @@
           "nombre": "Pablo García",
           "fuente": "https://theflashcycling.com/noticias/pablo-garcia-haber-conseguido-varios-top-10-en-mi-primer-ano-es-algo-q/",
           "destino": "Surne Bilbao"
+        },
+        {
+          "nombre": "Unai Morán",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "destino": "Surne Bilbao"
+        },
+        {
+          "nombre": "Haritza Allende",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "destino": "Surne Bilbao"
+        },
+        {
+          "nombre": "Urko Vidal",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "destino": "Surne Bilbao"
         }
       ],
       "alias": [
@@ -3388,6 +3403,184 @@
               "temporadas": "2026",
               "equipo": "Eiser-Hirumet",
               "fuente": "https://theflashcycling.com/noticias/pablo-garcia-haber-conseguido-varios-top-10-en-mi-primer-ano-es-algo-q/"
+            }
+          ]
+        },
+        {
+          "nombre": "Ugaitz Arrieta",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+        },
+        {
+          "nombre": "Erlantz Alday",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+        },
+        {
+          "nombre": "Benjamin Hivart",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+        },
+        {
+          "nombre": "Max Bufton",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+        },
+        {
+          "nombre": "Adrián Egurza",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+        },
+        {
+          "nombre": "Aitor Ondarra",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+        },
+        {
+          "nombre": "Ángel Laruelo",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+        },
+        {
+          "nombre": "Aketx Martín",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+        },
+        {
+          "nombre": "Eduardo de la Hoz",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+        },
+        {
+          "nombre": "Mauro Ibáñez",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Júnior"
+        },
+        {
+          "nombre": "Martín Fernández",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Júnior"
+        },
+        {
+          "nombre": "Lier Maguregi",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Júnior"
+        },
+        {
+          "nombre": "Hugo Muñoz",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Júnior"
+        },
+        {
+          "nombre": "Hodei Serrano",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Júnior"
+        },
+        {
+          "nombre": "Daniel Sánchez",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Júnior"
+        },
+        {
+          "nombre": "Aner Irizar",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Júnior"
+        },
+        {
+          "nombre": "Álvaro Cabo",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Equipo Gomur",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Gomur",
+              "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+            }
+          ]
+        },
+        {
+          "nombre": "Sam Koop",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Eulen",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Eulen",
+              "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+            }
+          ]
+        },
+        {
+          "nombre": "Mateo Vierge",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Eulen",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Eulen",
+              "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+            }
+          ]
+        },
+        {
+          "nombre": "Mikel Sanz",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Equipo Finisher",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Equipo Finisher",
+              "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+            }
+          ]
+        },
+        {
+          "nombre": "Unai Morán",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Eiser-Hirumet",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Eiser-Hirumet",
+              "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+            }
+          ]
+        },
+        {
+          "nombre": "Haritza Allende",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Eiser-Hirumet",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Eiser-Hirumet",
+              "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+            }
+          ]
+        },
+        {
+          "nombre": "Urko Vidal",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "desde": "Eiser-Hirumet",
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Eiser-Hirumet",
+              "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
             }
           ]
         }
@@ -3912,7 +4105,13 @@
         "https://equipofinisher.com/actualidad/"
       ],
       "corredores": [],
-      "bajas": [],
+      "bajas": [
+        {
+          "nombre": "Mikel Sanz",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "destino": "Surne Bilbao"
+        }
+      ],
       "alias": [
         "Finisher"
       ],
@@ -3928,7 +4127,13 @@
         "https://theflashcycling.com/noticias/oscar-vian-campeon-de-espana-sub-23-de-contrarreloj-en-sabinanigo/"
       ],
       "corredores": [],
-      "bajas": [],
+      "bajas": [
+        {
+          "nombre": "Álvaro Cabo",
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "destino": "Surne Bilbao"
+        }
+      ],
       "alias": [
         "Gomur"
       ],
