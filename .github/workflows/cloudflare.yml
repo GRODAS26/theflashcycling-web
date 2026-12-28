@@ -1,0 +1,52 @@
+name: Publicar en Cloudflare Pages
+
+# Alojamiento nuevo (permite uso comercial). Mientras dure la prueba solo se
+# lanza a mano (Actions → «Publicar en Cloudflare Pages» → Run workflow) y no
+# toca la web de GitHub Pages. Pasos del cambio: MUDANZA.md.
+# Cuando el dominio apunte a Cloudflare Pages, se activa `push` a main aquí
+# y se borra web.yml.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests del módulo de noticias
+        run: python -m unittest discover -s tests
+      - name: Generar noticias, sitemap y robots
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          CONTACTO_EMAIL: ${{ vars.CONTACTO_EMAIL }}
+          PUBLICIDAD_EMAIL: ${{ vars.PUBLICIDAD_EMAIL }}
+          CHECK_IMAGES: "1"
+        run: python fuente/build.py .
+      - name: Conectar la comunidad (Supabase)
+        if: ${{ vars.SUPABASE_URL != '' }}
+        run: |
+          printf "window.TFC_CONFIG = { supabaseUrl: '%s', supabaseKey: '%s' };\n" "${{ vars.SUPABASE_URL }}" "${{ vars.SUPABASE_ANON_KEY }}" > js/config.js
+      - name: Preparar carpeta pública
+        run: |
+          mkdir -p _site
+          tar --exclude=./.git --exclude=./.github --exclude=./_site --exclude=./scripts \
+              --exclude=./fuente --exclude=./tests --exclude=./supabase --exclude='*.md' -cf - . | tar -xf - -C _site
+      - name: Subir a Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          # La primera vez crea el proyecto; las siguientes ese paso falla sin más y se ignora.
+          preCommands: npx wrangler pages project create theflashcycling --production-branch=main || true
+          command: pages deploy _site --project-name=theflashcycling --branch=main --commit-dirty=true
