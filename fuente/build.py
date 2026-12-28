@@ -393,6 +393,7 @@ def ficha_completa(c):
 QUIENES = """<article class="article legal"><h1>Quiénes somos</h1>
 <div class="prose">
 <p>TheFlashCycling es un medio y una comunidad del ciclismo amateur en España, con especial atención a las categorías élite y sub-23. Nació en Instagram como <a href="https://www.instagram.com/theflashcycling/">@theflashcycling</a> y en diciembre de 2026 estrenó esta web.</p>
+<p>Detrás de TheFlashCycling estamos Diego y Gabriel, los mismos que impulsamos <a href="../flashback-dr/index.html">FlashBack.DR</a>, nuestro proyecto de comunicación y marketing digital para deportistas, equipos y marcas.</p>
 <h2>Qué encontrarás</h2>
 <ul><li><strong>Noticias:</strong> fichajes, renovaciones, resultados, entrevistas y movimientos del pelotón amateur. Hoy hay {noticias} publicadas.</li>
 <li><strong>Equipos:</strong> las plantillas de {equipos} equipos élite y sub-23, con renovaciones, fichajes, salidas, victorias y podios de cada corredor.</li>
