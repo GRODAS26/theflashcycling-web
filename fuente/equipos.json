@@ -2602,6 +2602,13 @@
               "equipo": "Technosylva Rower Bembibre",
               "fuente": "https://elpeloton.net/2026/03/technosylva-rower-bembibre-sigue-creciendo-con-un-potente-bloque-para-2026/"
             }
+          ],
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "3.º en la general de la Challenge Alicante Interior",
+              "fuente": "https://theflashcycling.com/noticias/diego-gutierrez-gana-en-muro-d-alcoi-y-se-lleva-la-challenge-alicante/"
+            }
           ]
         },
         {
@@ -2646,7 +2653,14 @@
           "perfil": {
             "completo": "Xavi Mestre Ginestar",
             "fuente": "https://elpeloton.net/2026/12/once-prometedores-ciclistas-recalan-en-la-plantilla-elite-y-sub-23-del-high-level-gsport-2027/"
-          }
+          },
+          "destacados": [
+            {
+              "temporada": 2026,
+              "texto": "2.º en la 3.ª etapa de la Challenge Alicante Interior (Muro d'Alcoi)",
+              "fuente": "https://theflashcycling.com/noticias/diego-gutierrez-gana-en-muro-d-alcoi-y-se-lleva-la-challenge-alicante/"
+            }
+          ]
         },
         {
           "nombre": "Emilio Llopis",
@@ -3178,6 +3192,11 @@
               "temporada": 2026,
               "texto": "Ganador de la Clásica Valladolid (Copa de España) y stagiaire del Euskaltel-Euskadi",
               "fuente": "https://elpeloton.net/2026/11/el-bbk-euskadi-renueva-a-siete-ciclistas-para-2027/"
+            },
+            {
+              "temporada": 2026,
+              "texto": "3.º en la 2.ª etapa de la Ronde de l'Isard (2.2U)",
+              "fuente": "https://theflashcycling.com/noticias/kepa-ormazabal-tercero-en-la-segunda-etapa-de-la-ronde-de-l-isard/"
             }
           ]
         },
