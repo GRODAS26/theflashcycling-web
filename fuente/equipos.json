@@ -313,24 +313,6 @@
           ]
         },
         {
-          "nombre": "Samuel Rodríguez",
-          "movimiento": "ficha",
-          "desde": "Júnior",
-          "fuente": "https://theflashcycling.com/noticias/caja-rural-alea-plantilla-2027/",
-          "perfil": {
-            "completo": "Samuel Rodríguez Isla",
-            "nacionalidad": "España",
-            "fuente": "https://elpeloton.net/2026/07/cinco-juveniles-competiran-como-stagiaires-de-filial-caja-rural-alea/"
-          },
-          "destacados": [
-            {
-              "temporada": 2025,
-              "texto": "Ganador de la 3.ª etapa de la Vuelta Besaya júnior",
-              "fuente": "https://ciclo21.com/3a-vuelta-besaya-junior-2025-rodriguez-matyasik"
-            }
-          ]
-        },
-        {
           "nombre": "Martín Gutiérrez",
           "movimiento": "ficha",
           "desde": "Júnior",
@@ -479,6 +461,11 @@
           "nombre": "Estanislao Calabuig",
           "fuente": "https://theflashcycling.com/noticias/estanis-calabuig-da-el-salto-a-profesionales-con-el-sabgal-anicolor/",
           "destino": "Sabgal-Anicolor"
+        },
+        {
+          "nombre": "Samuel Rodríguez",
+          "destino": "Multihogar Cantabria",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/"
         }
       ],
       "alias": [
@@ -2744,7 +2731,12 @@
               "texto": "Ganador del GP Ayuntamiento de Villamanín-Cuenca Minera y del III Memorial Manolo Gloria de Benavides de Órbigo, y de la general de la Challenge Castilla y León",
               "fuente": "https://www.diariodeleon.es/deportes/260823/2095067/adrian-prieto-picusa-academy-firma-semana-perfecto-tierra-victoria-benavides-orbigo.html"
             }
-          ]
+          ],
+          "perfil": {
+            "completo": "Adrián Prieto de la Torre",
+            "nacimiento": "2008-05-26",
+            "fuente": "https://www.procyclingstats.com/rider/adrian-prieto"
+          }
         },
         {
           "nombre": "Luis Cayuela",
@@ -3433,7 +3425,24 @@
         {
           "nombre": "Erlantz Alday",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "perfil": {
+            "completo": "Erlantz Alday Martínez",
+            "nacimiento": "2006-09-27",
+            "fuente": "https://procyclingstats.com/rider/erlantz-alday"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Surne Bilbao",
+              "fuente": "https://procyclingstats.com/rider/erlantz-alday"
+            },
+            {
+              "temporadas": "2024",
+              "equipo": "Alimco - Campagnolo",
+              "fuente": "https://procyclingstats.com/rider/erlantz-alday"
+            }
+          ]
         },
         {
           "nombre": "Benjamin Hivart",
@@ -3448,7 +3457,24 @@
         {
           "nombre": "Adrián Egurza",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "perfil": {
+            "completo": "Adrián Egurza Martínez de Morentin",
+            "nacimiento": "2005-09-27",
+            "fuente": "https://www.procyclingstats.com/rider/adrian-egurza"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Surne Bilbao",
+              "fuente": "https://www.procyclingstats.com/rider/adrian-egurza"
+            },
+            {
+              "temporadas": "2024-2025",
+              "equipo": "Hostal Latorre - Ederlán",
+              "fuente": "https://www.procyclingstats.com/rider/adrian-egurza"
+            }
+          ]
         },
         {
           "nombre": "Aitor Ondarra",
@@ -3470,7 +3496,24 @@
         {
           "nombre": "Aketx Martín",
           "movimiento": "renueva",
-          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/"
+          "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
+          "perfil": {
+            "completo": "Aketx Martín Calleja",
+            "nacimiento": "2006-05-11",
+            "fuente": "https://www.procyclingstats.com/rider/aketx-martin"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2026",
+              "equipo": "Surne Bilbao",
+              "fuente": "https://www.procyclingstats.com/rider/aketx-martin"
+            },
+            {
+              "temporadas": "2025",
+              "equipo": "Occident Miribilla",
+              "fuente": "https://www.procyclingstats.com/rider/aketx-martin"
+            }
+          ]
         },
         {
           "nombre": "Eduardo de la Hoz",
@@ -3482,13 +3525,37 @@
               "texto": "Ganador del GP Fernando Expósito - Circuito Montañés",
               "fuente": "https://theflashcycling.com/noticias/eduardo-de-la-hoz-gana-el-gp-fernando-exposito-reducido-a-una-sola-jor/"
             }
+          ],
+          "perfil": {
+            "nacimiento": "2004-01-29",
+            "nacionalidad": "España",
+            "fuente": "https://www.procyclingstats.com/rider/eduardo-de-la-hoz1"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2024",
+              "equipo": "Electro Alavesa - Zuia Ingeniería",
+              "fuente": "https://www.procyclingstats.com/rider/eduardo-de-la-hoz1"
+            }
           ]
         },
         {
           "nombre": "Mauro Ibáñez",
           "movimiento": "ficha",
           "fuente": "https://theflashcycling.com/noticias/el-surne-bilbao-renueva-su-plantilla-para-2027-con-nueve-renovaciones/",
-          "desde": "Júnior"
+          "desde": "Júnior",
+          "perfil": {
+            "completo": "Mauro Ibáñez López",
+            "nacimiento": "2008-04-13",
+            "fuente": "https://www.procyclingstats.com/rider/mauro-ibanez"
+          },
+          "trayectoria": [
+            {
+              "temporadas": "2025-2026",
+              "equipo": "Alimco - Campagnolo (júnior)",
+              "fuente": "https://www.procyclingstats.com/rider/mauro-ibanez"
+            }
+          ]
         },
         {
           "nombre": "Martín Fernández",
@@ -4169,6 +4236,92 @@
       ],
       "alias": [
         "Gomur"
+      ],
+      "copa": false
+    },
+    {
+      "slug": "multihogar-cantabria",
+      "nombre": "Multihogar Cantabria",
+      "region": "Cantabria",
+      "descripcion": "Equipo de club cántabro del calendario élite y sub-23; para 2027 presenta una plantilla de once corredores con cuatro renovaciones y siete fichajes.",
+      "fuentes": [
+        "https://www.procyclingstats.com/team/multihogar-cantabria-2025",
+        "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/"
+      ],
+      "corredores": [
+        {
+          "nombre": "Martín Rodríguez",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/"
+        },
+        {
+          "nombre": "Daniel Hernández",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/"
+        },
+        {
+          "nombre": "Javier Castillo",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/"
+        },
+        {
+          "nombre": "Juan Sánchez",
+          "movimiento": "renueva",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/"
+        },
+        {
+          "nombre": "Carlos Martín",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/",
+          "desde": "El Bicho"
+        },
+        {
+          "nombre": "Sergio Cuevas",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/",
+          "desde": "Equipo Gomur"
+        },
+        {
+          "nombre": "Samuel Rodríguez",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/",
+          "desde": "Júnior",
+          "destacados": [
+            {
+              "temporada": 2025,
+              "texto": "Ganador de la 3.ª etapa de la Vuelta Besaya júnior",
+              "fuente": "https://ciclo21.com/3a-vuelta-besaya-junior-2025-rodriguez-matyasik"
+            }
+          ]
+        },
+        {
+          "nombre": "Valentino Giles",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/",
+          "desde": "Illes Balears Arabay"
+        },
+        {
+          "nombre": "Mario Bermejo",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/",
+          "desde": "El Bicho"
+        },
+        {
+          "nombre": "Sergio Ruiz",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/",
+          "desde": "Anciano Rey del Vino"
+        },
+        {
+          "nombre": "Fernando Valero",
+          "movimiento": "ficha",
+          "fuente": "https://theflashcycling.com/noticias/el-multihogar-cantabria-presenta-una-plantilla-de-once-corredores-para/",
+          "desde": "Anciano Rey del Vino"
+        }
+      ],
+      "bajas": [],
+      "alias": [
+        "Multihogar"
       ],
       "copa": false
     }
