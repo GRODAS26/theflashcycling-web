@@ -42,6 +42,13 @@ update public.perfiles set es_admin = true
   where id = (select id from auth.users where email = 'vuestro@correo.com');
 ```
 
+## 5. Estadísticas de visitas
+
+En **SQL Editor** ejecuta una vez `supabase/estadisticas.sql`. Después, entrando como administrador, el panel está en `/estadisticas/`
+(también enlazado desde «Mi cuenta»). Cuenta páginas vistas por sección y página, procedencia (buscador, red social, directo, otra web),
+idioma y dispositivo, sin cookies ni IP. La edad solo sale de quien la indica en «Mi cuenta». Para marcar campañas usa `?utm_source=nombre` en los enlaces.
+Las palabras exactas que se buscan en Google solo las da Google Search Console.
+
 ## Plantillas de correo en español
 
 **Confirm signup** · Asunto: `Confirma tu cuenta en TheFlashCycling`

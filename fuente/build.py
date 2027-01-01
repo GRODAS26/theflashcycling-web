@@ -36,7 +36,8 @@ MENU = [('Inicio', 'index.html'), ('Noticias', 'noticias/index.html'), ('Equipos
 ADSENSE_ID = 'ca-pub-7139753089942921'
 ADSENSE_TAG = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_ID}" crossorigin="anonymous"></script>'
 # Sin anuncios: páginas de servicio, legales o sin contenido editorial propio (política de AdSense).
-SIN_ANUNCIOS = ('admin', 'baja', 'cuenta', 'foro', 'normas', 'privacidad', 'creditos', 'quienes-somos', 'anunciate')
+SIN_CONTADOR = ('admin', 'estadisticas', 'baja')
+SIN_ANUNCIOS = ('admin', 'estadisticas', 'baja', 'cuenta', 'foro', 'normas', 'privacidad', 'creditos', 'quienes-somos', 'anunciate')
 NOINDEX = '<meta name="robots" content="noindex">'
 SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'
 # Datos para las páginas legales. Rellenar el correo antes de lanzar.
@@ -215,6 +216,9 @@ PRIVACIDAD = """<article class="article legal"><h1>Política de privacidad</h1>
 <p>Puedes acceder a tus datos, corregirlos, borrarlos, oponerte a su uso, pedir su portabilidad o limitar su tratamiento escribiéndonos a {contacto}. Si crees que no los tratamos bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
 <h2>Cookies</h2>
 <p>Al iniciar sesión, tu navegador guarda la sesión de tu cuenta, necesaria para usar el foro y los comentarios.</p>
+<h2>Estadísticas de visitas</h2>
+<p>Para saber qué secciones se leen más y de dónde llegan las visitas, contamos cada página vista con nuestro propio sistema, sin cookies y sin guardar tu dirección IP ni ningún identificador: solo la página, la web de la que vienes (por ejemplo, Google o Instagram), el idioma del navegador y si es móvil u ordenador. No seguimos a nadie de una visita a otra. Si tu navegador envía la señal «No rastrear», no contamos nada.</p>
+<p>Si, en «Mi cuenta», eliges voluntariamente tu franja de edad, la usamos solo en estadísticas agrupadas de las personas registradas. Puedes quitarla cuando quieras.</p>
 <h2>Publicidad</h2>
 <p>La web muestra anuncios de Google AdSense. Google y sus socios pueden usar cookies para mostrar anuncios y medir su rendimiento; los anuncios personalizados solo se muestran si das tu consentimiento en el aviso de cookies, que puedes cambiar en cualquier momento. Más información en <a href="https://policies.google.com/technologies/ads?hl=es" rel="noopener">policies.google.com/technologies/ads</a>.</p>
 </div></article>"""
@@ -236,6 +240,9 @@ def paginas_comunidad():
         'admin': ('Moderación', 'Moderación del foro y los comentarios.', '',
                   '<header class="page-head"><div><h1>Moderación</h1><p>Denuncias pendientes del foro y de los comentarios.</p></div></header>'
                   '<div id="admin" class="comunidad" aria-live="polite"><p class="cargando">Cargando…</p></div>'),
+        'estadisticas': ('Estadísticas', 'Estadísticas de visitas de TheFlashCycling.', '',
+                        '<header class="page-head"><div><h1>Estadísticas</h1><p>Visitas, secciones, procedencia y perfil de las personas registradas.</p></div></header>'
+                        '<div id="estadisticas" class="comunidad" aria-live="polite"><p class="cargando">Cargando…</p></div>'),
         'normas': ('Normas del foro', 'Normas de uso del foro y los comentarios de TheFlashCycling.', '',
                    NORMAS.format(contacto=c)),
         'privacidad': ('Política de privacidad', 'Cómo trata TheFlashCycling los datos de las personas registradas.', '',
@@ -245,7 +252,7 @@ def paginas_comunidad():
         up = '../'
         html = (head(titulo, desc, up, None, 'website', f'{carpeta}/', actual)
                 + f'  <main class="wrap main" id="contenido">{cuerpo}</main>{scripts_comunidad(up)}\n' + foot(up))
-        if carpeta in ('baja', 'admin'):
+        if carpeta in ('baja', 'admin', 'estadisticas'):
             html = html.replace('<meta name="viewport"', NOINDEX + '<meta name="viewport"', 1)
         os.makedirs(os.path.join(ROOT, carpeta), exist_ok=True)
         open(os.path.join(ROOT, carpeta, 'index.html'), 'w', encoding='utf-8').write(html)
@@ -361,6 +368,26 @@ def version_css():
                 nuevo = patron.sub(lambda m: f'{m.group(1)}{m.group(2)}?v={huellas[m.group(2)]}"', html)
                 if nuevo != html:
                     open(path, 'w', encoding='utf-8').write(nuevo)
+
+
+def analitica():
+    """Mete el contador de visitas propio (js/visitas.js, sin cookies) en todas las páginas públicas."""
+    for dirpath, dirs, files in os.walk(ROOT):
+        rel = os.path.relpath(dirpath, ROOT)
+        raiz = rel.split(os.sep)[0]
+        if raiz in ('.git', '.github', 'fuente', 'scripts', 'supabase', 'node_modules', 'tests') + SIN_CONTADOR:
+            continue
+        up = '../' * (0 if rel == '.' else rel.count(os.sep) + 1)
+        for f in files:
+            if not f.endswith('.html'):
+                continue
+            path = os.path.join(dirpath, f)
+            html = open(path, encoding='utf-8').read()
+            if 'visitas.js' in html or '</body>' not in html:
+                continue
+            tag = f'<script src="{up}js/config.js"></script>' if 'js/config.js' not in html else ''
+            tag += f'<script defer src="{up}js/visitas.js"></script>'
+            open(path, 'w', encoding='utf-8').write(html.replace('</body>', tag + '</body>', 1))
 
 
 def adsense():
@@ -600,6 +627,7 @@ def main():
     pagina_anunciate(items)
     rutas_equipos = paginas_equipos(items)
     adsense()
+    analitica()
     seguridad()
     version_css()
     sitemap(items, rutas_equipos)
