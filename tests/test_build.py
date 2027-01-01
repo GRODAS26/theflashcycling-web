@@ -21,5 +21,33 @@ class FichaCompleta(unittest.TestCase):
             self.assertIn(carpeta, B.SIN_ANUNCIOS)
 
 
+class Estadisticas(unittest.TestCase):
+    def test_paginas_privadas_sin_contador_ni_anuncios(self):
+        for carpeta in ('admin', 'estadisticas', 'baja'):
+            self.assertIn(carpeta, B.SIN_CONTADOR)
+        self.assertIn('estadisticas', B.SIN_ANUNCIOS)
+
+    def test_contador_sin_cookies_ni_almacenamiento(self):
+        js = open(os.path.join(os.path.dirname(__file__), '..', 'js', 'visitas.js'), encoding='utf-8').read()
+        for prohibido in ('document.cookie', 'localStorage', 'sessionStorage'):
+            self.assertNotIn(prohibido, js)
+        self.assertIn('doNotTrack', js)
+
+    def test_analitica_inserta_el_contador_con_su_ruta(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as t:
+            os.makedirs(os.path.join(t, 'noticias', 'x')); os.makedirs(os.path.join(t, 'admin'))
+            for ruta in ('index.html', 'noticias/x/index.html', 'admin/index.html'):
+                open(os.path.join(t, ruta), 'w').write('<html><body>hola</body></html>')
+            viejo, B.ROOT = B.ROOT, t
+            try:
+                B.analitica()
+            finally:
+                B.ROOT = viejo
+            self.assertIn('src="js/visitas.js"', open(os.path.join(t, 'index.html')).read())
+            self.assertIn('src="../../js/visitas.js"', open(os.path.join(t, 'noticias/x/index.html')).read())
+            self.assertNotIn('visitas.js', open(os.path.join(t, 'admin/index.html')).read())
+
+
 if __name__ == '__main__':
     unittest.main()

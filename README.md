@@ -23,6 +23,7 @@ Web estática de TheFlashCycling y FlashBack.DR, publicada con GitHub Pages.
 - **Foro** (`/foro/`), **cuenta** (`/cuenta/`), **comentarios** en cada noticia, **baja** (`/baja/`) y **moderación** (`/admin/`):
   `js/comunidad.js` con Supabase. Sin configurar, el foro muestra «abre muy pronto» y los comentarios no aparecen.
 - **Base de datos:** `supabase/esquema.sql` (tablas, permisos y límites). Pasos completos en `supabase/CONFIGURAR.md`.
+- **Estadísticas** (`/estadisticas/`, solo administración): contador propio `js/visitas.js` sin cookies + `supabase/estadisticas.sql`. Ver `supabase/CONFIGURAR.md`, paso 5.
 - **Resumen diario** (`.github/workflows/resumen.yml`, 08:07): `scripts/resumen_diario.py` envía con Brevo las
   noticias y anuncios nuevos a quien lo haya activado, con su enlace de baja.
 - **Portada semanal:** `fuente/portada.json` (foto + noticia de la semana), elegida cada lunes entre `fuente/portadas.json`.

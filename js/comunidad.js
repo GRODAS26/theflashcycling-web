@@ -20,6 +20,8 @@
   const TIPOS = { corredor: 'Corredor/a', equipo: 'Equipo', entrenador: 'Entrenador/a', auxiliar: 'Auxiliar / staff',
                   organizador: 'Organizador/a', marca: 'Marca', aficionado: 'Aficionado/a' };
 
+  const EDADES = ['-18', '18-24', '25-34', '35-44', '45-54', '55+'];
+
   const $ = (sel, raiz = document) => raiz.querySelector(sel);
   const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const parrafos = (t) => esc(t).replace(/\n{2,}/g, '</p><p>').replace(/\n/g, '<br>');
@@ -299,13 +301,15 @@
           <form class="tarjeta formulario" id="f-perfil"><h2>Tu perfil</h2>
             <label>Nombre público<input name="nombre" required minlength="2" maxlength="60" value="${esc(yo.nombre)}"></label>
             <label>Perfil<select name="tipo">${Object.entries(TIPOS).map(([k, v]) => `<option value="${k}"${k === yo.tipo ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
+            <label>Franja de edad (opcional)<select name="edad"><option value="">Prefiero no decirlo</option>${EDADES.map((x) => `<option value="${x}"${x === yo.franja_edad ? ' selected' : ''}>${x === '-18' ? 'Menos de 18' : x === '55+' ? '55 o más' : x.replace('-', ' a ')}</option>`).join('')}</select></label>
+            <p class="nota">Solo se usa en estadísticas agrupadas, nunca se muestra a otras personas.</p>
             <label class="check"><input type="checkbox" name="avisos"${yo.avisos_email ? ' checked' : ''}><span>Quiero recibir por correo un resumen diario con las noticias y los anuncios nuevos del foro.</span></label>
             <p class="nota">Puedes darte de baja cuando quieras desde aquí o desde el enlace de cada correo.</p>
             <button class="button" type="submit">Guardar cambios</button><p class="mensaje" hidden></p>
           </form>
           <div class="tarjeta"><h2>Tus anuncios</h2><div id="mis-anuncios"><p class="cargando">Cargando…</p></div>
             <p><a class="button" href="${RAIZ}foro/index.html">Ir al foro</a></p>
-            ${yo.es_admin ? `<p><a class="text-link" href="${RAIZ}admin/index.html">Moderación (denuncias)</a></p>` : ''}
+            ${yo.es_admin ? `<p><a class="text-link" href="${RAIZ}admin/index.html">Moderación (denuncias)</a> · <a class="text-link" href="${RAIZ}estadisticas/index.html">Estadísticas</a></p>` : ''}
           </div>
           <div class="tarjeta"><h2>Sesión</h2>
             <p><button class="button button-secundario" type="button" id="b-salir">Cerrar sesión</button></p>
@@ -316,7 +320,9 @@
       const fp = $('#f-perfil', el);
       fp.addEventListener('submit', async (ev) => {
         ev.preventDefault();
-        const { error } = await sb.from('perfiles').update({ nombre: fp.nombre.value.trim(), tipo: fp.tipo.value, avisos_email: fp.avisos.checked }).eq('id', yo.id);
+        const cambios = { nombre: fp.nombre.value.trim(), tipo: fp.tipo.value, avisos_email: fp.avisos.checked };
+        if ((fp.edad.value || null) !== (yo.franja_edad || null)) cambios.franja_edad = fp.edad.value || null;
+        const { error } = await sb.from('perfiles').update(cambios).eq('id', yo.id);
         mensaje($('.mensaje', fp), error ? errorTexto(error) : 'Guardado.', error ? 'error' : 'ok');
         if (!error) perfilCache = undefined;
       });
@@ -436,8 +442,58 @@
     });
   }
 
+  /* ---------------- ESTADÍSTICAS ---------------- */
+  async function estadisticas(el) {
+    if (!sb) return pronto(el);
+    if (!(await sesion())) return puerta(el, 'Zona de administración.', 'Entra con una cuenta de administración.');
+    const yo = await miPerfil();
+    if (!yo || !yo.es_admin) { el.innerHTML = '<p>Esta zona es solo para la administración.</p>'; return; }
+    const SEC = { inicio: 'Inicio', noticias: 'Noticias', equipos: 'Equipos', corredores: 'Corredores', foro: 'Foro', calendario: 'Calendario',
+                  'flashback-dr': 'FlashBack.DR', cuenta: 'Mi cuenta', normas: 'Normas', privacidad: 'Privacidad', creditos: 'Créditos',
+                  'quienes-somos': 'Quiénes somos', anunciate: 'Anúnciate', otras: 'Otras' };
+    const num = (n) => Number(n).toLocaleString('es-ES');
+    const barras = (filas, etiqueta, vacio = 'Todavía no hay datos.') => {
+      if (!filas || !filas.length) return `<p class="vacio">${vacio}</p>`;
+      const max = Math.max(...filas.map((f) => f.n)), total = filas.reduce((a, f) => a + f.n, 0);
+      return `<ul class="stat-barras">${filas.map((f) => `<li><span class="stat-k">${esc(etiqueta(f))}</span><span class="stat-b"><i style="width:${Math.max(2, Math.round(100 * f.n / max))}%"></i></span><span class="stat-n">${num(f.n)} <small>${Math.round(100 * f.n / total)}%</small></span></li>`).join('')}</ul>`;
+    };
+    const caja = (titulo, cuerpo, nota) => `<div class="tarjeta"><h2>${titulo}</h2>${cuerpo}${nota ? `<p class="nota">${nota}</p>` : ''}</div>`;
+    const ruta = (r) => (r === '/' ? 'Portada' : r);
+    async function pintar(dias) {
+      el.innerHTML = '<p class="cargando">Cargando…</p>';
+      const { data: d, error } = await sb.rpc('estadisticas', { p_dias: dias });
+      if (error) {
+        el.innerHTML = `<p class="mensaje mensaje-error">${esc(/function .* does not exist|schema cache/i.test(error.message || '') ? 'Falta ejecutar supabase/estadisticas.sql en Supabase (ver supabase/CONFIGURAR.md).' : errorTexto(error))}</p>`;
+        return;
+      }
+      const porDia = d.por_dia || [], maxDia = Math.max(1, ...porDia.map((x) => x.n));
+      const tipos = [...new Set((d.seccion_origen || []).map((x) => x.t))];
+      const secs = (d.secciones || []).map((s) => s.k);
+      const celda = (s, t) => { const f = (d.seccion_origen || []).find((x) => x.s === s && x.t === t); return f ? num(f.n) : '·'; };
+      el.innerHTML = `
+        <div class="stat-barra-top"><label>Periodo <select id="stat-dias">${[7, 30, 90, 365].map((n) => `<option value="${n}"${n === d.dias ? ' selected' : ''}>Últimos ${n} días</option>`).join('')}</select></label>
+          <p><strong>${num(d.total)}</strong> páginas vistas · <strong>${num(d.registrados)}</strong> cuentas registradas</p></div>
+        <div class="stat-grid">
+          ${caja('Visitas por día', porDia.length ? `<div class="stat-dias">${porDia.map((x) => `<span title="${esc(x.k)}: ${num(x.n)}" style="height:${Math.max(3, Math.round(100 * x.n / maxDia))}%"></span>`).join('')}</div>` : '<p class="vacio">Todavía no hay datos.</p>',
+            'Son páginas vistas, no personas: sin cookies no se puede saber si una misma persona vuelve.')}
+          ${caja('Secciones más visitadas', barras(d.secciones, (f) => SEC[f.k] || f.k))}
+          ${caja('Páginas más vistas', barras(d.paginas, (f) => ruta(f.k)))}
+          ${caja('De dónde vienen', barras(d.origen_tipos, (f) => f.k), 'Directo = escriben la web, favoritos o apps que no indican origen.')}
+          ${caja('Webs y redes de origen', barras(d.origenes, (f) => `${f.k} (${f.t})`))}
+          ${caja('Qué páginas encuentran en buscadores', barras(d.entradas_buscador, (f) => ruta(f.k)), 'Google ya no facilita las palabras exactas que se buscan. Para verlas, usa Google Search Console (Rendimiento → Consultas).')}
+          ${caja('Idioma del navegador', barras(d.idiomas, (f) => f.k), 'Aproximación: la web no guarda país ni IP.')}
+          ${caja('Dispositivo', barras(d.dispositivos, (f) => f.k))}
+          ${caja('Franja de edad (cuentas registradas)', barras(d.edades, (f) => (f.k === '-18' ? 'Menos de 18' : f.k === '55+' ? '55 o más' : f.k.replace('-', ' a '))), 'Solo de quien la ha indicado en Mi cuenta. No es la edad de todos los visitantes: la web no puede conocerla.')}
+          ${caja('Tipo de perfil (cuentas registradas)', barras(d.registrados_tipo, (f) => TIPOS[f.k] || f.k))}
+        </div>
+        ${caja('Secciones según el origen de la visita', tipos.length ? `<div class="stat-tabla"><table><thead><tr><th>Sección</th>${tipos.map((t) => `<th>${esc(t)}</th>`).join('')}</tr></thead><tbody>${secs.map((s) => `<tr><th>${esc(SEC[s] || s)}</th>${tipos.map((t) => `<td>${celda(s, t)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '<p class="vacio">Todavía no hay datos.</p>')}`;
+      $('#stat-dias', el).addEventListener('change', (ev) => pintar(Number(ev.target.value)));
+    }
+    await pintar(30);
+  }
+
   const arrancar = () => {
-    const tareas = [['#foro', foro], ['#cuenta', cuenta], ['#baja', baja], ['#admin', admin]];
+    const tareas = [['#foro', foro], ['#cuenta', cuenta], ['#baja', baja], ['#admin', admin], ['#estadisticas', estadisticas]];
     tareas.forEach(([sel, fn]) => { const n = $(sel); if (n) fn(n).catch((e) => { n.innerHTML = `<p class="mensaje mensaje-error">${esc(errorTexto(e))}</p>`; }); });
     const sec = $('.comentarios[data-noticia]');
     if (sec) comentarios(sec).catch(() => {});
