@@ -350,6 +350,26 @@ def seguridad():
                 open(path, 'w', encoding='utf-8').write(html.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + SEGURIDAD_META, 1))
 
 
+def version_js():
+    """Añade ?v=<huella> a los scripts propios, para que cada publicación se vea enseguida."""
+    import hashlib
+    huellas = {}
+    for f in os.listdir(os.path.join(ROOT, 'js')):
+        if f.endswith('.js'):
+            huellas[f] = hashlib.sha256(open(os.path.join(ROOT, 'js', f), 'rb').read()).hexdigest()[:10]
+    patron = re.compile(r'(src="(?:\.\./)*js/)(' + '|'.join(map(re.escape, huellas)) + r')(?:\?v=[0-9a-f]+)?"')
+    for dirpath, dirs, files in os.walk(ROOT):
+        if os.path.relpath(dirpath, ROOT).split(os.sep)[0] in ('.git', '.github', 'fuente', 'scripts', 'supabase', 'node_modules', 'tests'):
+            continue
+        for f in files:
+            if f.endswith('.html'):
+                path = os.path.join(dirpath, f)
+                html = open(path, encoding='utf-8').read()
+                nuevo = patron.sub(lambda m: f'{m.group(1)}{m.group(2)}?v={huellas[m.group(2)]}"', html)
+                if nuevo != html:
+                    open(path, 'w', encoding='utf-8').write(nuevo)
+
+
 def version_css():
     """Añade ?v=<huella> a las hojas de estilo propias: si cambian, navegadores y Cloudflare descargan la nueva."""
     import hashlib
@@ -368,6 +388,25 @@ def version_css():
                 nuevo = patron.sub(lambda m: f'{m.group(1)}{m.group(2)}?v={huellas[m.group(2)]}"', html)
                 if nuevo != html:
                     open(path, 'w', encoding='utf-8').write(nuevo)
+
+
+def menu_admin():
+    """Mete js/menu-admin.js (enlaces de administración en el menú) en todas las páginas."""
+    for dirpath, dirs, files in os.walk(ROOT):
+        rel = os.path.relpath(dirpath, ROOT)
+        if rel.split(os.sep)[0] in ('.git', '.github', 'fuente', 'scripts', 'supabase', 'node_modules', 'tests'):
+            continue
+        up = '../' * (0 if rel == '.' else rel.count(os.sep) + 1)
+        for f in files:
+            if not f.endswith('.html'):
+                continue
+            path = os.path.join(dirpath, f)
+            html = open(path, encoding='utf-8').read()
+            if 'menu-admin.js' in html or '</body>' not in html or 'class="wrap nav"' not in html:
+                continue
+            tag = f'<script src="{up}js/config.js"></script>' if 'js/config.js' not in html else ''
+            tag += f'<script defer src="{up}js/menu-admin.js"></script>'
+            open(path, 'w', encoding='utf-8').write(html.replace('</body>', tag + '</body>', 1))
 
 
 def analitica():
@@ -628,8 +667,10 @@ def main():
     rutas_equipos = paginas_equipos(items)
     adsense()
     analitica()
+    menu_admin()
     seguridad()
     version_css()
+    version_js()
     sitemap(items, rutas_equipos)
     print(f'{len(items)} noticias generadas. Portada: ' + ' | '.join(a['title'] for a in items[:3]))
 
