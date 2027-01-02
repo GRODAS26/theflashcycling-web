@@ -297,6 +297,9 @@
       if (destino) { location.replace(destino); return; }
       if (!yo) { el.innerHTML = '<p class="mensaje mensaje-error">No se pudo cargar tu perfil. Recarga la página.</p>'; return; }
       el.innerHTML = `
+        ${yo.es_admin ? `<div class="tarjeta panel-admin"><h2>Administración</h2><div class="acciones">
+          <a class="button button-grande" href="${RAIZ}admin/index.html">Moderación: denuncias</a>
+          <a class="button button-grande" href="${RAIZ}estadisticas/index.html">Estadísticas de la web</a></div></div>` : ''}
         <div class="cuenta-grid">
           <form class="tarjeta formulario" id="f-perfil"><h2>Tu perfil</h2>
             <label>Nombre público<input name="nombre" required minlength="2" maxlength="60" value="${esc(yo.nombre)}"></label>
@@ -309,7 +312,6 @@
           </form>
           <div class="tarjeta"><h2>Tus anuncios</h2><div id="mis-anuncios"><p class="cargando">Cargando…</p></div>
             <p><a class="button" href="${RAIZ}foro/index.html">Ir al foro</a></p>
-            ${yo.es_admin ? `<p><a class="text-link" href="${RAIZ}admin/index.html">Moderación (denuncias)</a> · <a class="text-link" href="${RAIZ}estadisticas/index.html">Estadísticas</a></p>` : ''}
           </div>
           <div class="tarjeta"><h2>Sesión</h2>
             <p><button class="button button-secundario" type="button" id="b-salir">Cerrar sesión</button></p>
