@@ -165,3 +165,7 @@ img.client-mark { object-fit: cover; background: #000; border: 1px solid var(--l
 .costs-list { margin: 1rem 0 0; padding-left: 1.2rem; color: var(--muted); }
 .costs-list li { margin-top: .4rem; }
 #webs-negocios .action { margin-right: 1rem; }
+#webs-negocios .price-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+#webs-negocios .price-grid .price { font-size: clamp(1.7rem, 3.4vw, 2.2rem); }
+#webs-negocios .about-sub + p, #webs-negocios .about-sub + ol { margin-top: .7rem; }
+@media (max-width: 52rem) { #webs-negocios .price-grid { grid-template-columns: 1fr; } }
