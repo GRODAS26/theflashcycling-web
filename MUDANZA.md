@@ -35,3 +35,5 @@ pasa de 5 MB.
 
 **Volver atrás:** quita los dominios en Pages y vuelve a crear los registros apuntados en 3.1
 (A/AAAA a 185.199.108-111.153 y 2606:50c0:8000-8003::153, CNAME `www → grodas26.github.io`).
+
+**Hecho el 2027-01-02:** dominio movido a Cloudflare Pages; `cloudflare.yml` publica en cada push a `main` y `web.yml` se eliminó.

@@ -1,6 +1,6 @@
 # TheFlashCycling · web
 
-Web estática de TheFlashCycling y FlashBack.DR, publicada con GitHub Pages.
+Web estática de TheFlashCycling y FlashBack.DR, publicada con Cloudflare Pages.
 
 ## Cómo funciona
 
@@ -12,9 +12,9 @@ Web estática de TheFlashCycling y FlashBack.DR, publicada con GitHub Pages.
    contexto con fuentes y redacta. Lo mecánico lo hace `fuente/noticias.py` (con tests en `tests/`):
    `pendientes` da el orden de trabajo, `publicar CODIGO texto.json` añade la noticia al principio de
    `fuente/noticias.json` y retira el pendiente, y `descartar CODIGO "motivo"` lo retira sin publicar.
-3. **GitHub → web** (`.github/workflows/web.yml`, en cada push a `main`). Ejecuta
+3. **GitHub → web** (`.github/workflows/cloudflare.yml`, en cada push a `main`). Ejecuta
    `python fuente/build.py .`, que genera las páginas de noticias, el listado, el bloque
-   «Últimas noticias» de la portada, `sitemap.xml` y `robots.txt`, y publica en GitHub Pages.
+   «Últimas noticias» de la portada, `sitemap.xml` y `robots.txt`, y publica en Cloudflare Pages.
 4. **Token** (`.github/workflows/renovar-token.yml`, cada lunes). Renueva el token de Instagram
    antes de que caduque (60 días) y lo guarda en `IG_TOKEN`. Necesita el secreto `GH_PAT`.
 
@@ -50,7 +50,7 @@ Web estática de TheFlashCycling y FlashBack.DR, publicada con GitHub Pages.
 | Variables → Actions | `SITE_URL` | `https://tudominio.com` |
 | Variables → Actions | `DOMINIO` | `tudominio.com` |
 | Variables → Actions | `PUBLICIDAD_EMAIL` | Correo para marcas en `/anunciate/` (por defecto, el de contacto) |
-| Pages | Source | **GitHub Actions** |
+| Cloudflare | Secretos `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID` | Ver MUDANZA.md |
 
 ## Tareas manuales
 
