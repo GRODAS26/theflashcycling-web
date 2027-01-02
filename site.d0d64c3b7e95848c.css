@@ -582,3 +582,8 @@ h2 { font-family: var(--headline); font-weight: 400; letter-spacing: 0; }
 .panel-admin { margin-bottom: 1rem; border-color: var(--accent-text, #f2c200); }
 .panel-admin .acciones { display: flex; flex-wrap: wrap; gap: .8rem; }
 .button-grande { flex: 1 1 14rem; padding: 1.1rem 1.4rem; font-size: 1.15rem; text-align: center; }
+
+.stat-dias { max-width: 100%; }
+.stat-dias span { max-width: 3rem; }
+.stat-lista-dias { list-style: none; margin: .8rem 0 0; padding: 0; display: grid; gap: .25rem; font-size: .92rem; }
+.stat-lista-dias li { display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); padding: .2rem 0; }

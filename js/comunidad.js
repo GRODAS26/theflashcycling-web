@@ -476,7 +476,8 @@
         <div class="stat-barra-top"><label>Periodo <select id="stat-dias">${[7, 30, 90, 365].map((n) => `<option value="${n}"${n === d.dias ? ' selected' : ''}>Últimos ${n} días</option>`).join('')}</select></label>
           <p><strong>${num(d.total)}</strong> páginas vistas · <strong>${num(d.registrados)}</strong> cuentas registradas</p></div>
         <div class="stat-grid">
-          ${caja('Visitas por día', porDia.length ? `<div class="stat-dias">${porDia.map((x) => `<span title="${esc(x.k)}: ${num(x.n)}" style="height:${Math.max(3, Math.round(100 * x.n / maxDia))}%"></span>`).join('')}</div>` : '<p class="vacio">Todavía no hay datos.</p>',
+          ${caja('Visitas por día', porDia.length ? `<div class="stat-dias">${porDia.map((x) => `<span title="${esc(x.k)}: ${num(x.n)}" style="height:${Math.max(3, Math.round(100 * x.n / maxDia))}%"></span>`).join('')}</div>
+            <ul class="stat-lista-dias">${porDia.slice(-14).reverse().map((x) => `<li><span>${esc(new Date(x.k + 'T12:00:00').toLocaleDateString('es-ES', { weekday: 'short', day: 'numeric', month: 'short' }))}</span><strong>${num(x.n)}</strong></li>`).join('')}</ul>` : '<p class="vacio">Todavía no hay visitas registradas. Se cuentan desde que se ejecutó el SQL; abre la portada en otra pestaña (sin «No rastrear») y recarga este panel.</p>',
             'Son páginas vistas, no personas: sin cookies no se puede saber si una misma persona vuelve.')}
           ${caja('Secciones más visitadas', barras(d.secciones, (f) => SEC[f.k] || f.k))}
           ${caja('Páginas más vistas', barras(d.paginas, (f) => ruta(f.k)))}
