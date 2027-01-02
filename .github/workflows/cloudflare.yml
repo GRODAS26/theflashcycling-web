@@ -1,12 +1,11 @@
 name: Publicar en Cloudflare Pages
 
-# Alojamiento nuevo (permite uso comercial). Mientras dure la prueba solo se
-# lanza a mano (Actions → «Publicar en Cloudflare Pages» → Run workflow) y no
-# toca la web de GitHub Pages. Pasos del cambio: MUDANZA.md.
-# Cuando el dominio apunte a Cloudflare Pages, se activa `push` a main aquí
-# y se borra web.yml.
+# Alojamiento de la web (Cloudflare Pages, permite uso comercial). Publica en cada
+# push a main; también se puede lanzar a mano desde Actions. Ver MUDANZA.md.
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
