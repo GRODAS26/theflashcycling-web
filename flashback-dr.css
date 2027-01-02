@@ -160,3 +160,8 @@ img.client-mark { object-fit: cover; background: #000; border: 1px solid var(--l
 
 /* Aire entre títulos de sección y su descripción */
 .studio-section h2 + p { margin-top: clamp(.9rem, 1.6vw, 1.3rem); }
+
+/* Webs para negocios (ene 2027) */
+.costs-list { margin: 1rem 0 0; padding-left: 1.2rem; color: var(--muted); }
+.costs-list li { margin-top: .4rem; }
+#webs-negocios .action { margin-right: 1rem; }
